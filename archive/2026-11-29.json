@@ -1,0 +1,1085 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Sunday, November 29, 2026",
+  "generated_at": "2026-11-29T05:00:19-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5",
+    "week": "claude-opus-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Sunday, November 29. Our lead story is in Spain. Spaniards are voting today in a general election that NPR describes as contentious and polarized. Prime Minister Pedro Sánchez is fighting for his political survival. The BBC reports he called a snap election after members of parliament rejected planned changes to the country's housing laws. The race is described as tight, and NPR says the vote could see gains for the far right. Now the front page. In Israel, caretaker Prime Minister Benjamin Netanyahu and rival Gadi Eisenkot have begun talks to break the election deadlock. Netanyahu had proposed a unity government. In the NBA, the Houston Rockets beat a short-handed Philadelphia 76ers team 131 to 93. Alperen Sengun scored 21 points and Amen Thompson added 20. The Atlanta Braves re-signed right-hander Tyler Mahle and utility man Mauricio Dubón. Both players came to the team by trade over the past year. In tech, Simon Willison writes that new frontier models are better at visual reasoning, which makes code-driven illustrations more useful than images from dedicated image models. Now the sections. In tech and AI, obra superpowers is a trending framework for coding agents, and CLI-Anything aims to make existing software usable by AI agents. In politics, The Lever reports that a brief exit by Jensen Huang temporarily wiped billions from public pension funds. In world news, Taiwan's opposition held the Taipei mayoralty, while the ruling party won in other areas. COP31 climate talks ended without agreement on fossil fuel language. In sports, Mac Jones makes his first start of the season for the 49ers against Seattle. In Atlanta, Open Doors Atlanta has raised more than 5.1 million dollars for its housing campaign. In architecture, Nuuk Airport by ZESO Architects responds to the Arctic climate. In science, today's Astronomy Picture of the Day shows Barnard 68, a dark molecular cloud. That is the brief. Have a good day. This is the Sunday edition. Here is the week in review. Anthropic closes IPO; COP31 ends without deal; 49ers 9-1. Anthropic closed its initial public offering this week. It then said it is committing a portion of its shares to a new Public Benefit Fund whose stake grows with the company. On the platform side, Claude Opus 4.5 will be retired on the API on January 22, 2027, and Anthropic recommends moving to Opus 5.5. Enterprise Frontier Safeguards also launched in beta. In architecture tech, AEC Magazine and BIM Pure both covered Motif, an agentic BIM modeling app, and Nomic is extending AI agents into Revit and AutoCAD. Science News reported that a mathematician working with AI has apparently settled the Riemann hypothesis. In world news, COP31 ended without a deal after the longest climate talks in UN history. Countries split over fossil fuel language. Fighting in the Russia-Ukraine war spread to more places, including missile strikes in Poland and a Russian warship sunk in a Libyan port. Democrats won at least 258 House seats, their largest majority since 1992, and Republicans are debating the party's direction. The UK-EU treaty includes a 10-year termination clause. Spain held a general election on Sunday. In Atlanta, the city's zoning committee denied a request for a condo tower in Old Fourth Ward. Zoox began a limited robotaxi service in northwest Atlanta, and Gov.-elect Keisha Lance Bottoms set her inauguration for Jan. 12. The 49ers beat the Vikings 35-10 to reach 9-1, but Brock Purdy's ankle injury means Mac Jones starts against Seattle. Kevin Durant passed 33,000 career points, and the Rockets later beat the 76ers 131-93. You liked no stories this week.",
+  "lead": {
+    "title": "Spaniards vote in contentious election that could see far-right gains",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+    "source": "NPR News",
+    "topic": "World",
+    "note": "Spaniards are voting today in a general election that NPR describes as contentious and one of the most polarized in recent memory. Prime Minister Pedro Sánchez, described as embattled and left-wing, is fighting for his political survival. The BBC reports he called a snap election after members of parliament rejected planned changes to the country's housing laws. The BBC also describes the race as tight, and NPR says the vote could see gains for the far right. A separate NPR piece looks at why the election matters to the world beyond Spain. For a reader who wants a short, neutral read on world news, this is the main event of the day, and the result will show whether Sánchez keeps his position. The story is still developing.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
+    "video": null,
+    "headline": "Spain votes with Sánchez in tight race",
+    "decks": [
+      "Embattled Prime Minister Pedro Sánchez is fighting for his political survival.",
+      "Election could see gains for the far right.",
+      "Snap vote followed rejection of planned housing law changes."
+    ]
+  },
+  "front": [
+    {
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "topic": "World",
+      "note": "Caretaker Prime Minister Benjamin Netanyahu and rival Gadi Eisenkot have begun talks to break the election deadlock, after Netanyahu proposed a unity government.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+      "video": null
+    },
+    {
+      "title": "Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
+      "url": "http://www.espn.com/nba/recap?gameId=401910050",
+      "source": "Houston Rockets",
+      "topic": "Sports",
+      "note": "The Rockets beat a 76ers team missing its three biggest stars 131-93, with Alperen Sengun scoring 21 points and Amen Thompson adding 20.",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910050.png?templateId=espn.applewatch.awayhome.1",
+      "video": null
+    },
+    {
+      "title": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
+      "url": "https://www.espn.com/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal",
+      "source": "Atlanta Braves",
+      "topic": "Sports",
+      "note": "The Braves re-signed right-hander Tyler Mahle and utility man Mauricio Dubón, two players they acquired by trade over the past year.",
+      "image": "https://a.espncdn.com/photo/2026/1007/r1727556_600x400_3-2.jpg",
+      "video": null
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "topic": "Tech & AI",
+      "note": "Simon Willison argues that frontier models released in late 2026 are better at visual reasoning, making code-driven illustrations more useful than images from dedicated image models.",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "A popular agentic skills framework and development methodology for coding agents, relevant to anyone building personal tools with AI.",
+          "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+          "video": null
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "CLI-Anything aims to make existing software usable by AI agents, an idea worth watching for custom tooling.",
+          "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+          "video": null
+        },
+        {
+          "title": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame",
+          "source": "GitHub new popular repos",
+          "topic": "Tech & AI",
+          "note": "A trending repo that turns coding agents, including Claude Code, into a game studio; it has about 3,100 stars.",
+          "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "Jensen Huang’s Scandal Just Hit Your Pension",
+          "url": "https://www.levernews.com/nvidias-jensen-huang-scandal-just-hit-your-pension/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports a brief exit by Jensen Huang temporarily wiped billions from public pension funds, showing how retirements depend on Nvidia and the AI boom.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/TheLeverNews-Jensen-Huang-NVIDIA-stocks.jpg",
+          "video": null
+        },
+        {
+          "title": "It’s The Most Predatory Time Of The Year",
+          "url": "https://www.levernews.com/black-friday-consumerism-guide/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever looks at holiday-season pricing practices, including surveillance pricing, swipe fees and buy-now-pay-later plans, and how to avoid them.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/HERO-Images-3.png",
+          "video": null
+        },
+        {
+          "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "NPR's weekly look at President Trump's Thanksgiving messaging and what Congress can get done before the holidays.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "Taiwan's opposition held the Taipei mayoralty, while the ruling DPP won in other areas considered opposition strongholds.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+          "video": null
+        },
+        {
+          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "COP31 climate talks ended without agreement because several countries and the E.U. would not accept a final proposal that omitted fossil fuel language.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
+          "video": null
+        },
+        {
+          "title": "Google halts 'illegal construction' of Belgian AI data centre",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "Google halted what the BBC calls illegal construction of a Belgian AI data centre, amid growing environmental backlash against data centres.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Mac Jones Prepared to 'Let It Rip' in First Start of 2026 vs. Seattle",
+          "url": "https://www.49ers.com/news/mac-jones-prepared-to-let-it-rip-in-first-start-of-2026-vs-seattle",
+          "source": "49ers.com",
+          "topic": "Sports",
+          "note": "Mac Jones makes his first start of 2026 for the 49ers against Seattle in Week 12.",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/gwjlqskc8znqbdgbucmh.png",
+          "video": null
+        },
+        {
+          "title": "The 49ers want to keep Mike Evans healthy",
+          "url": "https://www.espn.com/video/clip/_/id/50625242/the-49ers-want-keep-mike-evans-healthy",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "A look at why keeping Mike Evans healthy matters to the 49ers' playoff push after their win over the Vikings.",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Mike_Evans_IA/dm_261128_Mike_Evans_IA.jpg",
+          "video": null
+        },
+        {
+          "title": "Felony charges dropped against ex-UFC fighter Anthony Smith",
+          "url": "https://www.espn.com/mma/story/_/id/50599581/former-ufc-fighter-anthony-smith-felony-charges-dropped",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "Felony charges were dropped against former UFC light heavyweight Anthony Smith after an alleged domestic violence incident in Nebraska.",
+          "image": "https://a.espncdn.com/photo/2026/0729/r1694919_600x400_3-2.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Open Doors Atlanta raises $5.1 million for housing insecurity campaign",
+          "url": "https://roughdraftatlanta.com/2026/11/28/open-doors-atlantas-milestone-raised/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "Open Doors Atlanta has raised more than $5.1 million toward its three-year campaign to secure permanent housing for people exiting homelessness.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/pexels-photo-29094497-429x600.jpeg",
+          "video": null
+        },
+        {
+          "title": "The Ansley School purchases historic East Point warehouse for new campus",
+          "url": "https://roughdraftatlanta.com/2026/11/28/ansley-school-buys-buggyworks-warehouse/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "The Ansley School bought East Point's historic Buggyworks warehouse to become a permanent K–8 campus opening in 2027–28.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/Buggyworks-via-Google-600x413.png",
+          "video": null
+        },
+        {
+          "title": "WATCH: Community organizer arrested while distributing food",
+          "url": "https://saportareport.com/watch-community-organizer-arrested-while-distributing-food/media/teresa/",
+          "source": "SaportaReport",
+          "topic": "Atlanta",
+          "note": "SaportaReport covers a community organizer arrested while distributing groceries in Atlanta's Pittsburgh neighborhood.",
+          "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-3.05.00-PM.png?fit=634%2C1024&ssl=1",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "Nuuk Airport / ZESO Architects",
+          "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "Nuuk Airport by ZESO Architects responds to the Arctic climate, both in form and in function.",
+          "image": "https://images.adsttc.com/media/images/6ae3/2e44/3271/8400/01d0/fba0/newsletter/AD_Nuuk_1.jpg?1793273441",
+          "video": null
+        },
+        {
+          "title": "Private Villa Ten KUMANO / Horibe Associates",
+          "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "A mountainside vacation villa near Osaka Bay by Horibe Associates, shaped around its topography and views.",
+          "image": "https://images.adsttc.com/media/images/6b04/89e5/dd54/ea01/8880/ef4f/newsletter/private-villa-ten-kumano-horibe-associates_1.jpg?1795459574",
+          "video": null
+        },
+        {
+          "title": "Malling Dampmølle Housing Complex / CEBRA",
+          "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "CEBRA's Malling Dampmølle adds 52 dwellings on a historic steam mill site near Aarhus, blending old and new.",
+          "image": "https://images.adsttc.com/media/images/65f3/0c27/4ad7/6955/7bcf/0291/newsletter/malling-dampmolle-housing-complex-cebra_3.jpg?1710427188",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "Today's Astronomy Picture of the Day features Barnard 68, a dark molecular cloud.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+          "video": null
+        },
+        {
+          "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "Artemis III astronaut Andre Douglas toured the Vehicle Assembly Building, where four RS-25 engines will power the SLS rocket.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg?w=2048",
+          "video": null
+        },
+        {
+          "title": "Will my glacier go extinct? Interview with Lander Van Tricht",
+          "url": "https://news.mongabay.com/2026/11/will-my-glacier-go-extinct-interview-with-lander-van-tricht/",
+          "source": "Mongabay",
+          "topic": "Science & Nature",
+          "note": "Researcher Lander Van Tricht discusses a tool that estimates when individual glaciers may go extinct.",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25220523/Trail_to_Morteratsch_Glacier_in_2012_July-768x512.jpg",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Jensen Huang’s Scandal Just Hit Your Pension",
+              "url": "https://www.levernews.com/nvidias-jensen-huang-scandal-just-hit-your-pension/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports that Jensen Huang's brief exit temporarily wiped billions from public pension funds, highlighting pension exposure to Nvidia and the AI boom.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/TheLeverNews-Jensen-Huang-NVIDIA-stocks.jpg",
+              "video": null
+            },
+            {
+              "title": "New wave of Democratic attorneys general may reshape the justice system",
+              "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "A new wave of Democratic attorneys general after the midterms may shape which cases are investigated, which lawsuits are filed, and which court cases are heard.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5966x3977+0+0/resize/5966x3977!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fac%2F5997b06047b288aee65e30c7da98%2Fap26078063733457.jpg",
+              "video": null
+            },
+            {
+              "title": "After Democrats' midterm wins, some hope attacks on DEI will ease",
+              "url": "https://www.npr.org/2026/11/26/nx-s1-6036795-e1/after-democrats-midterm-wins-some-hope-attacks-on-dei-will-ease",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "After the midterms, Democrats and observers discuss whether attacks on DEI initiatives by the Trump administration may ease.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
+              "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "A federal judge says the FCC cannot punish ABC for satire, a ruling on free speech and broadcast regulation.",
+              "image": "https://www.npr.org/2026/11/26/g-s1-155950/undefined",
+              "video": null
+            },
+            {
+              "title": "Postmortem of AI ads",
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6045833/postmortem-of-ai-ads",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "NPR examines how AI companies' data from this election cycle could be used to serve future political ads to narrow audiences.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "It’s The Most Predatory Time Of The Year",
+              "url": "https://www.levernews.com/black-friday-consumerism-guide/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever's guide covers holiday shopping tactics such as fake discounts, surveillance pricing, and buy-now-pay-later traps.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/HERO-Images-3.png",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "Spaniards vote in contentious election that could see far-right gains",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Spaniards vote in a contested election in which Prime Minister Pedro Sánchez faces a challenge that could bring far-right gains.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4756x3171+0+0/resize/4756x3171!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Fe5%2Fea5e4cc141889c2aa69e0a55f084%2Fap26333312366438.jpg",
+              "video": null
+            },
+            {
+              "title": "Google halts 'illegal construction' of Belgian AI data centre",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Google has halted construction of a Belgian AI data centre, which the legal dispute describes as illegal, amid growing opposition to data centres over environmental concerns.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+              "video": null
+            },
+            {
+              "title": "Spaniards vote in general election with PM Sanchez in tight race",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Spaniards voted in a general election after Prime Minister Sánchez called a snap vote following MPs' rejection of housing law changes.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+              "video": null
+            },
+            {
+              "title": "Israeli leadership rivals begin talks to break election deadlock",
+              "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting to try to break Israel's election deadlock, after Netanyahu proposed a unity government.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
+              "video": null
+            },
+            {
+              "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "UN COP31 climate talks collapsed without agreement on fossil fuel language, after several countries and the EU would not accept a proposal without it.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
+              "video": null
+            },
+            {
+              "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Federal regulators closed United Fidelity Bank, the seventh U.S. bank to fail this year, according to the FDIC.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4484x2990+0+0/resize/4484x2990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F7d%2F4358bf5945d28454ddfd136ee7c3%2Fap26332593571635.jpg",
+              "video": null
+            },
+            {
+              "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Taiwan's local elections focused on bread-and-butter issues, and the results will test the island's political landscape before the 2028 presidential race.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "An explosion at a school in eastern Afghanistan killed 10 and wounded 110, according to local officials who said the blast appeared to come from a neighboring explosives depot.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2Fc6%2F4beced57455cb8ff17967d24abb2%2Fap26332491052304.jpg",
+              "video": null
+            },
+            {
+              "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+              "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The murder trial of former Philippine president Rodrigo Duterte will reopen memories of the anti-drug campaign, offering victims a form of accountability.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Simon Willison argues that code-driven illustrations from frontier LLMs are often more useful than output from dedicated image models, relevant to your design and BIM workflows.",
+              "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+              "video": null
+            },
+            {
+              "title": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+              "url": "https://www.anthropic.com/news/public-benefit-fund",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic is committing a portion of its shares to a new Public Benefit Fund whose stake grows with the company. Directly about Anthropic's structure.",
+              "image": "https://assets.claude.com/f3afec5c5951eebed280125c907ef53524024eba.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+              "url": "https://www.anthropic.com/news/s1-sec",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has filed an S-1 with the SEC for a proposed initial public offering of Class A common stock.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has announced the closing of its initial public offering, including full exercise of the underwriters' option, and a concurrent private placement.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "obra/superpowers",
+              "url": "https://github.com/obra/superpowers",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "Superpowers is a trending agentic skills framework and development methodology for coding agents, matching your work building tools with Claude.",
+              "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+              "video": null
+            },
+            {
+              "title": "HKUDS/CLI-Anything",
+              "url": "https://github.com/HKUDS/CLI-Anything",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "CLI-Anything is a trending project aiming to make software agent-native through command-line interfaces, a useful idea for personal tool building.",
+              "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+              "video": null
+            },
+            {
+              "title": "nexu-io/opengame",
+              "url": "https://github.com/nexu-io/opengame",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "Opengame is a popular new repo that turns coding agents such as Claude Code into a full-stack AI game studio, with 3,000+ stars.",
+              "image": "https://opengraph.githubassets.com/1/nexu-io/opengame",
+              "video": null
+            },
+            {
+              "title": "AI for Science expands to foundations and research institutions",
+              "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic says its AI for Science program is expanding to foundations and research institutions.",
+              "image": "https://assets.claude.com/470508b8c3c653e1e53e59e9818e8e63761dc4b6.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
+              "url": "http://www.espn.com/nba/recap?gameId=401910050",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "The Rockets beat a short-handed 76ers 131-93, with Alperen Sengun scoring 21 and Amen Thompson adding 20.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910050.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Kevin Durant reaches 33,000 points as Rockets beat Suns",
+              "url": "http://www.espn.com/nba/recap?gameId=401909323",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Kevin Durant scored 20 points to reach 33,000 career points as the Rockets beat the Suns 116-104.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909323.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
+              "url": "https://www.espn.com/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "The Braves re-signed right-hander Tyler Mahle and utility man Mauricio Dubón, both acquired by trade over the past year.",
+              "image": "https://a.espncdn.com/photo/2026/1007/r1727556_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Mahle staying with Braves on 2-year, $40 million deal",
+              "url": "https://www.mlb.com/braves/news/tyler-mahle-braves-contract",
+              "source": "MLB.com Braves",
+              "topic": "Sports",
+              "note": "Mahle is staying with the Braves on a 2-year, $40 million deal.",
+              "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/uisf2feud3jgf2mewzy0.jpg",
+              "video": null
+            },
+            {
+              "title": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
+              "url": "https://www.mlb.com/braves/news/mauricio-dubon-contract-braves",
+              "source": "MLB.com Braves",
+              "topic": "Sports",
+              "note": "Dubón agreed to a 3-year, $30 million deal to stay in Atlanta.",
+              "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/gtmtthsqqzyvah8nxi9e.jpg",
+              "video": null
+            },
+            {
+              "title": "Brock Purdy OUT, Mac Jones to Start vs. Seahawks | Practice Report #SEAvsSF",
+              "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "Brock Purdy is out for the 49ers, with Mac Jones starting against the Seahawks, according to the team's practice report.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/gulydcx8pjdrm6yoxvql.png",
+              "video": null
+            },
+            {
+              "title": "Felony charges dropped against ex-UFC fighter Anthony Smith",
+              "url": "https://www.espn.com/mma/story/_/id/50599581/former-ufc-fighter-anthony-smith-felony-charges-dropped",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Felony charges were dropped against former UFC light heavyweight Anthony Smith over an alleged domestic violence incident in Nebraska.",
+              "image": "https://a.espncdn.com/photo/2026/0729/r1694919_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
+              "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Grades and analysis on the 2026-27 MLB free agency signings and offseason trades, relevant to the Braves' hot stove moves.",
+              "image": "https://a.espncdn.com/photo/2026/1005/r1726115_1296x729_16-9.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "Open Doors Atlanta raises $5.1 million for housing insecurity campaign",
+              "url": "https://roughdraftatlanta.com/2026/11/28/open-doors-atlantas-milestone-raised/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Open Doors Atlanta raised more than $5.1 million in the first half of 2026 toward its three-year campaign to secure permanent housing.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/pexels-photo-29094497-429x600.jpeg",
+              "video": null
+            },
+            {
+              "title": "The Ansley School purchases historic East Point warehouse for new campus",
+              "url": "https://roughdraftatlanta.com/2026/11/28/ansley-school-buys-buggyworks-warehouse/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "The Ansley School bought the historic 45,000-square-foot Buggyworks warehouse in East Point to become a permanent K–8 campus opening for 2027–28.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/Buggyworks-via-Google-600x413.png",
+              "video": null
+            },
+            {
+              "title": "Deed theft concerns land at Fulton County Commission",
+              "url": "https://saportareport.com/deed-theft-concerns-land-at-fulton-county-commission/columnists/adrianne-murchison/adrianne-murchison/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "Incoming Fulton County commissioners are expected to address deed theft targeting elderly homeowners, which advocates say can involve strangers or family members.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/alexas_fotos-6W1voPFLfrc-unsplash-scaled.jpg?fit=1024%2C683&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Georgia Council for the Arts awards grant funding to 80 organizations",
+              "url": "https://roughdraftatlanta.com/2026/11/28/georgia-arts-grants-announced/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "The Georgia Council for the Arts awarded fiscal year 2027 grants to 80 organizations in 65 counties, including rural communities.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/07/image003-1-600x315.jpg",
+              "video": null
+            },
+            {
+              "title": "WATCH: Community organizer arrested while distributing food",
+              "url": "https://saportareport.com/watch-community-organizer-arrested-while-distributing-food/media/teresa/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "A SaportaReport fellow describes reporting on a community organizer arrested while distributing groceries in Atlanta's Pittsburgh neighborhood.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-3.05.00-PM.png?fit=634%2C1024&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Looking for a Christmas tree? Here’s what’s grown in Georgia, including some sustainable options.",
+              "url": "https://roughdraftatlanta.com/2026/11/27/georgia-christmas-tree-farms-sustainable-options/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Rough Draft Atlanta looks at what Christmas trees grow in Georgia and how to choose one with the environment in mind.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/christmas-tree-farm-covington-georgia-2026-600x488.webp",
+              "video": null
+            },
+            {
+              "title": "🌲 Parade + tree lighting",
+              "url": "https://roughdraftatlanta.com/2026/11/28/parade-tree-lighting/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Battery Atlanta hosts its 10th annual Tree Lighting, starting at 5 p.m. on Saturday, November 28.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/03/Rough-Draft-Newsletter-Website-Image_Updated-March-2026_Typewriter-600x400.png",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Nuuk Airport / ZESO Architects",
+              "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "ZESO Architects' Nuuk Airport responds to the harsh Arctic climate, a case study in building for extreme conditions.",
+              "image": "https://images.adsttc.com/media/images/6ae3/2e44/3271/8400/01d0/fba0/newsletter/AD_Nuuk_1.jpg?1793273441",
+              "video": null
+            },
+            {
+              "title": "Malling Dampmølle Housing Complex / CEBRA",
+              "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "CEBRA's Malling Dampmølle housing complex integrates 52 dwellings on the site of a historic steam mill near Aarhus.",
+              "image": "https://images.adsttc.com/media/images/65f3/0c27/4ad7/6955/7bcf/0291/newsletter/malling-dampmolle-housing-complex-cebra_3.jpg?1710427188",
+              "video": null
+            },
+            {
+              "title": "Kiosk Tegelbacken / DinellJohansson",
+              "url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "DinellJohansson's Kiosk Tegelbacken creates new public green squares and a refurbished quayside in central Stockholm, in collaboration with the city.",
+              "image": "https://images.adsttc.com/media/images/6ae3/630d/3a16/4b00/01b5/dfeb/newsletter/10.jpg?1793286946",
+              "video": null
+            },
+            {
+              "title": "Borrowed References, Local Languages: Blended Styles on Latin American Façades",
+              "url": "https://www.archdaily.com/1189051/borrowed-references-local-languages-blended-styles-on-latin-american-facades",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "ArchDaily examines how classical and other borrowed architectural references blend with local languages on Latin American façades.",
+              "image": "https://images.adsttc.com/media/images/6b04/bbcb/2bc2/8501/8901/2abc/newsletter/from-architectural-references-to-local-identity-three-cases-in-latin-america_4.jpg?1795472338",
+              "video": null
+            },
+            {
+              "title": "Private Villa Ten KUMANO / Horibe Associates",
+              "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Horibe Associates' Private Villa Ten in Hannan City, Osaka, is designed around its mountainside topography and views of Osaka Bay.",
+              "image": "https://images.adsttc.com/media/images/6b04/89e5/dd54/ea01/8880/ef4f/newsletter/private-villa-ten-kumano-horibe-associates_1.jpg?1795459574",
+              "video": null
+            },
+            {
+              "title": "Maka Coffee Shop / INS Studio",
+              "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "INS Studio's Maka Coffee Shop turns a 100-square-meter vacant urban lot in Indonesia into a place for gathering and informal co-working.",
+              "image": "https://images.adsttc.com/media/images/6b09/901a/3a16/4b00/0109/3129/newsletter/maka_21.jpg?1795788956",
+              "video": null
+            },
+            {
+              "title": "Shenzhen UDC Multifunctional Space / of gaaarden design",
+              "url": "https://www.archdaily.com/1189267/shenzhen-udc-multifunctional-space-of-gaaarden-design",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "gaaarden design's Shenzhen UDC blurs the boundaries between office, retail and social space in a high-rise in Qianhai.",
+              "image": "https://images.adsttc.com/media/images/6b07/ceab/62b6/4801/886c/41f7/newsletter/shenzhen-udc-multifunctional-space-of-gaaarden-design_24.jpg?1795673787",
+              "video": null
+            },
+            {
+              "title": "S House / BOV ESTUDIO / BOV ESTUDIO",
+              "url": "https://www.archdaily.com/1189382/s-house-bov-estudio-bov-estudio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "BOV Estudio's S House in Ayllón reunites a divided 1910 family home and opens its facade onto a courtyard.",
+              "image": "https://images.adsttc.com/media/images/6b09/c3d9/3a16/4b00/0109/3322/newsletter/BOV_Estudio_-_Casa_S___Javier_Bravo_245.jpg?1795802091",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+              "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA astronaut Andre Douglas, Artemis III mission specialist, visited the Vehicle Assembly Building, where SLS will use four RS-25 engines on Artemis III.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg?w=2048",
+              "video": null
+            },
+            {
+              "title": "Will my glacier go extinct? Interview with Lander Van Tricht",
+              "url": "https://news.mongabay.com/2026/11/will-my-glacier-go-extinct-interview-with-lander-van-tricht/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Mongabay interviews glaciologist Lander Van Tricht about a tool projecting that some glaciers may disappear within decades, and public reactions to it.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/25220523/Trail_to_Morteratsch_Glacier_in_2012_July-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+              "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's Astronomy Picture of the Day shows Barnard 68, a dark molecular cloud, a view of the dense dust that forms stars.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Australia’s legless geckos evolved like snakes did",
+              "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "Science News reports that Australia's legless pygopod geckos evolved in a path more like snakes than other legless lizards.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111726_JB_pygopods_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "International Jaguar Day: Big cats hold on at the edges of their range",
+              "url": "https://news.mongabay.com/short-article/2026/11/international-jaguar-day-big-cats-hold-on-at-the-edges-of-their-range/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "On International Jaguar Day, Mongabay reports on jaguars holding on at the edges of their range across the Americas.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/05/14112946/female-jaguar-was-seized-from-a-businessman-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "‘Vote for trees’: Taiwan community pins hope on ‘Forest Grandma’ to save beloved woods",
+              "url": "https://news.mongabay.com/2026/11/vote-for-trees-taiwan-community-pins-hope-on-forest-grandma-to-save-beloved-woods/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "A 83-year-old Taiwanese woman known as Forest Grandma leads local efforts to save a beloved wooded former sugar factory site.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27132651/IMG_2918-horizontal-768x512.jpeg",
+              "video": null
+            },
+            {
+              "title": "In Republic of Congo, residents and a scientist take on a fight against lead pollution",
+              "url": "https://news.mongabay.com/2026/11/in-republic-of-congo-residents-and-a-scientist-take-on-a-fight-against-lead-pollution/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Residents of Pointe-Noire, Republic of Congo, have filed a civil claim over lead pollution allegedly caused by a foundry.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/11/27095605/Blood-tests-in-2023-768x512.png",
+              "video": null
+            },
+            {
+              "title": "Shivelyuch Socked In",
+              "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA imagery shows the Shiveluch volcano on Kamchatka with its summit caldera visible above a cloud layer.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108.jpg?w=1440&h=960&fit=clip",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+      "published": "2026-11-27T18:45:00+00:00"
+    },
+    {
+      "title": "OCPP, LLC. voluntarily removes OC Raw Freeze Dried Chicken Hearts from the market because of potential health risk.",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
+      "published": "2026-11-26T01:49:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "He who receives a benefit with gratitude, repays the first installment of it.",
+    "who": "Seneca",
+    "about": "Roman statesman and Stoic philosopher",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 131–93 vs PHI",
+      "last_date": "Nov 28",
+      "next": "Mon Nov 30 vs LAL",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910050/76ers-rockets",
+      "recent": [
+        "W 131–93 vs PHI · Nov 28",
+        "W 116–104 vs PHX · Nov 25",
+        "W 116–104 vs LAC · Nov 23"
+      ],
+      "upcoming": [
+        "Mon Nov 30 vs LAL",
+        "Tue Dec 1 vs TOR",
+        "Sun Dec 6 vs PHX"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 35–10 vs MIN",
+      "last_date": "Nov 22",
+      "next": "Sun Nov 29 vs SEA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers",
+      "recent": [
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15",
+        "W 38–17 vs LV · Nov 8"
+      ],
+      "upcoming": [
+        "Sun Nov 29 vs SEA",
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR"
+      ]
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Hacker News front page",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<H"
+    }
+  ],
+  "usage": {
+    "input_tokens": 70442,
+    "output_tokens": 12636
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "Left-Wing Politics For Idiots: Chuck Schumer",
+          "url": "https://www.youtube.com/watch?v=Xg2EYH3NNJc",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Covers the upcoming December 1 Senate Democratic leader vote between Chuck Schumer and Chris Van Hollen, with a call-your-senator action step.",
+          "image": "https://i1.ytimg.com/vi/Xg2EYH3NNJc/hqdefault.jpg",
+          "video": "Xg2EYH3NNJc"
+        },
+        {
+          "title": "GOP Operative BUSTED Staging Anti-Trump Attack On Herself",
+          "url": "https://www.youtube.com/watch?v=y5WVoyKfUoQ",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Claims a Republican operative staged an attack on herself; the summary is mostly a call-in line, so the claim is unverified here.",
+          "image": "https://i2.ytimg.com/vi/y5WVoyKfUoQ/hqdefault.jpg",
+          "video": "y5WVoyKfUoQ"
+        },
+        {
+          "title": "Dave Rubin ODs On Russell Brand Copium",
+          "url": "https://www.youtube.com/watch?v=uVYlqFjyI-o",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Commentary on Dave Rubin and Russell Brand, from a daily talk-show livestream that the summary does not describe in detail.",
+          "image": "https://i2.ytimg.com/vi/uVYlqFjyI-o/hqdefault.jpg",
+          "video": "uVYlqFjyI-o"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "Honoring a Legacy of Service: Brant Boyer | My Cause My Cleats",
+          "url": "https://www.youtube.com/watch?v=FuX-f1V3faY",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers special teams coordinator Brant Boyer discusses his grandfathers' military service and his support for veterans through Warriors & Quiet Waters.",
+          "image": "https://i3.ytimg.com/vi/FuX-f1V3faY/hqdefault.jpg",
+          "video": "FuX-f1V3faY"
+        },
+        {
+          "title": "Lifting as You Climb: Osa Odighizuwa | My Cause My Cleats",
+          "url": "https://www.youtube.com/watch?v=8MPBoJFdXUo",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers defensive lineman Osa Odighizuwa explains how being raised by a single mother led him to start the Odighizuwa Foundation.",
+          "image": "https://i1.ytimg.com/vi/8MPBoJFdXUo/hqdefault.jpg",
+          "video": "8MPBoJFdXUo"
+        },
+        {
+          "title": "Alex Pereira vs Sean Strickland | FULL FIGHT",
+          "url": "https://www.youtube.com/watch?v=w-6YzpCnT5g",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "Full replay of the July 2022 UFC 276 fight between Alex Pereira and Sean Strickland.",
+          "image": "https://i4.ytimg.com/vi/w-6YzpCnT5g/hqdefault.jpg",
+          "video": "w-6YzpCnT5g"
+        },
+        {
+          "title": "Arman Tsarukyan, Henry Cejudo REACT To RAF 15 Wins, Preview Upcoming Match | MMA Fighting",
+          "url": "https://www.youtube.com/watch?v=ZrpCPyzmYzE",
+          "source": "MMA Fighting",
+          "topic": "Sports",
+          "note": "Arman Tsarukyan and Henry Cejudo react to RAF 15 wrestling results in Chicago and preview Tsarukyan's next match.",
+          "image": "https://i3.ytimg.com/vi/ZrpCPyzmYzE/hqdefault.jpg",
+          "video": "ZrpCPyzmYzE"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "How to Level Your Floors (Before They FAIL!)",
+          "url": "https://www.youtube.com/watch?v=lNaspE45_jI",
+          "source": "Home RenoVision DIY",
+          "topic": "Make & Cook",
+          "note": "Walkthrough of leveling an uneven floor in an older home, covering subfloor prep, priming, and pouring self-leveling compound.",
+          "image": "https://i1.ytimg.com/vi/lNaspE45_jI/hqdefault.jpg",
+          "video": "lNaspE45_jI"
+        }
+      ]
+    }
+  ],
+  "week": {
+    "from": "2026-11-23",
+    "to": "2026-11-29",
+    "headline": "Anthropic closes IPO; COP31 ends without deal; 49ers 9-1",
+    "summary": "Anthropic closed its initial public offering this week. It then said it is committing a portion of its shares to a new Public Benefit Fund whose stake grows with the company. On the platform side, Claude Opus 4.5 will be retired on the API on January 22, 2027, and Anthropic recommends moving to Opus 5.5. Enterprise Frontier Safeguards also launched in beta. In architecture tech, AEC Magazine and BIM Pure both covered Motif, an agentic BIM modeling app, and Nomic is extending AI agents into Revit and AutoCAD. Science News reported that a mathematician working with AI has apparently settled the Riemann hypothesis.\n\nIn world news, COP31 ended without a deal after the longest climate talks in UN history. Countries split over fossil fuel language. Fighting in the Russia-Ukraine war spread to more places, including missile strikes in Poland and a Russian warship sunk in a Libyan port. Democrats won at least 258 House seats, their largest majority since 1992, and Republicans are debating the party's direction. The UK-EU treaty includes a 10-year termination clause. Spain held a general election on Sunday.\n\nIn Atlanta, the city's zoning committee denied a request for a condo tower in Old Fourth Ward. Zoox began a limited robotaxi service in northwest Atlanta, and Gov.-elect Keisha Lance Bottoms set her inauguration for Jan. 12. The 49ers beat the Vikings 35-10 to reach 9-1, but Brock Purdy's ankle injury means Mac Jones starts against Seattle. Kevin Durant passed 33,000 career points, and the Rockets later beat the 76ers 131-93. You liked no stories this week.",
+    "top": [
+      {
+        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+        "url": "https://www.anthropic.com/news/ipo-close",
+        "source": "Anthropic news",
+        "topic": "Tech & AI",
+        "note": "Anthropic closed its IPO, with underwriters fully exercising their option for additional shares, plus a concurrent private placement.",
+        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "video": null
+      },
+      {
+        "title": "Claude Platform release notes — November 23, 2026",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation",
+        "source": "Claude Platform release notes",
+        "topic": "Tech & AI",
+        "note": "Claude Opus 4.5 leaves the API on January 22, 2027; Anthropic recommends migrating to Claude Opus 5.5.",
+        "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+        "video": null
+      },
+      {
+        "title": "Nomic extends AI agents into CAD drafting and BIM",
+        "url": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
+        "source": "AEC Magazine",
+        "topic": "Architecture",
+        "note": "Nomic is extending AI agents into CAD drafting and BIM, generating native files and automating drawing revisions in Revit and AutoCAD.",
+        "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+        "video": null
+      },
+      {
+        "title": "Math’s holy grail, the Riemann hypothesis, appears solved with AI’s help",
+        "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
+        "source": "Science News",
+        "topic": "Science & Nature",
+        "note": "A human mathematician working with AI has apparently settled the 167-year-old Riemann hypothesis, Science News reports.",
+        "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_KHEC_Riemann_main.jpg?w=800",
+        "video": null
+      },
+      {
+        "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+        "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+        "source": "NPR News",
+        "topic": "World",
+        "note": "COP31 ended without agreement after several countries and the E.U. rejected a final proposal that left out fossil fuel language.",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4007x2671+0+0/resize/4007x2671!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2Fc7%2Fc29cb7ef4ed28f536dbb8f2a223f%2Fap26324395910618.jpg",
+        "video": null
+      }
+    ],
+    "liked": [],
+    "suggestions": [
+      {
+        "change": "Drop the 'Atlanta Braves' source and keep 'MLB.com Braves' for Braves coverage.",
+        "reason": "There were no likes to go on, but this week that feed gave general MLB items like the Tigers' Ha-Seong Kim signing (w63), while MLB.com Braves covered the team directly."
+      },
+      {
+        "change": "Add a profile line: 'For the 49ers, keep to game results, injuries and major roster moves.'",
+        "reason": "The 49ers sources gave about a dozen stories this week, more than any other team, and with no likes there is nothing to show you want that much."
+      },
+      {
+        "change": "Add a profile line: 'In Architecture, favor AI-in-BIM and Revit stories over ArchDaily project profiles.'",
+        "reason": "ArchDaily gave most Architecture stories this week, while the AI-in-BIM items came only from AEC Magazine and BIM Pure (w28, w45, w90); there were no likes to confirm a preference."
+      },
+      {
+        "change": "Add a profile line: 'Show each story once, even if a source repeats it on another day.'",
+        "reason": "NPR Politics ran the 1789 Capital story twice (w35, w58), and two Claude Platform release note items shared the same title (w26, w30)."
+      }
+    ]
+  }
+}
