@@ -1,0 +1,976 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Tuesday, December 1, 2026",
+  "generated_at": "2026-12-01T05:00:23-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Tuesday, December 1. Our lead story is from Anthropic. The company says it has found theoretical weaknesses in encryption technology. It says the results have no consequences for the security systems in use today. But it says they raise questions about the future of online security. Nothing that protects data right now is described as broken. Now the front page. The Canadian government says it detected unauthorized activity in its networks that apparently involved artificial intelligence tools. It warns that some public websites and services may go offline. In Washington, Senate Democrats are choosing between Schumer and Van Hollen for majority leader. They are due to take control of the chamber in January. In basketball, Alperen Sengun scored twenty-seven points and Amen Thompson added twenty-two. The Houston Rockets beat the Lakers one hundred ten to one hundred five for their fourth straight win. For Claude builders, Claude Sonnet 4.5 is retired on the Claude API. Requests to it now return an error. Anthropic recommends upgrading to Claude Sonnet 5.5. Now the sections. In tech, Simon Willison built a small tool to track his weekly Claude Code allowance. Fast mode for Claude Opus 4.8 has been removed. And a trending repository offers a skills framework for coding agents. In politics, The Lever reports on a proposed rule that would steer retirement investments toward fossil fuels. Three new forecasts show higher interest costs and bigger federal deficits over the next decade. In world news, Kim Jong Un has arrived in Beijing for his first state visit to China. A US judge has paused the planned execution of Nidal Hasan. And Ukrainians are adapting to Russian attacks on their railways. In sports, Mauricio Dubón has signed a three-year, thirty million dollar deal to stay with the Braves. Kyle Shanahan says Brock Purdy could return to practice as early as Wednesday. The Rockets host Toronto tonight. In Atlanta, demolition has begun at Mall West End. Opposition is growing to a proposed tower beside a popular intown park. And Governor Kemp has extended the gas tax suspension through December thirtieth. In architecture, BIM Pure released new Revit door and window collections. ArchDaily looks at how wood changes across a building. In science, simulations suggest a nuclear blast in space could disable about ninety-nine percent of satellites in low Earth orbit within two weeks. Today's NASA picture shows the asteroids Didymos and Dimorphos after impact. And community projects are helping restore lost oyster reefs. That is the brief. Have a good day.",
+  "lead": {
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "note": "Anthropic says it has found theoretical weaknesses in encryption technology. The company says the results have no consequences for the security systems in use today. It does say they raise questions about the future of online security. In plain terms, nothing that protects people's data right now is described as broken. The finding points to where the risk could lie later. That makes it worth watching for anyone who builds software tools and depends on encryption, even if no action is needed now. The story comes from the BBC, and the summary gives few technical details, so the main takeaway is the company's own framing: a theoretical weakness today, with open questions about what comes next for online security.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+    "video": null,
+    "headline": "Anthropic Flags Theoretical Weakness in Encryption",
+    "decks": [
+      "Anthropic says results do not affect today's security systems.",
+      "Findings raise questions about the future of online security.",
+      "The weaknesses are described as theoretical."
+    ]
+  },
+  "front": [
+    {
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "source": "NPR News",
+      "topic": "World",
+      "note": "The Canadian government says it detected unauthorized activity in its networks apparently involving AI tools, and warns some public websites and services may go offline.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2F6b%2F228d1da5469cad025bd031961158%2Fap26334807333462.jpg",
+      "video": null
+    },
+    {
+      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/senate-democrats-to-pick-between-schumer-and-van-hollen-for-their-majority-leader",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "note": "Senate Democrats choose between Schumer and Van Hollen for majority leader, ahead of taking control of the chamber in January.",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "video": null
+    },
+    {
+      "title": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
+      "url": "http://www.espn.com/nba/recap?gameId=401910064",
+      "source": "Houston Rockets",
+      "topic": "Sports",
+      "note": "Alperen Sengun scored 27 and Amen Thompson added 22 as the Rockets beat the Lakers 110-105 for a fourth straight win.",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910064.png?templateId=espn.applewatch.awayhome.1",
+      "video": null
+    },
+    {
+      "title": "Claude Platform release notes — November 30, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement",
+      "source": "Claude Platform release notes",
+      "topic": "Tech & AI",
+      "note": "Claude Sonnet 4.5 is retired on the Claude API, and requests to it now return an error; Anthropic recommends upgrading to Claude Sonnet 5.5.",
+      "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "Week Progress",
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+          "source": "Simon Willison",
+          "topic": "Tech & AI",
+          "note": "Simon Willison built a small tool to visualize progress through his weekly Claude Code allowance, a handy example of a very specific personal tool.",
+          "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp",
+          "video": null
+        },
+        {
+          "title": "Claude Platform release notes — November 30, 2026",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
+          "source": "Claude Platform release notes",
+          "topic": "Tech & AI",
+          "note": "Fast mode for Claude Opus 4.8 is removed; requests using it return an error, so API users must drop the speed setting or migrate to Opus 5.5.",
+          "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+          "video": null
+        },
+        {
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "A trending repository offering a skills framework and development methodology for coding agents, relevant to anyone building tools with AI.",
+          "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "Trump Wants Your 401(k) Betting On Fossil Fuels",
+          "url": "https://www.levernews.com/trumps-anti-esg-rule-could-erase-billions-from-workers-401-k-s/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports on a newly proposed rule that would steer workers' retirement investments away from climate-friendly companies and toward fossil fuels.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/HERO-Images--3--2.jpg",
+          "video": null
+        },
+        {
+          "title": "Democrats Clear The Path For Trump’s Court-Packing",
+          "url": "https://www.levernews.com/democrats-clear-the-path-for-trumps-court-packing/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports that no Senate Democrat moved to block the Republican lame-duck judicial confirmations.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/HERO-Images--1-.jpg",
+          "video": null
+        },
+        {
+          "title": "3 new forecasts raise alarms about the federal government's financial future",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058230/3-new-forecasts-raise-alarms-about-the-federal-governments-financial-future",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "Three new forecasts all show higher interest costs and bigger federal deficits over the next decade.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Kim Jong Un has arrived in Beijing for his first state visit to China, as questions persist over ties given his focus on Russia.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg",
+          "video": null
+        },
+        {
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "A US judge has paused the planned firing squad execution of Nidal Hasan, who was scheduled to be executed Thursday for the 2009 Fort Hood attack.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+          "video": null
+        },
+        {
+          "title": "Ukrainians adapt to Russian attacks on railway system",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+          "source": "NPR World",
+          "topic": "World",
+          "note": "With planes grounded since the war began, Ukrainians rely on trains, and Russia has begun targeting moving trains in attacks.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
+          "url": "https://www.mlb.com/braves/news/mauricio-dubon-contract-braves",
+          "source": "MLB.com Braves",
+          "topic": "Sports",
+          "note": "Mauricio Dubón gets a 3-year, $30 million deal to stay with the Braves.",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/gtmtthsqqzyvah8nxi9e.jpg",
+          "video": null
+        },
+        {
+          "title": "49ers optimistic QB Purdy will return to practice this week",
+          "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Kyle Shanahan said Brock Purdy could return to practice as early as Wednesday.",
+          "image": "https://a.espncdn.com/photo/2026/1123/r1750062_600x400_3-2.jpg",
+          "video": null
+        },
+        {
+          "title": "Houston hosts Toronto following Barnes' 41-point performance",
+          "url": "http://www.espn.com/nba/preview?gameId=401910072",
+          "source": "Houston Rockets",
+          "topic": "Sports",
+          "note": "The 16-5 Rockets, second in the West, host Toronto, which is 8-11, after Barnes' 41-point game.",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Mall West End demo; Sweet Auburn; ATL as 'must-see holiday destination'",
+          "url": "https://atlanta.urbanize.city/post/mall-west-end-demolition-sweet-auburn-atl-must-see-holiday-destination",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Demolition has begun at Mall West End, starting a long-pending redevelopment of the site.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2024-10/One%20West%20End%2C%20Mall%20West%20End%20street.png?itok=12j1xDlR",
+          "video": null
+        },
+        {
+          "title": "Opposition mounts for tower proposal over popular intown greenspace",
+          "url": "https://atlanta.urbanize.city/post/old-fourth-ward-condo-tower-opposition-mounts-tower-proposal-over-park",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Opposition is growing to a proposed high-rise housing tower beside a popular intown park as it nears a final vote.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-11/687%20Angier%20Ave.%20and%20707%20Angier%20Ave.%20NE%20.png?itok=nXK161Du",
+          "video": null
+        },
+        {
+          "title": "Gov. Kemp extends gas tax suspension through Dec. 30",
+          "url": "https://roughdraftatlanta.com/2026/11/30/kemp-extends-georgia-gas-tax/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "Gov. Kemp extended the Georgia gas tax suspension through Dec. 30, as fuel prices come down from record highs.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/07/gas-pump-600x367.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "New Features: Revit Doors Collection V1.4 & Windows Collection V1.5",
+          "url": "https://www.bimpure.com/blog/new-features-revit-doors-collection-v1-4-windows-collection-v1-5",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "BIM Pure released Doors Collection V1.4 and Windows Collection V1.5 for Revit 2022 to 2027, in metric and imperial.",
+          "image": "https://cdn.sanity.io/images/cxb5sb0k/production/152ca2e7a9049094498cf6106d8ebeb6e5d29546-2383x948.png?w=1400",
+          "video": null
+        },
+        {
+          "title": "How Wood Changes Across a Building",
+          "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "A look at the different roles wood plays across buildings, from the Aspen Art Museum facade to the Guggenheim Bilbao floors.",
+          "image": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/newsletter/how-wood-changes-across-a-building_12.jpg?1794312862",
+          "video": null
+        },
+        {
+          "title": "The Lodge House / MM++ architects",
+          "url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "The Lodge House by MM++ architects pairs brutalist form with a flexible wooden slat facade that opens and closes.",
+          "image": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/newsletter/0576.jpg?1796036378",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "A nuclear explosion in space could devastate most of Earth’s satellites",
+          "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "Simulations suggest a nuclear blast in space could knock out roughly 99 percent of low Earth orbit satellites within two weeks.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_NO_LEO-detonation_main.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "Today's NASA Astronomy Picture of the Day shows the asteroids Didymos and Dimorphos after impact.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&h=1074&fit=clip",
+          "video": null
+        },
+        {
+          "title": "Small community projects are helping bring the world’s lost oyster reefs back",
+          "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
+          "source": "Mongabay",
+          "topic": "Science & Nature",
+          "note": "Small community projects, including one in Louisiana's Pointe-au-Chien, are helping bring lost oyster reefs back.",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072143/Cover_PAC_CRCL-768x512.png",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Morning news brief",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6054037/morning-news-brief",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "SCOTUS to decide whether a pilot's plane being confiscated over beer was excessive",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058115/scotus-to-decide-whether-a-pilots-plane-being-confiscated-over-beer-was-excessive",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/senate-democrats-to-pick-between-schumer-and-van-hollen-for-their-majority-leader",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Sen. Bernie Sanders' senior advisor on the upcoming Democratic Senate leadership vote",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/sen-bernie-sanders-senior-advisor-on-the-upcoming-democratic-senate-leadership-vote",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "3 new forecasts raise alarms about the federal government's financial future",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6058230/3-new-forecasts-raise-alarms-about-the-federal-governments-financial-future",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "The future of abortion policy in Texas",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "These identical twins are making history, with one replacing the other in Congress",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4002x3001+255+0/resize/4002x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F5e%2Fd059eb4e4ad0bf1c7d8563839855%2F20261117-dctwincongress-aschukar-032.JPG",
+              "video": null
+            },
+            {
+              "title": "Anthropic has found a theoretical way to crack advanced encryption",
+              "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fa5%2F6f950459473bb52ab423428ce6eb%2Fgettyimages-2307043789.jpg",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+              "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg",
+              "video": null
+            },
+            {
+              "title": "Ukrainians adapt to Russian attacks on railway system",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+              "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
+              "video": null
+            },
+            {
+              "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+              "video": null
+            },
+            {
+              "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+              "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+              "video": null
+            },
+            {
+              "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+              "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ab0f/live/27105c30-ed56-11f1-9331-5f10f19f68d9.jpg",
+              "video": null
+            },
+            {
+              "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9e0a/live/f7f38500-0d5c-11f1-b5e2-dd58fc65f0f6.jpg",
+              "video": null
+            },
+            {
+              "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3951x2664+0+0/resize/3951x2664!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fcf%2F4103fa0c42b89acaf6981bf05e00%2Fap26335195868057.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "It seems a Gemini ban might not be limited to just Gemini",
+              "url": "https://flaviocopes.com/google-ai-account-bans/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg?v=09b28201",
+              "video": null
+            },
+            {
+              "title": "Hetzner Inference API",
+              "url": "https://www.hetzner.com/ai/inference-api/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "Bob's Company",
+              "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png",
+              "video": null
+            },
+            {
+              "title": "C++ Needs to Catch Up, and Fast",
+              "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://substackcdn.com/image/fetch/$s_!LwKe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F508dd6ee-e24b-4c88-942f-ec10f9c7deec_1280x720.jpeg",
+              "video": null
+            },
+            {
+              "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+              "url": "https://blog.cloudflare.com/open-clairic/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+              "video": null
+            },
+            {
+              "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+              "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://bloximages.newyork1.vip.townnews.com/local3news.com/content/tncms/assets/v3/editorial/1/94/194bc6e5-67cd-57e0-9cf9-ee66f381e067/6b0e2ec1e4278.preview.jpg?crop=1068%2C561%2C0%2C79",
+              "video": null
+            },
+            {
+              "title": "Post-quantum cryptography is still safe",
+              "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png",
+              "video": null
+            },
+            {
+              "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+              "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "",
+              "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "Houston hosts Toronto following Barnes' 41-point performance",
+              "url": "http://www.espn.com/nba/preview?gameId=401910072",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Sengun powers the Rockets past the Lakers 110-105 for their 4th straight win",
+              "url": "http://www.espn.com/nba/recap?gameId=401910064",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910064.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Rockets down the Lakers at home",
+              "url": "https://www.espn.com/video/clip/_/id/50649984/rockets-lakers-home",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/85a6ce785f7a425fade569ab745373661337/85a6ce785f7a425fade569ab745373661337.jpg",
+              "video": null
+            },
+            {
+              "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
+              "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1130/r1753757_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Upton Stout's First Career Interception Sparks 49ers Comeback Victory",
+              "url": "https://www.49ers.com/news/upton-stout-s-first-career-interception-sparks-49ers-comeback-victory",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/u1zq59kp2wh8eueaosd1.png",
+              "video": null
+            },
+            {
+              "title": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
+              "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1201/r1753816_608x342_16-9.png",
+              "video": null
+            },
+            {
+              "title": "What the 49ers and Seahawks Had to Say After Week 12",
+              "url": "https://www.49ers.com/news/what-the-49ers-and-seahawks-had-to-say-after-week-12",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/fk2xqruo74995xjqxg52.png",
+              "video": null
+            },
+            {
+              "title": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
+              "url": "https://www.mlb.com/braves/news/mauricio-dubon-contract-braves",
+              "source": "MLB.com Braves",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/gtmtthsqqzyvah8nxi9e.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "A livable Atlanta must include sidewalks AND trees",
+              "url": "https://saportareport.com/a-livable-atlanta-must-include-sidewalks-and-trees/columnists/mariasmetro/maria_saporta/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/IMG_9729-scaled.jpeg?fit=1024%2C768&ssl=1",
+              "video": null
+            },
+            {
+              "title": "The long road back from the “extinction level event” of 2010",
+              "url": "https://saportareport.com/the-long-road-back-from-the-extinction-level-event-of-2010/columnists/tom/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/2010graphic.png?fit=1024%2C576&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Gov. Kemp extends gas tax suspension through Dec. 30",
+              "url": "https://roughdraftatlanta.com/2026/11/30/kemp-extends-georgia-gas-tax/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/07/gas-pump-600x367.png",
+              "video": null
+            },
+            {
+              "title": "Worth a Thousand Words",
+              "url": "https://saportareport.com/worth-a-thousand-words-2/media/stories-of-atlanta/lancerussell/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/215_Lane-Brothers.jpg?fit=1024%2C576&ssl=1",
+              "video": null
+            },
+            {
+              "title": "‘The Hunger Games: Sunrise on the Reaping’ is a solid entry into the franchise",
+              "url": "https://saportareport.com/the-hunger-games-sunrise-on-the-reaping-is-a-solid-entry-into-the-franchise-2/columnists/manderson/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/hunger-games-sunrise-on-the-reaping-photo-by-lionsgate.webp?fit=1024%2C527&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Mall West End demo; Sweet Auburn; ATL as 'must-see holiday destination'",
+              "url": "https://atlanta.urbanize.city/post/mall-west-end-demolition-sweet-auburn-atl-must-see-holiday-destination",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2024-10/One%20West%20End%2C%20Mall%20West%20End%20street.png?itok=12j1xDlR",
+              "video": null
+            },
+            {
+              "title": "Fulton advances funding to address gun violence as a public health crisis",
+              "url": "https://saportareport.com/fulton-advances-funding-to-address-gun-violence-as-a-public-health-crisis/columnists/adrianne-murchison/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-2.25.46-PM.png?fit=1024%2C756&ssl=1",
+              "video": null
+            },
+            {
+              "title": "At Park Pride, it all starts with Friends of the Park",
+              "url": "https://saportareport.com/at-park-pride-it-all-starts-with-friends-of-the-park/thought-leadership/people-places-parks/park-pride/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/Featured-Image-Community-Building1.jpg?fit=1024%2C768&ssl=1",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Crossing Borders with Bamboo and Palm: Building with the Garifuna in Honduras",
+              "url": "https://www.archdaily.com/1189032/crossing-borders-with-bamboo-and-palm-building-with-the-garifuna-in-honduras",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b03/8cb5/2bc2/8501/8901/265b/newsletter/taller-social-latinoamericano-tsl-2026-building-with-the-garifuna-community-in-honduras_3.jpg?1795394765",
+              "video": null
+            },
+            {
+              "title": "The Lodge House / MM++ architects",
+              "url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/newsletter/0576.jpg?1796036378",
+              "video": null
+            },
+            {
+              "title": "Ayujidda Nubian Guesthouse / Farah Faheem Studio",
+              "url": "https://www.archdaily.com/1189353/ayujidda-nubian-guesthouse-farah-faheem-studio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b09/a251/3a16/4b00/0109/3202/newsletter/18.jpg?1795793606",
+              "video": null
+            },
+            {
+              "title": "How Wood Changes Across a Building",
+              "url": "https://www.archdaily.com/1188398/how-wood-changes-across-a-building",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6af3/0a99/c23f/1f01/895a/ecf5/newsletter/how-wood-changes-across-a-building_12.jpg?1794312862",
+              "video": null
+            },
+            {
+              "title": "Shanghai Heytea Lab 2.0 First Store / dongqi Design",
+              "url": "https://www.archdaily.com/1189392/shanghai-heytea-lab-first-store-dongqi-design",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b0c/e30a/3a16/4b00/0109/345c/newsletter/dongqi_by_Yasu_Kojima_14.jpg?1796006767",
+              "video": null
+            },
+            {
+              "title": "Preñada House / FORarquitectura / FORarquitectura",
+              "url": "https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6afd/b93a/eabd/2a00/0193/1d4f/newsletter/JL250613FORARQ-CASAPREN_ADA-31.jpg?1795012939",
+              "video": null
+            },
+            {
+              "title": "Invernada House / Roberto Brotero Arquitetura / Roberto Brotero Arquitetura",
+              "url": "https://www.archdaily.com/1189426/invernada-house-roberto-brotero-arquitetura-roberto-brotero-arquitetura",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b0d/746a/3a16/4b00/0109/3691/newsletter/CA_Roberto_Brotero_Cunha02_WEB-30.jpg?1796043906",
+              "video": null
+            },
+            {
+              "title": "Ciprés de Agua House / Joaquín Soffia Vega Arquitectura / Joaquín Soffia Vega Arquitectura",
+              "url": "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b0d/a7cf/098c/a801/8ad3/49c9/newsletter/casa-cipres-de-agua-joaquin-soffia-vega-arquitectura_12.jpg?1796057073",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "We met a Vodun priestess while reporting in Benin",
+              "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "placeholder",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/01072257/Mongabay_Thumbnail_Vodun_Featured-338x512.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "published": "2026-11-30T12:20:00+00:00"
+    },
+    {
+      "title": "Abdallah Candies Issues a Voluntary Recall of Plain Chocolate Fudge Due to undeclared allergen",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
+      "published": "2026-11-27T18:45:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "Thought is great and swift and free, the light of the world, and the chief glory of man.",
+    "who": "Bertrand Russell",
+    "about": "British philosopher and mathematician",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 110–105 vs LAL",
+      "last_date": "Nov 30",
+      "next": "Tue Dec 1 vs TOR",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910064/lakers-rockets",
+      "recent": [
+        "W 110–105 vs LAL · Nov 30",
+        "W 131–93 vs PHI · Nov 28",
+        "W 116–104 vs PHX · Nov 25"
+      ],
+      "upcoming": [
+        "Tue Dec 1 vs TOR",
+        "Sun Dec 6 vs PHX",
+        "Thu Dec 10 at LAC"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 20–17 vs SEA",
+      "last_date": "Nov 29",
+      "next": "Sun Dec 6 at NYG",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "recent": [
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15"
+      ],
+      "upcoming": [
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC"
+      ]
+    }
+  ],
+  "source_errors": [],
+  "usage": {
+    "input_tokens": 68289,
+    "output_tokens": 6921
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "'Medicare For All' Pressure Is Working",
+          "url": "https://www.youtube.com/watch?v=qNOgIvH0RU0",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Discusses growing pressure for Medicare for All and what it means for the policy debate; the description offers no further detail.",
+          "image": "https://i2.ytimg.com/vi/qNOgIvH0RU0/hqdefault.jpg",
+          "video": "qNOgIvH0RU0"
+        },
+        {
+          "title": "Abby Martin DISMANTLES US ARMY Lies On Iowa Lead Explosion",
+          "url": "https://www.youtube.com/watch?v=x42RY8nfO1c",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Breaking Points hosts and guest Abby Martin discuss the US Army's detonation of tons of lead in Iowa.",
+          "image": "https://i1.ytimg.com/vi/x42RY8nfO1c/hqdefault.jpg",
+          "video": "x42RY8nfO1c"
+        },
+        {
+          "title": "Trump CRYPTO CRASHES As His Family Cashes In",
+          "url": "https://www.youtube.com/watch?v=ja1h2MD8XBk",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Krystal and Saagar discuss a Trump-family crypto project and its recent price decline.",
+          "image": "https://i3.ytimg.com/vi/ja1h2MD8XBk/hqdefault.jpg",
+          "video": "ja1h2MD8XBk"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "Go Inside the 49ers Locker Room Following Week 12 vs. Seahawks",
+          "url": "https://www.youtube.com/watch?v=VO7huupVf90",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Inside look at the 49ers locker room after their Week 12 win over the Seahawks.",
+          "image": "https://i3.ytimg.com/vi/VO7huupVf90/hqdefault.jpg",
+          "video": "VO7huupVf90"
+        },
+        {
+          "title": "One-On-One With Evan Phillips",
+          "url": "https://www.youtube.com/watch?v=snUTxD2peQk",
+          "source": "Atlanta Braves",
+          "topic": "Sports",
+          "note": "Braves reliever Evan Phillips sits down with BravesVision's C.J. Nitkowski to talk about his life and career.",
+          "image": "https://i4.ytimg.com/vi/snUTxD2peQk/hqdefault.jpg",
+          "video": "snUTxD2peQk"
+        },
+        {
+          "title": "Israel Adesanya On His New Training Camp, Shutting Out the Noise Ahad of UFC Saudi Arabia",
+          "url": "https://www.youtube.com/watch?v=Y19yWviOEhQ",
+          "source": "MMA Fighting",
+          "topic": "Sports",
+          "note": "Israel Adesanya previews his UFC Saudi Arabia fight against Shara Magomedov and his new training camp after four straight losses.",
+          "image": "https://i2.ytimg.com/vi/Y19yWviOEhQ/hqdefault.jpg",
+          "video": "Y19yWviOEhQ"
+        },
+        {
+          "title": "49ers RALLY Over Seahawks, Bears & Rams Important Wins, Broncos CRASH Out",
+          "url": "https://www.youtube.com/watch?v=ya7KLpHaZOI",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "Recap of Thanksgiving Day NFL games, including the 49ers' comeback win over the Seahawks, with analysis from The Athletic.",
+          "image": "https://i2.ytimg.com/vi/ya7KLpHaZOI/hqdefault.jpg",
+          "video": "ya7KLpHaZOI"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "Build Your Own Construction Software - Claude Apps",
+          "url": "https://www.youtube.com/watch?v=QnQ2Klhe5Ps",
+          "source": "Tim Fairley (ConstructIQ)",
+          "topic": "Architecture & Building",
+          "note": "Tim Fairley shows how he turned a construction cost-tracking spreadsheet into a local desktop app using Claude Apps, connected to QuickBooks.",
+          "image": "https://i2.ytimg.com/vi/QnQ2Klhe5Ps/hqdefault.jpg",
+          "video": "QnQ2Klhe5Ps"
+        }
+      ]
+    },
+    {
+      "group": "Tech & Science",
+      "items": [
+        {
+          "title": "How It’s Made Presents: The Letter 🅰️ How It’s Made | Science Channel",
+          "url": "https://www.youtube.com/watch?v=BHy1h3oTPFE",
+          "source": "Science Channel",
+          "topic": "Tech & Science",
+          "note": "Science Channel episode showing how everyday products beginning with the letter A are manufactured, including aerogel, aluminum foil and ATMs.",
+          "image": "https://i3.ytimg.com/vi/BHy1h3oTPFE/hqdefault.jpg",
+          "video": "BHy1h3oTPFE"
+        }
+      ]
+    }
+  ]
+}
