@@ -1,0 +1,1017 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Wednesday, December 2, 2026",
+  "generated_at": "2026-12-02T03:17:06-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Wednesday, December 2. Our lead story is baseball. Major League Baseball has locked out its players. The league wants a salary cap, and the players' union says it will fight that. This begins the sport's tenth work stoppage. The dispute threatens opening day and the 2027 season. There is no agreement yet on a new collective bargaining deal. For a Braves fan, this is the story to watch this winter. Now the front page. Warren Buffett has died. NPR describes him as one of the world's greatest investors, who remained an unpretentious son of Omaha. In basketball, Kevin Durant scored 23 points. The Rockets held off a 39 point night from Scottie Barnes of the Raptors. Houston won 119 to 114 for its fifth straight win. In tech, Anthropic filed a registration statement on Form S-1 with the Securities and Exchange Commission. It relates to a proposed initial public offering of its Class A common stock. Now the sections. In Tech and AI, Claude Managed Agents are now in beta on Amazon Bedrock. AWS runs the service and bills your usage. Also, a Claude Code skill bundle for bug hunting is trending on GitHub. In Politics, The Lever reports that Democratic senators chose Chuck Schumer as their majority leader. The House also passed a bill that would let Epstein survivors sue the Justice Department. It now goes to the Senate. In World news, a major Russian attack on Kyiv killed at least five people and injured more than fifty, local authorities say. The United Nations human rights office says it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon. The Pentagon says China tested a new space-based weapon. In Sports, the 49ers' pass rush recorded nine sacks against the Seahawks. And MMA veteran Mirko Cro Cop, who is fifty-two, will return to fight in Munich on February sixth. In Atlanta, a proposed twenty-four million dollar pedestrian bridge in Smyrna would link walkers to The Battery near the Braves stadium. Atlanta's Monroe Drive project would widen sidewalks but cut eighty-eight trees. In Architecture, BIM Pure has scheduled a Claude for BIM session on January thirteenth with Sam Sweeney of 3XN and GXN about deploying AI agents in the firm. In Science and Nature, a compound from deep-sea bacteria slowed the growth of a brain-eating amoeba in cell experiments. And NASA's December skywatching guide points to the Geminids meteor shower and a year-end supermoon. That is the brief. Have a good day.",
+  "lead": {
+    "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+    "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+    "source": "NPR News",
+    "topic": "World",
+    "note": "Major League Baseball has locked out its players. The league is pursuing a salary cap, and the players' union says it will fight that demand. The lockout begins the sport's 10th work stoppage. According to the report, the dispute threatens opening day and the 2027 season. The league and the union did not reach agreement on a new collective bargaining deal, which is why the lockout started. Other items today carry an FAQ on the negotiations between MLB and the players' union, and a letter to fans from the commissioner, Rob Manfred. For a Braves fan, this is the story to watch this winter, because the fight is over the basic financial rules of the sport. The summary does not say how long the stoppage may last, so the length of any delay remains unknown for now.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5511x3674+0+0/resize/5511x3674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F6e%2F9e5878fd4c23964f39cbec2ac5f2%2Fap26335685569451.jpg",
+    "video": null,
+    "headline": "MLB locks out players over salary cap",
+    "decks": [
+      "Union vows to fight the league's push for a salary cap",
+      "Tenth work stoppage in the sport's history begins",
+      "Opening day and the 2027 season are at risk"
+    ]
+  },
+  "front": [
+    {
+      "title": "Legendary investor Warren Buffett dies",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+      "source": "NPR News",
+      "topic": "World",
+      "note": "Warren Buffett has died. NPR calls him one of the world's greatest investors, and says he remained an unpretentious son of Omaha.",
+      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1992+0+0/resize/3000x1992!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F6c%2F31%2F9497163d4db6b188223ee3819795%2Fgettyimages-475794436.jpg",
+      "video": null
+    },
+    {
+      "title": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
+      "url": "http://www.espn.com/nba/recap?gameId=401910072",
+      "source": "Houston Rockets",
+      "topic": "Sports",
+      "note": "Kevin Durant scored 23 points as the Rockets held off Scottie Barnes' 39 and beat the Raptors 119-114 for their fifth straight win.",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+      "video": null
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "source": "Anthropic news",
+      "topic": "Tech & AI",
+      "note": "Anthropic filed a registration statement on Form S-1 with the SEC for a proposed initial public offering of its Class A common stock.",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "Claude Platform release notes — December 1, 2026",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
+          "source": "Claude Platform release notes",
+          "topic": "Tech & AI",
+          "note": "Claude Managed Agents are in beta on Amazon Bedrock, operated and billed by AWS, with access controlled through AWS IAM.",
+          "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+          "video": null
+        },
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "A Claude Code skill bundle for bug hunting and red-team work, with 85 skills and 16 slash commands, is trending on GitHub.",
+          "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+          "video": null
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "CLI-Anything aims to make existing software usable by AI agents, an idea relevant to anyone building personal tools with Claude.",
+          "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "Schumer Won — He May Already Be A Lame Duck",
+          "url": "https://www.levernews.com/schumer-won-he-may-already-be-a-lame-duck/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports Democratic senators chose Chuck Schumer as majority leader, and cites polls on a possible primary matchup with Alexandria Ocasio-Cortez.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--4-.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "The House passed a bill letting Epstein survivors sue the Justice Department; it now goes to the Senate.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F7e23ba8649e3a4b59a73f733dfa1%2Fgettyimages-2278036448.jpg",
+          "video": null
+        },
+        {
+          "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Congress sent President Trump a permitting bill that speeds clean energy and fossil fuel projects while weakening some environmental and historic preservation laws.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/4096x2731!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg",
+          "video": null
+        },
+        {
+          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "At least five people died and more than 50 were injured in a major daytime Russian attack on Kyiv, local authorities say.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks",
+          "url": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "The 49ers' pass rush recorded nine sacks against the Seahawks in Week 12, its breakout game of the season.",
+          "image": "https://a.espncdn.com/photo/2026/1130/r1753792_608x342_16-9.jpg",
+          "video": null
+        },
+        {
+          "title": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
+          "url": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "Mirko Cro Cop Filipovic, 52, will return to fight in Munich on Feb. 6 after a stroke following his 2019 bout.",
+          "image": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg",
+          "video": null
+        },
+        {
+          "title": "Braves signings were not flashy but very solid",
+          "url": "https://www.espn.com/video/clip/_/id/50656911/braves-signings-were-not-flashy-very-solid",
+          "source": "Atlanta Braves",
+          "topic": "Sports",
+          "note": "ESPN's analysts say the Braves' re-signings of Tyler Mahle and Mauricio Dubón were not flashy but very solid.",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_com_mlb_analysis_braves_bolstered_their_depth/dm_261201_com_mlb_analysis_braves_bolstered_their_depth.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Images: Near Braves stadium, is $24M people bridge a good idea?",
+          "url": "https://atlanta.urbanize.city/post/new-bridge-battery-atl-braves-stadium-truist-park-pedestrian-24-million-images",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "A proposed $24 million pedestrian bridge in Smyrna would make walking to The Battery Atlanta near the Braves stadium easier and safer.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Cumberland%20Boulevard%20The%20Battery%20Bridge%20map.png?itok=71ZrTGlI",
+          "video": null
+        },
+        {
+          "title": "A livable Atlanta must include sidewalks AND trees",
+          "url": "https://saportareport.com/a-livable-atlanta-must-include-sidewalks-and-trees/columnists/mariasmetro/maria_saporta/",
+          "source": "SaportaReport",
+          "topic": "Atlanta",
+          "note": "Atlanta's Monroe Drive project cuts lanes from four to three and widens sidewalks, but plans to remove 88 trees.",
+          "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/IMG_9729-scaled.jpeg?fit=1024%2C768&ssl=1",
+          "video": null
+        },
+        {
+          "title": "Ailing strip mall's multifaceted remake set to break ground",
+          "url": "https://atlanta.urbanize.city/post/north-river-sandy-springs-strip-mall-multifaceted-remake-set-break-ground",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Woodfield Development is set to break ground on a remake of an ailing Sandy Springs strip mall this month.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-08/Sandy%20Springs%20North%20River%20Park.jpg?itok=vd6XzOr_",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "Deploying AI at 3XN/GXN with Sam Sweeney",
+          "url": "https://www.bimpure.com/blog/claude-for-bim-deploying-ai-at-3xn-gxn-with-sam-sweeney",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "BIM Pure adds a Claude for BIM session on Jan. 13, 2027, with 3XN/GXN's Sam Sweeney on deploying AI agents across the firm.",
+          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/22a11d1-0f12-ec1-2db3-d50cf5872241_008_deploying-at-3xn.jpg",
+          "video": null
+        },
+        {
+          "title": "Almajara House / Annona",
+          "url": "https://www.archdaily.com/1189575/almajara-house-annona",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "Almajara House is a single-family Passivhaus-standard home whose spatial logic balances thermal performance with daily living.",
+          "image": "https://images.adsttc.com/media/images/6b0f/05aa/c1e6/c900/01d6/3628/newsletter/Annona-06.jpg?1796146634",
+          "video": null
+        },
+        {
+          "title": "Casa Pouso das Castanheiras / Dimitri Buriti",
+          "url": "https://www.archdaily.com/1189433/casa-pouso-das-castanheiras-dimitri-buriti",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "Casa Pouso das Castanheiras stands on stilts in the Amazon, built without masonry or cement using riverine and naval construction techniques.",
+          "image": "https://images.adsttc.com/media/images/6b0d/766a/3a16/4b00/0109/36cf/newsletter/_08A4851-Pano_copyright_manuel_sa.jpg?1796044498",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+          "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "A deep-sea bacteria compound slowed growth of the brain-eating amoeba in cell experiments, raising hope for a new treatment.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111926_AS_brain-eating-amoeba_main.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA's December skywatching guide lists Europa Clipper passing Earth, the Geminids meteor shower, and a year-end supermoon.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=2048&h=1636&fit=clip",
+          "video": null
+        },
+        {
+          "title": "This fossilized bird was no night owl",
+          "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "A 47-million-year-old owl fossil could help scientists work out when owls switched from daytime to nighttime hunting.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111326_SM_ancient-owl_main.jpg?w=800",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Chuck Schumer elected Senate majority leader",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "Senate Democrats elected Chuck Schumer as majority leader on Tuesday, defeating a challenge from Chris Van Hollen of Maryland.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Chuck Schumer will be next Senate majority leader; Israel transfers first Palestinian prisoner to new death row facility; U.S. kills six in Caribbean boat strike",
+              "url": "https://www.dropsitenews.com/p/chuck-schumer-senate-majority-leader-israel-palestinian-death-row-boat-strike-carribean",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site Daily covers Schumer's election, Israel's transfer of a Palestinian prisoner to a new facility, and a U.S. strike in the Caribbean that killed six.",
+              "image": "https://substackcdn.com/image/fetch/$s_!vIJe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2dabc10e-0019-4a70-8b28-6aa7cd34ae49_6668x4445.jpeg",
+              "video": null
+            },
+            {
+              "title": "California Investigates Private Equity’s Youth Sports Takeover",
+              "url": "https://www.levernews.com/california-investigates-private-equitys-youth-sports-takeover/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "California is investigating private equity's role in rising youth sports costs, following a Lever report on Wall Street's takeover of kids' hockey.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/11/HERO-Images--2--1.jpg",
+              "video": null
+            },
+            {
+              "title": "As War Rages in Yemen, African Migrants Are Forced to Sleep on the Sidewalks",
+              "url": "https://www.dropsitenews.com/p/yemen-aden-african-migrants-saudi-war-displacement",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Thousands of African migrants stranded in Yemen by the war are sleeping on sidewalks while trying to reach Gulf countries for work, according to Drop Site News.",
+              "image": "https://substackcdn.com/image/fetch/$s_!hF-l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fad8e8b29-ad2c-47ab-987e-76452b458579_4032x3024.jpeg",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "The House sent a permitting bill to Trump's desk that aims to speed clean energy and fossil fuel projects, while weakening several environmental and historic preservation laws.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4096x2731+0+0/resize/4096x2731!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2F19%2Fed3bceda4a54a5a251573b0a139e%2Fap26317837496308.jpg",
+              "video": null
+            },
+            {
+              "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "A bill allowing Epstein survivors to sue the Justice Department passed the House and now heads to the Senate, addressing how the Epstein files were released.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F2e%2F7e23ba8649e3a4b59a73f733dfa1%2Fgettyimages-2278036448.jpg",
+              "video": null
+            },
+            {
+              "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "The Supreme Court heard arguments on whether seizing a plane used to carry alcohol to a dry Alaska village is an excessive fine.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F6a%2F0ca9aacc4b9cb62c504e638288f2%2Fgettyimages-2295418561.jpg",
+              "video": null
+            },
+            {
+              "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "A New Yorker profile of Treasury Secretary Scott Bessent, who is now tasked with steering the U.S. economy.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "North Korea and China pledged closer ties in Kim's first state visit",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "North Korea and China pledged closer ties during Kim Jong Un's first state visit, while Trump has sought a meeting with Kim, who has rebuffed him.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+              "video": null
+            },
+            {
+              "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Republican lawmakers questioned Nvidia CEO Jensen Huang for about 12 hours over the Chinese spy scandal that caused his short-lived departure from the company.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+              "video": null
+            },
+            {
+              "title": "China tested a new space-based weapon, Pentagon says",
+              "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The Pentagon says China tested a new space-based weapon, which the US says threatens national security interests.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+              "video": null
+            },
+            {
+              "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+              "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "At least five people died and more than 50 were injured after a Russian daytime attack in Kyiv, according to local authorities.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
+              "video": null
+            },
+            {
+              "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+              "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "The UN human rights office says it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6509x4340+0+0/resize/6509x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F5f%2F871d8db3441da01c5f5137fe9b3d%2Fap26323409011472.jpg",
+              "video": null
+            },
+            {
+              "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+              "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "After more than three years of war, Gaza drivers are using cooking oil as fuel and hay to keep tires inflated, NPR reports.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Claude Platform release notes — December 1, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Anthropic's Claude Managed Agents now in beta on Amazon Bedrock, with AWS handling operation, billing and IAM access control. Relevant to how you build with Claude.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "elementalsouls/Claude-BugHunter",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "A Claude Code skill bundle for bug hunting and red-team work, with 85 skills and 16 slash commands. A trending repo that fits your interest in building with Claude.",
+              "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+              "video": null
+            },
+            {
+              "title": "Wangdev0/ebti",
+              "url": "https://github.com/Wangdev0/ebti",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "Open-source market event engine that merges Solana, Robinhood Chain and file imports into one recomputable record. A popular new GitHub repo.",
+              "image": "https://opengraph.githubassets.com/1/Wangdev0/ebti",
+              "video": null
+            },
+            {
+              "title": "HKUDS/CLI-Anything",
+              "url": "https://github.com/HKUDS/CLI-Anything",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "CLI-Anything aims to make software usable by AI agents through command-line interfaces. A trending repo on agent-native tooling.",
+              "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+              "video": null
+            },
+            {
+              "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+              "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Simon Willison begins an advent calendar of posts on Datasette's large CSV import feature, the first of his December series.",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+              "url": "https://www.anthropic.com/news/s1-sec",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has filed a registration statement with the SEC for a proposed initial public offering of its Class A common stock.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Cognitive Surrender – Addyosmani.com",
+              "url": "https://addyosmani.com/blog/cognitive-surrender/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "Addy Osmani's essay 'Cognitive Surrender' is popular on Hacker News, discussing how people hand thinking over to tools.",
+              "image": "https://addyosmani.com/assets/images/cognitive-surrender.jpg",
+              "video": null
+            },
+            {
+              "title": "jingyaogong/minimind",
+              "url": "https://github.com/jingyaogong/minimind",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "The minimind project trains a 64M-parameter language model from scratch in about two hours for roughly three dollars, documented for individual GPU users.",
+              "image": "https://opengraph.githubassets.com/1/jingyaogong/minimind",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
+              "url": "http://www.espn.com/nba/recap?gameId=401910072",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Kevin Durant scored 23 points as the Rockets beat the Raptors 119-114, extending their winning streak to five games despite 39 points from Scottie Barnes.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Rockets down the Lakers at home",
+              "url": "https://www.espn.com/video/clip/_/id/50649984/rockets-lakers-home",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "The Rockets beat the Lakers at home, according to the team's report.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/85a6ce785f7a425fade569ab745373661337/85a6ce785f7a425fade569ab745373661337.jpg",
+              "video": null
+            },
+            {
+              "title": "Braves bring back trade pickups by re-signing Tyler Mahle, Mauricio Dubón",
+              "url": "https://www.espn.com/mlb/story/_/id/50622711/braves-bring-back-tyler-mahle-2-year-40-million-deal",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "The Braves re-signed right-hander Tyler Mahle and utility man Mauricio Dubón, two players they acquired by trade over the past year.",
+              "image": "https://a.espncdn.com/photo/2026/1007/r1727556_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "A letter to baseball fans from Commissioner Rob Manfred",
+              "url": "https://www.mlb.com/braves/news/commissioner-letter-to-fans-december-2026",
+              "source": "MLB.com Braves",
+              "topic": "Sports",
+              "note": "Commissioner Rob Manfred wrote to fans as MLB began a lockout over a new collective bargaining agreement that threatens the 2027 season.",
+              "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/ppwq6snzptokcbyct8bp.jpg",
+              "video": null
+            },
+            {
+              "title": "Without agreement on new CBA, MLB commences lockout",
+              "url": "https://www.mlb.com/braves/news/mlb-lockout-begins-december-2-2026",
+              "source": "MLB.com Braves",
+              "topic": "Sports",
+              "note": "MLB commenced a lockout after no agreement was reached on a new CBA, the sport's 10th work stoppage.",
+              "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/ttakzplmjc0b4kypxbmx.jpg",
+              "video": null
+            },
+            {
+              "title": "How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks",
+              "url": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "The 49ers' pass rush recorded nine sacks against the Seahawks in Week 12, their first nine-sack game since 1989 according to team stats.",
+              "image": "https://a.espncdn.com/photo/2026/1130/r1753792_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Upton Stout's First Career Interception Sparks 49ers Comeback Victory",
+              "url": "https://www.49ers.com/news/upton-stout-s-first-career-interception-sparks-49ers-comeback-victory",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "Upton Stout's first career interception in the fourth quarter helped the 49ers complete a comeback win over Seattle and keep their division hopes alive.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/u1zq59kp2wh8eueaosd1.png",
+              "video": null
+            },
+            {
+              "title": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
+              "url": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Mirko 'Cro Cop' Filipovic, retired since 2019 after a stroke, has booked a February 6 comeback fight in Munich at age 52.",
+              "image": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "Ailing strip mall's multifaceted remake set to break ground",
+              "url": "https://atlanta.urbanize.city/post/north-river-sandy-springs-strip-mall-multifaceted-remake-set-break-ground",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Woodfield Development plans to break ground this month on a multifaceted remake of an ailing Sandy Springs strip mall in the North End.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-08/Sandy%20Springs%20North%20River%20Park.jpg?itok=vd6XzOr_",
+              "video": null
+            },
+            {
+              "title": "Sandy Springs Fire Station 1 ground breaking set for spring",
+              "url": "https://roughdraftatlanta.com/2026/12/01/sandy-springs-fire-station-1/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Sandy Springs will hold an open house on Dec. 16 on plans for a new 24,000-square-foot Fire Station 1, with spring construction planned.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2025/05/Sandy-Springs-Fire-Station-1-concept-600x288.jpg",
+              "video": null
+            },
+            {
+              "title": "A livable Atlanta must include sidewalks AND trees",
+              "url": "https://saportareport.com/a-livable-atlanta-must-include-sidewalks-and-trees/columnists/mariasmetro/maria_saporta/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "The city's Monroe Drive Complete Streets project would widen sidewalks but cut 88 trees, a tradeoff SaportaReport questions.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/IMG_9729-scaled.jpeg?fit=1024%2C768&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Images: Near Braves stadium, is $24M people bridge a good idea?",
+              "url": "https://atlanta.urbanize.city/post/new-bridge-battery-atl-braves-stadium-truist-park-pedestrian-24-million-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A proposed $24 million pedestrian bridge in Smyrna would link to The Battery Atlanta near Braves stadium, and Urbanize Atlanta asks whether it is a good idea.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Cumberland%20Boulevard%20The%20Battery%20Bridge%20map.png?itok=71ZrTGlI",
+              "video": null
+            },
+            {
+              "title": "New life in pipeline for historic, late-1800s Buggyworks building",
+              "url": "https://atlanta.urbanize.city/post/ansley-school-buggyworks-east-point-historic-late-1800s-building",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "The Boyce L. Ansley School plans to convert the historic late-1800s Buggyworks building in East Point into its new campus.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-11/Buggyworks%2C%20The%20Boyce%20L.%20Ansley%20School%2C%20Entrance_View_01_4K_001.png?itok=UQ3K1feY",
+              "video": null
+            },
+            {
+              "title": "Images: Refined vision emerges for high-profile Buckhead corner",
+              "url": "https://atlanta.urbanize.city/post/piedmont-road-buckhead-atl-refined-vision-corner-images-development",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A refined mixed-use vision has emerged for a vacant, high-profile Buckhead corner near the commercial core.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-11/from%20Piedmont%2C%203121%20Piedmont%20Road%20Partina%20Land.png?itok=dw7Vid0J",
+              "video": null
+            },
+            {
+              "title": "'First social club of its kind within a major U.S. city' is Atlanta-bound",
+              "url": "https://atlanta.urbanize.city/post/buckhead-st.-albans-sporting-club-covey-house-first-social-club-major-us-city-opening-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A social club billed as the first of its kind in a major U.S. city is opening in a remade portion of a Buckhead mid-rise.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/St.%20Albans%20Sporting%20Club%20map%201.png?itok=i1I4FlCO",
+              "video": null
+            },
+            {
+              "title": "Emory to invest up to $15 million to strengthen research infrastructure and scholarship",
+              "url": "https://saportareport.com/emory-to-invest-up-to-15-million-to-strengthen-research-infrastructure-and-scholarship/thought-leadership/higher-education/emory-university/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "Emory University will invest up to $15 million over two years to strengthen research infrastructure and scholarship.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/0070901-26sw-f0635.jpg.webp?fit=1024%2C683&ssl=1",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Deploying AI at 3XN/GXN with Sam Sweeney",
+              "url": "https://www.bimpure.com/blog/claude-for-bim-deploying-ai-at-3xn-gxn-with-sam-sweeney",
+              "source": "BIM Pure blog",
+              "topic": "Architecture",
+              "note": "BIM Pure hosts a January 13, 2027 session with Sam Sweeney of 3XN/GXN on how the firm is deploying AI agents across its practice.",
+              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/22a11d1-0f12-ec1-2db3-d50cf5872241_008_deploying-at-3xn.jpg",
+              "video": null
+            },
+            {
+              "title": "Almajara House / Annona",
+              "url": "https://www.archdaily.com/1189575/almajara-house-annona",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Almajara House is a Passivhaus single-family residence whose spatial logic balances thermal sustainability with daily living.",
+              "image": "https://images.adsttc.com/media/images/6b0f/05aa/c1e6/c900/01d6/3628/newsletter/Annona-06.jpg?1796146634",
+              "video": null
+            },
+            {
+              "title": "Casa Pouso das Castanheiras / Dimitri Buriti",
+              "url": "https://www.archdaily.com/1189433/casa-pouso-das-castanheiras-dimitri-buriti",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Casa Pouso das Castanheiras is a stilted Amazon house built without masonry or cement, using riverine and naval construction techniques.",
+              "image": "https://images.adsttc.com/media/images/6b0d/766a/3a16/4b00/0109/36cf/newsletter/_08A4851-Pano_copyright_manuel_sa.jpg?1796044498",
+              "video": null
+            },
+            {
+              "title": "Mira Earth Studios / Juniette Bermúdez Studio",
+              "url": "https://www.archdaily.com/1189474/mira-earth-studios-juniette-bermudez-studio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Mira Earth Studios takes its design from the site's topography, geology, vegetation and colors rather than adapting terrain to buildings.",
+              "image": "https://images.adsttc.com/media/images/6b0d/da87/098c/a801/8ad3/4b59/newsletter/mira-earth-studios-juniette-bermudez-studio_29.jpg?1796070051",
+              "video": null
+            },
+            {
+              "title": "Chambord les Érables House / L. McComber",
+              "url": "https://www.archdaily.com/1189438/chambord-les-erables-house-l-mccomber",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Two derelict backyard houses in Chambord les Érables are reworked to maximize density within zoning limits.",
+              "image": "https://images.adsttc.com/media/images/6b0d/7f45/3a16/4b00/0109/3765/newsletter/1_chambord-les-_rables-insertion-triplex-rosemont-petite-patrie-copropri_t_-m_lange-brique-blend-orange-rouge-escalier-dansant-aluminium-montr_al_A05_LMcComber-architecture.jpg?1796046775",
+              "video": null
+            },
+            {
+              "title": "Les Grandes Serres - la Halle / MOATTISTUDIO",
+              "url": "https://www.archdaily.com/1189233/les-grandes-serres-la-halle-moattistudio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Les Grandes Serres in Pantin converts a 150-meter red-brick hall beside the Canal de l'Ourcq into an interior city.",
+              "image": "https://images.adsttc.com/media/images/6b06/f032/94d7/ea00/019d/0d83/newsletter/5_MD.jpg?1795616913",
+              "video": null
+            },
+            {
+              "title": "Buddy Holly Hall of Performing Arts and Sciences / Diamond Schmitt Architects",
+              "url": "https://www.archdaily.com/959684/buddy-holly-hall-of-performing-arts-and-sciences-diamond-schmitt-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "The Buddy Holly Hall of Performing Arts and Sciences in Lubbock, Texas, a new performance venue designed by Diamond Schmitt with Parkhill and MWM.",
+              "image": "https://images.adsttc.com/media/images/606c/e8a0/f91c/8155/b900/02e3/newsletter/1-Buddy_Holly_Hall_Exterior.jpg?1617750157",
+              "video": null
+            },
+            {
+              "title": "Beijing The Ongoing Future Exhibition / KiKi ARCHi",
+              "url": "https://www.archdaily.com/1189501/beijing-the-ongoing-future-exhibition-kiki-archi",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Lenovo and UCCA Lab's AI art exhibition in Beijing uses a 2,100 sqm space designed by KiKi ARCHi.",
+              "image": "https://images.adsttc.com/media/images/6b0e/83d4/98bf/8f01/883a/27e7/newsletter/beijing-the-ongoing-future-exhibition-kiki-archi_20.jpg?1796113385",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "A newfound compound may slow the rampage of a brain-eating amoeba",
+              "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "A compound from deep-sea bacteria slowed the growth of the brain-eating amoeba in cell experiments, offering hope for a treatment of this rare, often deadly infection.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111926_AS_brain-eating-amoeba_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's Astronomy Picture of the Day features Abell 35, a planetary nebula.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Abell35.jpg?w=2048&h=2048&fit=clip",
+              "video": null
+            },
+            {
+              "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+              "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's December skywatching guide covers Europa Clipper's Earth flyby, the Geminids meteor shower and a supermoon closing out the year.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=2048&h=1636&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Hubble Studies Galaxy Similar to Milky Way",
+              "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "A Hubble image of NGC 4394, a barred spiral galaxy that closely resembles what the Milky Way may look like.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg?w=1982",
+              "video": null
+            },
+            {
+              "title": "Semaglutide could help manage obesity in young children",
+              "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "In a two-year trial, semaglutide combined with lifestyle changes lowered BMIs of young children with obesity.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/112326_SW_GLP1-kids_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "Peak El Niño is coming. Is Australia doing enough to protect the Great Barrier Reef?",
+              "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Mongabay examines whether Australia is doing enough to protect the Great Barrier Reef as El Niño approaches and UNESCO considers its status.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/08/18180154/e.-141545-2-768x512.jpeg",
+              "video": null
+            },
+            {
+              "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
+              "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Peruvian authorities seized 677 live wild animals hidden in suitcases at Lima's airport and arrested two Chinese nationals.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02041354/A-tarantula-seized-by-Peruvian-officials.-Image-courtesy-of-Serfor-768x512.jpeg",
+              "video": null
+            },
+            {
+              "title": "NASA Launches Foundation Model to Support Medical Research",
+              "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA released BridgeRNA, an open-source machine learning model trained on biological data aimed at health research in space and on Earth.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg?w=2048&h=2048&fit=clip",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (tiletamine and zolazepam [A1.1]for injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats D…",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+      "published": "2026-12-01T19:27:00+00:00"
+    },
+    {
+      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "published": "2026-11-30T12:20:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "The presence of friends, then, seems desirable in all circumstances.",
+    "who": "Aristotle",
+    "about": "Greek philosopher and scientist",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 119–114 vs TOR",
+      "last_date": "Dec 1",
+      "next": "Sun Dec 6 vs PHX",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+      "recent": [
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30",
+        "W 131–93 vs PHI · Nov 28"
+      ],
+      "upcoming": [
+        "Sun Dec 6 vs PHX",
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 20–17 vs SEA",
+      "last_date": "Nov 29",
+      "next": "Sun Dec 6 at NYG",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "recent": [
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15"
+      ],
+      "upcoming": [
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC"
+      ]
+    }
+  ],
+  "source_errors": [],
+  "usage": {
+    "input_tokens": 64945,
+    "output_tokens": 10292
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "Scott Jennings ADMITS Trump Political Poison For 2028",
+          "url": "https://www.youtube.com/watch?v=TQszUX30r3A",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Krystal and Saagar discuss Scott Jennings saying Vance and Rubio need to move away from Trump ahead of 2028.",
+          "image": "https://i1.ytimg.com/vi/TQszUX30r3A/hqdefault.jpg",
+          "video": "TQszUX30r3A"
+        },
+        {
+          "title": "BYE BYE BIBI: NEW ISRAEL PM EISENKOT RISES",
+          "url": "https://www.youtube.com/watch?v=w_7td11FNHY",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Krystal and Saagar discuss Netanyahu being pushed aside as Israel's Prime Minister, with Noga Tarnopolsky also featured.",
+          "image": "https://i4.ytimg.com/vi/w_7td11FNHY/hqdefault.jpg",
+          "video": "w_7td11FNHY"
+        },
+        {
+          "title": "Trump Doesn't Mention NVIDIA's $25M Ballroom Donation",
+          "url": "https://www.youtube.com/watch?v=21EoE2tmrUY",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Majority Report discusses Trump not mentioning NVIDIA's $25M ballroom donation.",
+          "image": "https://i3.ytimg.com/vi/21EoE2tmrUY/hqdefault.jpg",
+          "video": "21EoE2tmrUY"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "From the Trenches: 49ers Fly High Against the Seahawks at Levi’s® Stadium in Week 12",
+          "url": "https://www.youtube.com/watch?v=g8OXWn6Rwc0",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Highlights from the 49ers' 20-17 win over the Seattle Seahawks at Levi's Stadium in Week 12.",
+          "image": "https://i4.ytimg.com/vi/g8OXWn6Rwc0/hqdefault.jpg",
+          "video": "g8OXWn6Rwc0"
+        },
+        {
+          "title": "UFC Journey: Adesanya vs Magomedov Part 1",
+          "url": "https://www.youtube.com/watch?v=i7giN6ImChI",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "UFC Journey episode previewing Israel Adesanya's return against Shara Magomedov ahead of UFC Saudi Arabia.",
+          "image": "https://i2.ytimg.com/vi/i7giN6ImChI/hqdefault.jpg",
+          "video": "i7giN6ImChI"
+        },
+        {
+          "title": "Braves Country Convos Podcast | C.J. and Megan Nitkowski",
+          "url": "https://www.youtube.com/watch?v=5JD-VtepWrk",
+          "source": "Atlanta Braves",
+          "topic": "Sports",
+          "note": "Braves Country podcast with BravesVision analyst C.J. Nitkowski and his wife Megan on life as a baseball family.",
+          "image": "https://i2.ytimg.com/vi/5JD-VtepWrk/hqdefault.jpg",
+          "video": "5JD-VtepWrk"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "Testing a Revit Clone",
+          "url": "https://www.youtube.com/watch?v=2dZc2t0piLg",
+          "source": "Balkan Architect",
+          "topic": "Architecture & Building",
+          "note": "Tests a free browser-based Revit alternative by building a simple model with walls, doors, roof, sections, schedules and IFC imports.",
+          "image": "https://i3.ytimg.com/vi/2dZc2t0piLg/hqdefault.jpg",
+          "video": "2dZc2t0piLg"
+        },
+        {
+          "title": "New Doors & Windows - Revit Collection Update",
+          "url": "https://www.youtube.com/watch?v=3V3u_-SBE2g",
+          "source": "BIM Pure",
+          "topic": "Architecture & Building",
+          "note": "Walkthrough of new Revit door and window families, including folding patio doors and aluminum-frame options.",
+          "image": "https://i4.ytimg.com/vi/3V3u_-SBE2g/hqdefault.jpg",
+          "video": "3V3u_-SBE2g"
+        }
+      ]
+    },
+    {
+      "group": "Tech & Science",
+      "items": [
+        {
+          "title": "How AI is being used in medical research",
+          "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+          "source": "Claude",
+          "topic": "Tech & Science",
+          "note": "Scientists at the Garvan Institute in Sydney describe using Claude to understand disease and develop new medicines.",
+          "image": "https://i4.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg",
+          "video": "WPWZ8tqrd3Y"
+        },
+        {
+          "title": "Why America’s Massive Dead Zone Is Expanding",
+          "url": "https://www.youtube.com/watch?v=J5aOTXVNZiY",
+          "source": "Geography By Geoff",
+          "topic": "Tech & Science",
+          "note": "Explains why America's large Gulf dead zone is expanding.",
+          "image": "https://i3.ytimg.com/vi/J5aOTXVNZiY/hqdefault.jpg",
+          "video": "J5aOTXVNZiY"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "The Greatest Sauce You'll Never Make",
+          "url": "https://www.youtube.com/watch?v=kBXmg2xZx4g",
+          "source": "ThatDudeCanCook",
+          "topic": "Make & Cook",
+          "note": "Explains demi glace, the classic reduced sauce used in high-end kitchens, and how to make it.",
+          "image": "https://i4.ytimg.com/vi/kBXmg2xZx4g/hqdefault.jpg",
+          "video": "kBXmg2xZx4g"
+        }
+      ]
+    }
+  ]
+}
