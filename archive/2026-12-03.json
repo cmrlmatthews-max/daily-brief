@@ -1,0 +1,1053 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Thursday, December 3, 2026",
+  "generated_at": "2026-12-03T05:00:22-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Thursday, December 3. Here is what matters today. Our lead story is about heat. Earth's average temperature for November reached a level of warmth that many climate models did not expect for another seven or eight years. Scientists called the readings horrifying, insane and crazy. In other words, the real world is running ahead of many projections. A BBC report adds that this year's El Niño is the strongest since records began in 1950, according to the United Nations weather and climate agency. Now the front page. Nvidia chief Jensen Huang is set to be questioned again by US lawmakers today, this time at a livestreamed public hearing. His earlier closed-door testimony left lawmakers saying they had more questions than answers. In tech, Cloudflare's chief executive says he was briefed on something he calls a big deal. He urges a move of encrypted systems to post-quantum standards. Anthropic has also published a joint statement on the transition to post-quantum cryptography. In Ukraine, Russia struck a shopping centre in Kyiv. A wave of drones and missiles overwhelmed air defences and caused deaths, the BBC reports. Now the sections. In tech, Claude Managed Agents are now in beta on Amazon Bedrock. Amazon runs the service and bills for usage. Also, a small Rust rewrite of headless Blender, built for AI agents, is gaining stars on GitHub. In politics, The Lever reports the Department of Energy paid employees 235 million dollars in administrative leave under the DOGE deferred resignation program. A second Epstein transparency bill passed the Senate unanimously and now goes to the president. In world news, China and North Korea said they will deepen cooperation during Kim Jong Un's first state visit to China. Nepal confirmed about four thousand more deaths from August floods. In sports, Kevin Durant scored 23 points as the Rockets beat the Raptors 119 to 114 for their fifth straight win. The 49ers have injury concerns at quarterback ahead of their game against the Giants. In Atlanta, a new outlook suggests the metro market may tilt toward buyers in 2027. Flock Safety is laying off 391 people. In architecture, BIM Pure looks at Guardian, a Revit add-in that protects model data and firm standards. Arkio 3.0 moves its modelling tools into the browser. In science and nature, NASA data shows an El Niño wave lifting Southern California coastal waters by 12 to 16 inches in November. A new study estimates that oyster reefs provide up to 12 trillion dollars a year in ecosystem benefits. That is the brief. Have a good day.",
+  "lead": {
+    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+    "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+    "source": "NPR World",
+    "topic": "World",
+    "note": "Earth's average temperature for November reached a level of warmth that many climate models did not expect for another seven or eight years. The headline puts it plainly: the readings hit levels not expected until the 2030s. Scientists who looked at the numbers used strong words, calling them \"horrifying,\" \"insane\" and \"crazy.\" The summary gives no exact temperature, so the clearest measure of the surprise is the timeline. The real world is running ahead of what many projections suggested. For a reader who follows science, nature and the oceans, this is a useful check on how well climate models are tracking observed data. A separate BBC report in the World section says this year's El Niño is the strongest since records began in 1950, according to the UN's weather and climate agency.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
+    "video": null,
+    "headline": "November heat arrives years ahead of forecasts",
+    "decks": [
+      "November global temperature beat many climate model expectations",
+      "Warmth was not expected for seven or eight more years",
+      "Scientists call the readings \"horrifying,\" \"insane\" and \"crazy\""
+    ]
+  },
+  "front": [
+    {
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "topic": "World",
+      "note": "The Nvidia chief is questioned again by US lawmakers Thursday, this time at a livestreamed public hearing, after closed-door testimony that left lawmakers with more questions.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+      "video": null
+    },
+    {
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "source": "Simon Willison",
+      "topic": "Tech & AI",
+      "note": "Cloudflare's CEO says he was briefed on something he calls a big deal and urges a move of encrypted systems to post-quantum standards.",
+      "image": null,
+      "video": null
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "topic": "World",
+      "note": "Russia struck a shopping centre in Kyiv as a wave of drones and missiles overwhelmed air defences and caused deaths, BBC reports.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "source": "Anthropic news",
+          "topic": "Tech & AI",
+          "note": "Anthropic published a joint statement on the transition to post-quantum cryptography, which fits the encryption warnings that have run all week.",
+          "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+          "video": null
+        },
+        {
+          "title": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma",
+          "source": "GitHub new popular repos",
+          "topic": "Tech & AI",
+          "note": "A small Rust rewrite of headless Blender for AI agents, with a 3D B-rep modeling engine and MCP server, is worth a look for modeling tools.",
+          "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+          "video": null
+        },
+        {
+          "title": "Claude Platform release notes — December 1, 2026",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
+          "source": "Claude Platform release notes",
+          "topic": "Tech & AI",
+          "note": "Claude Managed Agents are now in beta on Amazon Bedrock, run by AWS, billed through AWS, with access controlled by AWS IAM.",
+          "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "DOGE Cost Taxpayers $235M In Administrative Leave",
+          "url": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports the Department of Energy paid employees $235 million in administrative leave under DOGE's deferred resignation program.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--6-.jpg",
+          "video": null
+        },
+        {
+          "title": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
+          "url": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
+          "source": "Drop Site News",
+          "topic": "Politics",
+          "note": "Drop Site's daily covers winter storms flooding Gaza, an expected Trump signature on a permitting bill, and reported ICE plans to surveil social media.",
+          "image": "https://substackcdn.com/image/fetch/$s_!fY4R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4d92315-9832-425c-bd93-f0b5be1c0f28_5184x3456.jpeg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "A second Epstein transparency bill, letting survivors sue the DOJ, passed the Senate unanimously and now goes to the president.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5731x3821+0+0/resize/5731x3821!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4b%2F43%2F39d3db674b2a97cc7db4e4eed3cd%2Fgettyimages-2307880171.jpg",
+          "video": null
+        },
+        {
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "The UN weather agency says this year's El Niño is the strongest since records began in 1950, tying into the record temperatures.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+          "video": null
+        },
+        {
+          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+          "source": "NPR World",
+          "topic": "World",
+          "note": "China and North Korea said they will deepen cooperation on the second day of Kim Jong Un's first state visit to China.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3614+0+0/resize/5421x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2Fe8%2Fd3232d7244698a7cc1095c6ceab0%2Fap26336047005358.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
+          "url": "http://www.espn.com/nba/recap?gameId=401910072",
+          "source": "Houston Rockets",
+          "topic": "Sports",
+          "note": "Kevin Durant scored 23 as the Rockets beat the Raptors 119-114 for a fifth straight win, despite Scottie Barnes' 39 points.",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+          "video": null
+        },
+        {
+          "title": "49ers face QB conundrum ahead of Giants matchup",
+          "url": "https://www.espn.com/video/clip/_/id/50668934/49ers-face-qb-conundrum-ahead-giants-matchup",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "The 49ers have injury concerns at quarterback heading into their matchup with the Giants.",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Niners_QBs_IA/dm_261202_Niners_QBs_IA.jpg",
+          "video": null
+        },
+        {
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "Ian Machado Garry says he believes he can beat Islam Makhachev in future bouts after falling just short in August.",
+          "image": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Is Atlanta trending squarely toward a buyer's market in 2027?",
+          "url": "https://atlanta.urbanize.city/post/atl-homes-trending-squarely-toward-buyers-market-2027-outlook-analysis",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "A Homes.com outlook suggests metro Atlanta may trend toward a buyer's market in 2027, which matters for local development and housing.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/atlanta-2027-home-sales-outlook-october26.png?itok=O2XaBxW0",
+          "video": null
+        },
+        {
+          "title": "Flock announces layoffs, nearly 400 positions gone, citing ‘most challenging year’ it’s had",
+          "url": "https://roughdraftatlanta.com/2026/12/02/flock-safety-lays-off-employees/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "Metro Atlanta surveillance company Flock Safety is laying off 391 people, citing its most challenging year.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Flock-safety-camera-WSB-TV-600x337.png",
+          "video": null
+        },
+        {
+          "title": "Images: Following sale, Kirkwood's Songbird project barrels forward",
+          "url": "https://atlanta.urbanize.city/post/kirkwood-songbird-development-infill-project-barrels-forward-images",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Kirkwood's Songbird infill project, which replaced a church property, keeps rising after a sale and a switch from for-sale to rental units.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950wb/public/2026-12/Songbird%20Kirkwood%20December%202026%203.jpg?itok=9D--rfhj",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "Data Integrity in Revit | BIM Pure Live #119",
+          "url": "https://www.bimpure.com/blog/data-integrity-in-revit-bim-pure-live-119",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "BIM Pure Live looks at Guardian, a Revit add-in that protects firm standards and model data, as AI makes clean BIM data matter more.",
+          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/6bdfcc-665f-c8a1-855b-53728260bce2_bp-live-119-blue.png",
+          "video": null
+        },
+        {
+          "title": "Arkio 3.0: VR’s second act starts in the browser",
+          "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "Arkio 3.0 moves to the browser, pairing its volumetric modelling kernel with agentic AI.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        },
+        {
+          "title": "Deploying AI at 3XN/GXN with Sam Sweeney",
+          "url": "https://www.bimpure.com/blog/claude-for-bim-deploying-ai-at-3xn-gxn-with-sam-sweeney",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "A January 13 session in the Claude for BIM series features Sam Sweeney on how 3XN/GXN deploys AI agents across the firm.",
+          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/22a11d1-0f12-ec1-2db3-d50cf5872241_008_deploying-at-3xn.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+          "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA data shows El Niño's Kelvin wave lifting Southern California coastal waters by 12 to 16 inches in November, raising high-tide flooding risk.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/swot-el-nino-kelvin-wave-animation-thumbnail.jpg",
+          "video": null
+        },
+        {
+          "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
+          "url": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
+          "source": "Mongabay",
+          "topic": "Science & Nature",
+          "note": "A study estimates oyster reefs provide up to $12 trillion a year in ecosystem services worldwide.",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
+          "video": null
+        },
+        {
+          "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "The Curiosity rover team shares its Thanksgiving-week science plan in the latest mission blog.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&h=1024&fit=clip",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "DOGE Cost Taxpayers $235M In Administrative Leave",
+              "url": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports the Department of Energy paid employees hundreds of millions of dollars in administrative leave under DOGE's deferred resignation program.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--6-.jpg",
+              "video": null
+            },
+            {
+              "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "The Supreme Court heard arguments on whether states can ban AR-15-style weapons, a case testing states' rights on gun laws.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2Fce%2F685021144fe2a08ec04be45650c3%2Fgettyimages-1638766173.jpg",
+              "video": null
+            },
+            {
+              "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "A proposed rule would cut about six million people from SNAP, reflecting a years-long push to restrict benefits for those just above the income limit.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7820x5213+0+0/resize/7820x5213!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fea%2F5d%2F896dca7e4d9887cf0b706293d00a%2Fap23045746947320.jpg",
+              "video": null
+            },
+            {
+              "title": "Winter storms flood Gaza; Trump expected to sign sweeping permitting bill; ICE plans to surveil “all social media”",
+              "url": "https://www.dropsitenews.com/p/winter-floods-gaza-trump-baaja-ice-surveillance",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site Daily covers winter storms in Gaza, a expected permitting bill signing, and ICE plans to surveil social media.",
+              "image": "https://substackcdn.com/image/fetch/$s_!fY4R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4d92315-9832-425c-bd93-f0b5be1c0f28_5184x3456.jpeg",
+              "video": null
+            },
+            {
+              "title": "Schumer Won — He May Already Be A Lame Duck",
+              "url": "https://www.levernews.com/schumer-won-he-may-already-be-a-lame-duck/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "Democratic senators chose Chuck Schumer to lead their majority, though polls show him trailing a potential primary challenger.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--4-.jpg",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "The second Epstein transparency bill passed both chambers and now goes to the president, which lets survivors sue the DOJ.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5731x3821+0+0/resize/5731x3821!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4b%2F43%2F39d3db674b2a97cc7db4e4eed3cd%2Fgettyimages-2307880171.jpg",
+              "video": null
+            },
+            {
+              "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "The administration proposed new school lunch rules and a federal definition of ultraprocessed food, cutting sugar and boosting protein.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/7716x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg",
+              "video": null
+            },
+            {
+              "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "60 Minutes producers detail the Havana Syndrome attacks on U.S. diplomats and spies and the reported use of energy weapons.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Record-breaking El Niño pushes global temperatures to new heights",
+              "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The UN weather agency says this El Niño is the strongest since records began in 1950, pushing global temperatures to new highs.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+              "video": null
+            },
+            {
+              "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+              "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Global average temperature for November reached a level many climate models did not expect until the 2030s.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5893x3929+0+0/resize/5893x3929!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2Fa4%2F1cf9f3dc47ebaf3505de5ba46bbf%2Fap26336680966191.jpg",
+              "video": null
+            },
+            {
+              "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Russian drone and missile attacks on Kyiv included a strike on a shopping centre, with air defences overwhelmed.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+              "video": null
+            },
+            {
+              "title": "Opponents of Germany's far-right AfD mobilize to stand up to new government",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6060345/opponents-of-germanys-far-right-afd-mobilize-to-stand-up-to-new-government",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Opponents of Germany's far-right AfD are preparing for the party to govern Saxony-Anhalt.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Nvidia CEO Jensen Huang is set to be questioned by US lawmakers again at a livestreamed public hearing on Thursday.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg",
+              "video": null
+            },
+            {
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Nepal confirmed thousands more deaths from August floods, ending legal limbo for families of about 4,000 people listed as missing.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg",
+              "video": null
+            },
+            {
+              "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+              "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "A slow-moving storm brought several inches of rain to Southern California, triggering flooding and mudslides.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2F2a%2F387c145e4596a462079ff63ac669%2Fap26335729731163.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Quoting Matthew Prince",
+              "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Cloudflare's CEO says encrypted systems should move to post-quantum standards urgently, citing a briefing he cannot fully detail yet. Relevant to anyone building with secure systems.",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "Joint statement on transition to post-quantum cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "A joint statement on the transition to post-quantum cryptography, which bears on how software and data security will change.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Claude Platform release notes — December 1, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Managed Agents launched in beta on Amazon Bedrock, with AWS handling operation, billing, and IAM access control.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "Anthropic prices initial public offering",
+              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has priced its initial public offering, following its S-1 filing with the SEC.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+              "url": "https://www.anthropic.com/news/s1-sec",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic filed a registration statement on Form S-1 for a proposed initial public offering of Class A common stock.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "wrong-nebula/forma",
+              "url": "https://github.com/wrong-nebula/forma",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "Forma is a pure-Rust rewrite of headless Blender aimed at AI agents, with a 3D B-rep modeling engine, CLI, and MCP server. Relevant to modeling workflows.",
+              "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+              "video": null
+            },
+            {
+              "title": "elementalsouls/Claude-BugHunter",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "A Claude Code skill bundle for security testing, with 85 skills and 16 slash commands. Useful if you build personal Claude Code tools.",
+              "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+              "video": null
+            },
+            {
+              "title": "cursor/plugins",
+              "url": "https://github.com/cursor/plugins",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "Cursor's plugin specification and official plugins for developer tools, showing how agent-tool integrations are structured.",
+              "image": "https://opengraph.githubassets.com/1/cursor/plugins",
+              "video": null
+            },
+            {
+              "title": "Anatomy of an AI Kill Chain",
+              "url": "https://ai-killchain.airwars.org",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "An analysis of how AI is used in a kill chain, documented by Airwars. Substantive reading on the military use of AI.",
+              "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "Kevin Durant and Rockets survive Scottie Barnes' 39 points, top Raptors 119-114 for 5th straight win",
+              "url": "http://www.espn.com/nba/recap?gameId=401910072",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Kevin Durant scored 23 points as the Rockets beat the Raptors 119-114, extending their winning streak to five games.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910072.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Upton Stout's First Career Interception Sparks 49ers Comeback Victory",
+              "url": "https://www.49ers.com/news/upton-stout-s-first-career-interception-sparks-49ers-comeback-victory",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "Upton Stout's first career interception sparked the 49ers' second-half comeback over Seattle, keeping their division title hopes alive.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/u1zq59kp2wh8eueaosd1.png",
+              "video": null
+            },
+            {
+              "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+              "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Ian Machado Garry says he wants a rematch with Islam Makhachev after losing narrowly to him in August.",
+              "image": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
+              "url": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Mirko Cro Cop Filipovic, retired since 2019 after a stroke, booked a February comeback fight in Munich at age 52.",
+              "image": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg",
+              "video": null
+            },
+            {
+              "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
+              "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Joel Embiid, Jaylen Brown, and LeBron James missed the Sixers' win over the Nuggets on Wednesday.",
+              "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Braves signings were not flashy but very solid",
+              "url": "https://www.espn.com/video/clip/_/id/50656911/braves-signings-were-not-flashy-very-solid",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Braves analysts say the team's signings of Tyler Mahle and Mauricio Dubon were solid, if not flashy.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_com_mlb_analysis_braves_bolstered_their_depth/dm_261201_com_mlb_analysis_braves_bolstered_their_depth.jpg",
+              "video": null
+            },
+            {
+              "title": "Veterans of '94 MLB strike impart wisdom to current players",
+              "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Bobby Bonilla, Cecil Fielder, and Tom Glavine spoke to current MLB players about the 1994 strike-shortened season.",
+              "image": "https://a.espncdn.com/photo/2026/1202/r1754651_1296x729_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "49ers face QB conundrum ahead of Giants matchup",
+              "url": "https://www.espn.com/video/clip/_/id/50668934/49ers-face-qb-conundrum-ahead-giants-matchup",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "The 49ers face injury concerns at quarterback ahead of their matchup with the Giants.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_Niners_QBs_IA/dm_261202_Niners_QBs_IA.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "A livable Atlanta must include sidewalks AND trees",
+              "url": "https://saportareport.com/a-livable-atlanta-must-include-sidewalks-and-trees/columnists/mariasmetro/maria_saporta/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "The city plans to cut 88 trees on Monroe Drive while widening sidewalks, a trade-off that matters for walkability and the urban canopy.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/IMG_9729-scaled.jpeg?fit=1024%2C768&ssl=1",
+              "video": null
+            },
+            {
+              "title": "The long road back from the “extinction level event” of 2010",
+              "url": "https://saportareport.com/the-long-road-back-from-the-extinction-level-event-of-2010/columnists/tom/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "SaportaReport examines the long road Georgia Democrats have faced since the 2010 election losses.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/11/2010graphic.png?fit=1024%2C576&ssl=1",
+              "video": null
+            },
+            {
+              "title": "MARTA to start cracking down on fare-evaders soon, per officials",
+              "url": "https://atlanta.urbanize.city/post/marta-fare-evasion-crackdown-station-alarms-coming-soon",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "MARTA will deploy new fare-inspection devices and station alarm systems in the coming weeks to crack down on fare evasion.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/MARTA%20station%202024%20shutterstock_2559622809.jpg?itok=1IX9537R",
+              "video": null
+            },
+            {
+              "title": "Made-from-scratch Coal Mountain town center inks first tenants",
+              "url": "https://atlanta.urbanize.city/post/crossing-coal-mountain-development-town-center-inks-first-tenants-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "The Coal Mountain town center, a ground-up development near Atlanta, has signed its first tenants after nearly a decade of planning.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/The%20Crossing%20at%20Coal%20Mountain%2C%20CCM%20Q4%202026%20Tenant%20PR%20%231.png?itok=fYH13LFF",
+              "video": null
+            },
+            {
+              "title": "Ailing strip mall's multifaceted remake set to break ground",
+              "url": "https://atlanta.urbanize.city/post/north-river-sandy-springs-strip-mall-multifaceted-remake-set-break-ground",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Woodfield Development plans to break ground this month on a multifaceted remake of a struggling Sandy Springs strip mall.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-08/Sandy%20Springs%20North%20River%20Park.jpg?itok=vd6XzOr_",
+              "video": null
+            },
+            {
+              "title": "Images: Near Braves stadium, is $24M people bridge a good idea?",
+              "url": "https://atlanta.urbanize.city/post/new-bridge-battery-atl-braves-stadium-truist-park-pedestrian-24-million-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A proposed $24 million pedestrian bridge in Smyrna would link walking routes to The Battery Atlanta near Braves stadium.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Cumberland%20Boulevard%20The%20Battery%20Bridge%20map.png?itok=71ZrTGlI",
+              "video": null
+            },
+            {
+              "title": "Images: Following sale, Kirkwood's Songbird project barrels forward",
+              "url": "https://atlanta.urbanize.city/post/kirkwood-songbird-development-infill-project-barrels-forward-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Vertical construction is underway on the Songbird infill project in Kirkwood after a sale and a switch to rental units.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950wb/public/2026-12/Songbird%20Kirkwood%20December%202026%203.jpg?itok=9D--rfhj",
+              "video": null
+            },
+            {
+              "title": "Flock announces layoffs, nearly 400 positions gone, citing ‘most challenging year’ it’s had",
+              "url": "https://roughdraftatlanta.com/2026/12/02/flock-safety-lays-off-employees/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Atlanta-based Flock Safety is laying off 391 employees, citing its most challenging year, according to a WARN notice.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Flock-safety-camera-WSB-TV-600x337.png",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Aircad: back to first principles",
+              "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Aircad offers browser-based 2D drafting and 3D solid modelling with visual version diffs and an agentic command line, relevant to BIM workflows.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Arkio 3.0: VR’s second act starts in the browser",
+              "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Arkio 3.0 moves its volumetric modelling tool to the browser and adds agentic AI, a shift relevant to early design work.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "ArcGIS for Autodesk Forma",
+              "url": "https://aecmag.com/sponsored-content/arcgis-for-autodesk-forma/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "ArcGIS for Autodesk Forma brings location intelligence into architectural design, connecting site context to early decisions.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/02/Digi6.jpg",
+              "video": null
+            },
+            {
+              "title": "Data Integrity in Revit | BIM Pure Live #119",
+              "url": "https://www.bimpure.com/blog/data-integrity-in-revit-bim-pure-live-119",
+              "source": "BIM Pure blog",
+              "topic": "Architecture",
+              "note": "A BIM Pure session on Guardian, a Revit add-in that protects firm standards and stops unwanted model changes, with AI-era data integrity in focus.",
+              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/6bdfcc-665f-c8a1-855b-53728260bce2_bp-live-119-blue.png",
+              "video": null
+            },
+            {
+              "title": "Deploying AI at 3XN/GXN with Sam Sweeney",
+              "url": "https://www.bimpure.com/blog/claude-for-bim-deploying-ai-at-3xn-gxn-with-sam-sweeney",
+              "source": "BIM Pure blog",
+              "topic": "Architecture",
+              "note": "A January 2027 BIM Pure session where 3XN/GXN describes how the firm is deploying AI agents across its practice.",
+              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/22a11d1-0f12-ec1-2db3-d50cf5872241_008_deploying-at-3xn.jpg",
+              "video": null
+            },
+            {
+              "title": "AEC Magazine November / December 2026",
+              "url": "https://aecmag.com/technology/aec-magazine-november-december-2026/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "The November/December AEC Magazine issue covers MEP automation, AI risk, and future BIM tools and workflows.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/12/mag-post.jpg",
+              "video": null
+            },
+            {
+              "title": "House of Stepped Gardens / Spaces Architects@ka",
+              "url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "House of Stepped Gardens in Kochi uses cascading split levels that follow the terrain instead of flattening the site.",
+              "image": "https://images.adsttc.com/media/images/6b0e/e8d7/3a16/4b00/0109/3ecf/newsletter/46._Aerial_View_of_Front_Elevation.jpg?1796139394",
+              "video": null
+            },
+            {
+              "title": "House in Tatsuno / Akio Isshiki Architects",
+              "url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "A renovation of a former sheet-metal workshop and home in Tatsuno, preserving traces of the craft and the historic town.",
+              "image": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/newsletter/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+              "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA data shows an El Niño Kelvin wave raised Southern California coastal waters by 30 to 40 centimeters, increasing high-tide flooding risk.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/swot-el-nino-kelvin-wave-animation-thumbnail.jpg",
+              "video": null
+            },
+            {
+              "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
+              "url": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "A study estimates oyster reefs provide up to $12 trillion in ecosystem services globally each year.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03092053/750x500-restored-oyster-reef-credit-oyster-recovery-partnership.jpg",
+              "video": null
+            },
+            {
+              "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+              "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "Curiosity dedicated much of its science time to imaging striped buttes towering above the rover on Mars.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&h=896&fit=clip",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 3 – The Dragon’s Egg",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "Today's Astronomy Picture of the Day, The Dragon's Egg, features a striking astronomical image with a brief explanation.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&h=2048&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
+              "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "The Peruvian diving petrel bounced back roughly 300-fold on its key breeding island after nearly half a century.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02154558/Island-Conservation-Peruvian-Diving-Petrel-Choros-Chile-Credit-Ecologia-y-Diversidad-de-Aves-Marinas-2-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Indonesia’s latest fire crackdown raises questions over corporate accountability",
+              "url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Indonesia faces its worst fire season in at least a decade, with 82 million people exposed to haze and a crackdown on companies.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2025/04/22123507/borneo-Dayak-fire-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "This fossilized bird was no night owl",
+              "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "A 47-million-year-old owl fossil helps show when birds of prey shifted from daytime to nighttime hunting.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/11/111326_SM_ancient-owl_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "Antarctic krill fishery receives sustainability certification despite concerns",
+              "url": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "The MSC renewed certification of the Antarctic krill fishery despite conservation groups' concerns about Southern Ocean fishing pressure.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/02232910/OceanImageBank_KimNesbitt_29-768x512.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "Dechra Veterinary Products, LLC Recalls Eighteen Lots of Tzed® (tiletamine and zolazepam [A1.1]for injection), 100 mg/mL, 5 mL Vials For Use in Dogs and Cats D…",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+      "published": "2026-12-01T19:27:00+00:00"
+    },
+    {
+      "title": "KIND Voluntarily Recalls One Variety of Granola for Potential Undeclared Peanut Allergen",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen",
+      "published": "2026-11-30T12:20:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "The young man who has not wept is a savage, and the old man who will not laugh is a fool.",
+    "who": "George Santayana",
+    "about": "Spanish-American philosopher and poet",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 119–114 vs TOR",
+      "last_date": "Dec 1",
+      "next": "Sun Dec 6 vs PHX",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+      "recent": [
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30",
+        "W 131–93 vs PHI · Nov 28"
+      ],
+      "upcoming": [
+        "Sun Dec 6 vs PHX",
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 20–17 vs SEA",
+      "last_date": "Nov 29",
+      "next": "Sun Dec 6 at NYG",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "recent": [
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15"
+      ],
+      "upcoming": [
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC"
+      ]
+    }
+  ],
+  "source_errors": [],
+  "usage": {
+    "input_tokens": 71720,
+    "output_tokens": 10174
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "We Exposed Big Tech’s New Plan To Profit Off Skyrocketing Rents",
+          "url": "https://www.youtube.com/watch?v=T9C4ZLCemXg",
+          "source": "More Perfect Union",
+          "topic": "News & Politics",
+          "note": "Investigates how buy-now-pay-later rent products and RealPage-linked landlord payment portals burden tenants with high fees and rates.",
+          "image": "https://i1.ytimg.com/vi/T9C4ZLCemXg/hqdefault.jpg",
+          "video": "T9C4ZLCemXg"
+        },
+        {
+          "title": "Top Iran Chief WARNS Data Centers BOMBED If Trump Restarts War",
+          "url": "https://www.youtube.com/watch?v=qujvUx2ky7g",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Discusses a top Iranian security official's warning that data centers would be bombed if the US restarts the war with Iran.",
+          "image": "https://i2.ytimg.com/vi/qujvUx2ky7g/hqdefault.jpg",
+          "video": "qujvUx2ky7g"
+        },
+        {
+          "title": "Republicans Are Feeling 'Medicare For All' Pressure",
+          "url": "https://www.youtube.com/watch?v=Ti2CXbtKNgU",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Covers Republican reactions to pressure for Medicare for All, based on the episode title and show description.",
+          "image": "https://i1.ytimg.com/vi/Ti2CXbtKNgU/hqdefault.jpg",
+          "video": "Ti2CXbtKNgU"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "Shanahan Talks QB Health, Previews Giants Ahead of Week 13 | 49ers",
+          "url": "https://www.youtube.com/watch?v=w3xYKQ-SCNY",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Kyle Shanahan discusses QB Brock Purdy and Mac Jones ankle limitations, the defensive line's nine-sack game, and the Week 13 Giants matchup.",
+          "image": "https://i4.ytimg.com/vi/w3xYKQ-SCNY/hqdefault.jpg",
+          "video": "w3xYKQ-SCNY"
+        },
+        {
+          "title": "49ers Sweep Seattle: Richard Sherman Reacts & Giants Preview | The Saloon",
+          "url": "https://www.youtube.com/watch?v=MoSwwYjM0Gk",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers Saloon episode breaking down their 20-17 comeback win over Seattle, with reaction from CB Upton Stout and a guest.",
+          "image": "https://i2.ytimg.com/vi/MoSwwYjM0Gk/hqdefault.jpg",
+          "video": "MoSwwYjM0Gk"
+        },
+        {
+          "title": "Sergei Pavlovich vs Tallison Teixeira | FULL FIGHT | UFC 335",
+          "url": "https://www.youtube.com/watch?v=yMRI6t14AUY",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "Full replay of Sergei Pavlovich versus Tallison Teixeira from UFC 335, ahead of Pavlovich's bout with Alex Pereira.",
+          "image": "https://i2.ytimg.com/vi/yMRI6t14AUY/hqdefault.jpg",
+          "video": "yMRI6t14AUY"
+        },
+        {
+          "title": "2027 NFL MOCK DRAFT: Trinidad Chambliss A First-Round Pick?",
+          "url": "https://www.youtube.com/watch?v=goV5qILtpmU",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "Breakdown of Dane Brugler's first 2027 NFL mock draft, with analysis of top prospects including Jeremiah Smith and Arch Manning.",
+          "image": "https://i4.ytimg.com/vi/goV5qILtpmU/hqdefault.jpg",
+          "video": "goV5qILtpmU"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "Testing a Revit Clone",
+          "url": "https://www.youtube.com/watch?v=2dZc2t0piLg",
+          "source": "Balkan Architect",
+          "topic": "Architecture & Building",
+          "note": "Tests a free browser-based Revit alternative, building walls, doors, windows, a roof, and checking sections, schedules, and IFC imports.",
+          "image": "https://i3.ytimg.com/vi/2dZc2t0piLg/hqdefault.jpg",
+          "video": "2dZc2t0piLg"
+        }
+      ]
+    },
+    {
+      "group": "Tech & Science",
+      "items": [
+        {
+          "title": "How AI is being used in medical research",
+          "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+          "source": "Claude",
+          "topic": "Tech & Science",
+          "note": "Garvan Institute scientists describe using Claude to understand disease causes and develop new medicines.",
+          "image": "https://i4.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg",
+          "video": "WPWZ8tqrd3Y"
+        },
+        {
+          "title": "Why America’s Massive Dead Zone Is Expanding",
+          "url": "https://www.youtube.com/watch?v=J5aOTXVNZiY",
+          "source": "Geography By Geoff",
+          "topic": "Tech & Science",
+          "note": "Explains why America's large Gulf dead zone is expanding, from the Geography By Geoff channel.",
+          "image": "https://i3.ytimg.com/vi/J5aOTXVNZiY/hqdefault.jpg",
+          "video": "J5aOTXVNZiY"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "The Greatest Sauce You'll Never Make",
+          "url": "https://www.youtube.com/watch?v=kBXmg2xZx4g",
+          "source": "ThatDudeCanCook",
+          "topic": "Make & Cook",
+          "note": "Walks through making demi glace, the reduced stock base used in high-end kitchens, with technique and tools.",
+          "image": "https://i4.ytimg.com/vi/kBXmg2xZx4g/hqdefault.jpg",
+          "video": "kBXmg2xZx4g"
+        },
+        {
+          "title": "The Holiday Appetizer Nobody Will See Coming",
+          "url": "https://www.youtube.com/watch?v=HvijGRV-rJE",
+          "source": "Sam the Cooking Guy",
+          "topic": "Make & Cook",
+          "note": "Shows how to make dirty martini croquettes, with a brine dipping sauce, as a deep-fried holiday appetizer.",
+          "image": "https://i1.ytimg.com/vi/HvijGRV-rJE/hqdefault.jpg",
+          "video": "HvijGRV-rJE"
+        }
+      ]
+    }
+  ]
+}
