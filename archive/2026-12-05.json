@@ -1,0 +1,1035 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Saturday, December 5, 2026",
+  "generated_at": "2026-12-05T05:00:18-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Saturday, December 5. Here is what matters today. Our lead story is about Nvidia chief executive Jensen Huang. U.S. House lawmakers have released a 253-page transcript of his closed-door testimony. He was questioned for nearly 12 hours earlier this week. NPR reports that he said I do not recall 138 times. That session came before his Senate hearing, which NPR called blistering. The transcript is a new written record of a story we have followed all week. Now the front page. A pilot has been rescued after a United States fighter jet was downed in the Strait of Hormuz. President Trump says the pilot is in great shape. He also says nobody knows exactly what happened to the plane. In football, 49ers coach Kyle Shanahan says quarterback Brock Purdy is good to go against the Giants. Purdy missed last week's game with an ankle injury. On GitHub, a project called forma is getting attention. It is a pure Rust rewrite of headless Blender, built for AI agents. It includes a 3D modeling engine, a command line tool, and an MCP server. In Atlanta, Fulton County says its effort to buy the Atlanta City Detention Center is over, after a missed deadline. The county will now pursue a 1.5 billion dollar jail overhaul plan. Now the sections. In tech, Claude Enterprise now has a beta of file checks for inference hooks. A security server can allow or deny some files before they are stored. In politics, The Lever talks with an investigator who helped write the House's new JFK report. Drop Site News also reports that Democrats have won their 260th House seat. In world news, Trump has named UN Ambassador Mike Waltz as the next White House press secretary. Separately, five people were killed and foreign hostages seized in an attack on a mining project in Pakistan. In sports, the Rockets are 17 and 5 and face the Suns on a five-game win streak. ESPN also asks whether the 49ers have the best red zone offense ever. In Atlanta, the South DeKalb Mall redevelopment is finally set in motion. In architecture, Kengo Kuma and Associates has designed a Water Culture House with a harbor bath in Copenhagen. In science, astronomers are floating an idea called Planet X2 to explain odd orbits in the outer solar system. That is the brief. Have a good day.",
+  "lead": {
+    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+    "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+    "source": "NPR News",
+    "topic": "World",
+    "note": "U.S. House lawmakers have released a 253-page transcript of Jensen Huang's closed-door testimony. The Nvidia chief executive was questioned for nearly 12 hours earlier this week. According to NPR, he said \"I do not recall\" 138 times during that session. The closed-door questioning came before his Senate hearing, which NPR called blistering. This is a new development in a story that has been on this front page for several days. Until now, readers had to rely on accounts of the hearings. The published transcript lets anyone read the House questioning and the answers in full. It is worth a look for anyone who follows AI and the companies that build its hardware, because it is the written record of the House session.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg",
+    "video": null,
+    "headline": "Huang Said 'I Do Not Recall' 138 Times",
+    "decks": [
+      "House releases 253-page transcript of closed-door Nvidia CEO testimony",
+      "Questioning ran nearly 12 hours, before Senate hearing",
+      "Transcript adds a written record to this week's story"
+    ]
+  },
+  "front": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "topic": "World",
+      "note": "A pilot was rescued after a US fighter jet was downed in the Strait of Hormuz; Trump says the pilot is in great shape and the cause is unknown.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "video": null
+    },
+    {
+      "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
+      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+      "source": "San Francisco 49ers",
+      "topic": "Sports",
+      "note": "Kyle Shanahan says quarterback Brock Purdy is good to go against the Giants after missing last week's game with an ankle injury.",
+      "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+      "video": null
+    },
+    {
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub new popular repos",
+      "topic": "Tech & AI",
+      "note": "A 1.2 MB pure-Rust rewrite of headless Blender for AI agents, with a 3D modeling engine, CLI and MCP server, is drawing attention on GitHub.",
+      "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+      "video": null
+    },
+    {
+      "title": "Fulton County announces end of efforts to buy Atlanta jail",
+      "url": "https://roughdraftatlanta.com/2026/12/04/fulton-county-acdc-purchase-fails/",
+      "source": "Rough Draft Atlanta",
+      "topic": "Atlanta",
+      "note": "Fulton County says efforts to buy the Atlanta City Detention Center have ended after a missed deadline, and it will pursue a $1.5 billion jail overhaul instead.",
+      "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/atlanta-city-detention-center-sign-fulton-county-2026-600x338.webp",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "Claude Platform release notes — December 4, 2026",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+          "source": "Claude Platform release notes",
+          "topic": "Tech & AI",
+          "note": "Claude Enterprise organizations get a beta of file checks for Inference hooks, letting a security server allow or deny some claude.ai uploads before storage.",
+          "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+          "video": null
+        },
+        {
+          "title": "luka0x12/Lyra",
+          "url": "https://github.com/luka0x12/Lyra",
+          "source": "GitHub new popular repos",
+          "topic": "Tech & AI",
+          "note": "A 326M-parameter transformer trained from scratch on one RTX 3060 Ti, with the full pretraining, fine-tuning and inference pipeline included, is a useful learning reference.",
+          "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
+          "video": null
+        },
+        {
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "CLI-Anything aims to make existing software usable by AI agents, which is relevant to anyone building personal tools around Claude.",
+          "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "What the New JFK Files Reveal, According to a Leading Investigator",
+          "url": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever interviews a former Washington Post reporter who helped write the House's new JFK report, on what the CIA knew about Oswald.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-What-the-New-JFK-Files-Reveal-According-to-a-Leading-Investigator-1.png",
+          "video": null
+        },
+        {
+          "title": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
+          "url": "https://www.levernews.com/majority-democrats-fec-filings/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "New FEC filings show the Majority Democrats summit for billionaires and party leaders cost at least $2.5 million, according to The Lever.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Whats-Next-Conference-Majority-Dems.png",
+          "video": null
+        },
+        {
+          "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
+          "url": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
+          "source": "Drop Site News",
+          "topic": "Politics",
+          "note": "Drop Site's daily roundup covers a Palestinian man's death in Israeli prison, Democrats' 260th House seat and protests in Lebanon after a weapons probe.",
+          "image": "https://substackcdn.com/image/fetch/$s_!uip5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58481703-06f9-49c5-bbbb-3265a6ecd17c_4637x3091.jpeg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Trump has named UN Ambassador Mike Waltz as the next White House press secretary, a year after he left the national security post.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5422x3614+0+0/resize/5422x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F56%2F4c%2F272151c149d39393882e01bbe9af%2Fap26339025586099.jpg",
+          "video": null
+        },
+        {
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "Five people were killed and foreign hostages seized in a militant attack on the Reko Diq mining project in Pakistan's Balochistan.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+          "video": null
+        },
+        {
+          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Two small planes dropped leaflets over Havana demanding free elections and free speech; Cuba's president called it an anti-government provocation.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Rockets face the Suns on 5-game win streak",
+          "url": "http://www.espn.com/nba/preview?gameId=401937096",
+          "source": "Houston Rockets",
+          "topic": "Sports",
+          "note": "The Rockets, 17-5 and second in the West, host the Suns on a five-game win streak.",
+          "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937096.png?templateId=espn.applewatch.awayhome.1",
+          "video": null
+        },
+        {
+          "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
+          "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "ESPN looks at whether the 49ers have the best red zone offense ever, citing the NFL's best scoring rates since at least 1978.",
+          "image": "https://a.espncdn.com/photo/2026/1203/r1755247_608x342_16-9.jpg",
+          "video": null
+        },
+        {
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "Ian Machado Garry says he likes his odds against Islam Makhachev in future fights after coming up just short in August.",
+          "image": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "South DeKalb Mall redevelopment finally set in motion. Any requests?",
+          "url": "https://atlanta.urbanize.city/post/south-dekalb-mall-redevelopment-finally-set-motion-any-requests",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "DeKalb County has set the South DeKalb Mall redevelopment in motion, a notable change for one of metro Atlanta's struggling malls.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2022-02/Gallery%20at%20South%20DeKalb%20Mall%20Mason%20Asset.jpg?itok=DPdO9VAr",
+          "video": null
+        },
+        {
+          "title": "Images: Another Midtown tower set to debut marquee restaurant",
+          "url": "https://atlanta.urbanize.city/post/enzo-epicurean-midtown-tower-restaurant-images",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Another Midtown tower is set to debut a marquee restaurant, continuing a run of signature openings in the neighborhood.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/enzo_006.jpg?itok=_Hyp6dEC",
+          "video": null
+        },
+        {
+          "title": "Alpharetta project priced from whopping $2M nears sellout",
+          "url": "https://atlanta.urbanize.city/post/alpharetta-hawthorn-project-priced-whopping-2m-nears-sellout",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "A Toll Brothers project in Alpharetta, priced from $2 million, is nearing sellout as land becomes scarcer.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Hawthorn%20Toll%20Brothers.png?itok=XmTy8Zzc",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "KAI - Water Culture House / Kengo Kuma and Associates",
+          "url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "Kengo Kuma and Associates' KAI Water Culture House with a harbor bath on Copenhagen's Paper Island highlights the role of water in the city.",
+          "image": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/newsletter/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
+          "video": null
+        },
+        {
+          "title": "Data Integrity in Revit | BIM Pure Live #119",
+          "url": "https://www.bimpure.com/blog/data-integrity-in-revit-bim-pure-live-119",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "BIM Pure Live covers Guardian, a Revit add-in that protects firm standards and blocks unwanted model changes, arguing good BIM data matters more in the age of AI.",
+          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/6bdfcc-665f-c8a1-855b-53728260bce2_bp-live-119-blue.png",
+          "video": null
+        },
+        {
+          "title": "Arkio 3.0: VR’s second act starts in the browser",
+          "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "Arkio 3.0 moves VR modelling into the browser, pairing its volumetric modelling kernel with agentic AI.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "Can a Planet X2 explain the oddities of the outer solar system?",
+          "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "Astronomers propose Planet X2, a relatively small hidden world that could explain odd orbits in the outer solar system.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_MB_PlanetX2_main.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "Theoretical physicists brace for AI’s impact",
+          "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "Theoretical physicists are weighing who gets access to the best AI tools and how to treat the answers they produce.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120327_ec_ai-physics_main.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "Artemis III Crew Inspects Orion",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "Artemis III astronauts inspected an Orion spacecraft window panel in a November 17 photo from NASA.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "What the New JFK Files Reveal, According to a Leading Investigator",
+              "url": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever interviews Jefferson Morley on what the new JFK files and House report show about what the CIA knew about Oswald.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-What-the-New-JFK-Files-Reveal-According-to-a-Leading-Investigator-1.png",
+              "video": null
+            },
+            {
+              "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
+              "url": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site Daily covers a Palestinian man's death in Israeli prison, Democrats winning a 260th House seat, and pro-Hezbollah protests after a weapons probe.",
+              "image": "https://substackcdn.com/image/fetch/$s_!uip5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58481703-06f9-49c5-bbbb-3265a6ecd17c_4637x3091.jpeg",
+              "video": null
+            },
+            {
+              "title": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
+              "url": "https://www.levernews.com/majority-democrats-fec-filings/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "New FEC filings show the Majority Democrats' What's Next summit cost at least $2.5 million, with billionaires and party leaders attending.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Whats-Next-Conference-Majority-Dems.png",
+              "video": null
+            },
+            {
+              "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew of warnings about Nvidia chip smuggling to China and did nothing about it.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+              "video": null
+            },
+            {
+              "title": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
+              "url": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site reports a five-year-old Palestinian child died of drowning as winter storms flooded Gaza, the fourth winter of exposure deaths tied to the blockade.",
+              "image": "https://substackcdn.com/image/fetch/$s_!Oe5_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0739df9b-3a80-4c57-8397-a8538532f4c8_2930x1636.heic",
+              "video": null
+            },
+            {
+              "title": "DOGE Cost Taxpayers $235M In Administrative Leave",
+              "url": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports the Department of Energy paid employees hundreds of millions to not work under DOGE's deferred resignation program, totaling $235M in administrative leave.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--6-.jpg",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Nvidia CEO Jensen Huang answered 'I do not recall' 138 times in nearly 12 hours of closed-door House testimony, per a 253-page transcript released by lawmakers.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg",
+              "video": null
+            },
+            {
+              "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "John Bolton was sentenced to six months in prison over sharing classified materials, a case with direct bearing on national security law.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg",
+              "video": null
+            },
+            {
+              "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+              "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The pilot of a US fighter jet downed in the Strait of Hormuz has been rescued, according to the BBC; Trump says the pilot is in good shape.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+              "video": null
+            },
+            {
+              "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Five people were killed and foreign hostages seized in a militant attack on the Reko Diq mining project in Balochistan, Pakistan, with Australians and South Africans reportedly among them.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+              "video": null
+            },
+            {
+              "title": "Highway tunnel fire in China kills 26, state media reports",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "A lorry caught fire inside a highway tunnel in a southern Chinese province, killing 26, according to state media.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+              "video": null
+            },
+            {
+              "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Two small planes dropped leaflets over Havana calling for free elections and free speech; President Díaz-Canel denounced the action as an anti-government provocation.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+              "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "UN Ambassador Mike Waltz has been named the new White House press secretary, after leaving a national security post last year over a Signal chat mishap.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+              "video": null
+            },
+            {
+              "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+              "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Senators call for subpoenas of Nvidia's board after finding Jensen Huang's testimony unsatisfying, and the Iran war could expand after Syrian officers were killed.",
+              "image": "https://www.npr.org/2026/12/04/g-s1-157031/undefined",
+              "video": null
+            },
+            {
+              "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+              "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Moscow demands the release of a Russian TV journalist held in ICE custody, warning of reciprocal action if Washington does not act.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg",
+              "video": null
+            },
+            {
+              "title": "Federal court allows Kennedy Center's main building to close for renovations",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "A federal court allowed the Kennedy Center's main building to close for renovations, finding its facilities and finances in a deeply regrettable state.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2Fc5%2Ffa48d26d44379e4c8b68fbb19168%2Fgettyimages-2295439750.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+              "url": "https://www.anthropic.com/news/s1-sec",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has filed a registration statement with the SEC for a proposed initial public offering of its Class A common stock. Relevant to a reader who follows Anthropic closely.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic announced the closing of its initial public offering, including full exercise of underwriters' option, and a concurrent private placement.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic prices initial public offering",
+              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has priced its initial public offering, per its own news feed. The item has no further detail in the summary.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Claude Platform release notes — December 4, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Platform release notes: file checks for Inference hooks are in beta for Claude Enterprise, letting an AI security server allow or deny uploaded files before storage.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "wrong-nebula/forma",
+              "url": "https://github.com/wrong-nebula/forma",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "A pure-Rust rewrite of headless Blender built for AI agents, with a 3D B-rep modeling engine, CLI, and MCP server. Relevant to modeling tools and agent workflows.",
+              "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+              "video": null
+            },
+            {
+              "title": "HKUDS/CLI-Anything",
+              "url": "https://github.com/HKUDS/CLI-Anything",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "CLI-Anything aims to make software agent-native by bridging AI agents and existing software through command-line interfaces. Trending on GitHub daily.",
+              "image": "https://opengraph.githubassets.com/1/HKUDS/CLI-Anything",
+              "video": null
+            },
+            {
+              "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+              "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Simon Willison's Talk Python podcast appearance covering Datasette Lite, Datasette Agent, and why Python 3.15 lets him use 3.11.",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "luka0x12/Lyra",
+              "url": "https://github.com/luka0x12/Lyra",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "Lyra is a 326M-parameter Transformer trained from scratch on 6.4B tokens on a single RTX 3060 Ti, with full pretraining, SFT, and inference pipeline included.",
+              "image": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
+              "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "Kyle Shanahan says 49ers QB Brock Purdy is good to go against the Giants after missing last week with an ankle injury.",
+              "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
+              "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "49ers practice report: Brock Purdy set to return, while Deebo Samuel Sr. is out for the Week 13 game against the Giants.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/abcnzjpcru2zxibejjwb.png",
+              "video": null
+            },
+            {
+              "title": "Rockets face the Suns on 5-game win streak",
+              "url": "http://www.espn.com/nba/preview?gameId=401937096",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "The Houston Rockets (17-5) face the Phoenix Suns (10-11) on a five-game win streak.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937096.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
+              "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Joel Embiid, Jaylen Brown, and LeBron James missed the Sixers' win over the Nuggets on Wednesday.",
+              "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Raptors coach storms off after rant about officiating",
+              "url": "https://www.espn.com/video/clip/_/id/50660670/raptors-coach-storms-rant-officiating",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "A Raptors coach stormed off after a rant about officiating, per the Rockets source's coverage.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/ss_20261202_001534935_3771859/ss_20261202_001534935_3771859.jpg",
+              "video": null
+            },
+            {
+              "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+              "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Ian Machado Garry says he believes he can beat Islam Makhachev in future fights after losing a close bout in August.",
+              "image": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
+              "url": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Mirko 'Cro Cop' Filipovic, 52, retired after a 2019 stroke, has booked a February 6 comeback fight in Munich.",
+              "image": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg",
+              "video": null
+            },
+            {
+              "title": "Braves signings were not flashy but very solid",
+              "url": "https://www.espn.com/video/clip/_/id/50656911/braves-signings-were-not-flashy-very-solid",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Braves coverage says the team's signings of Tyler Mahle and Mauricio Dubon were not flashy but very solid.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/dm_261201_com_mlb_analysis_braves_bolstered_their_depth/dm_261201_com_mlb_analysis_braves_bolstered_their_depth.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "Fulton County announces end of efforts to buy Atlanta jail",
+              "url": "https://roughdraftatlanta.com/2026/12/04/fulton-county-acdc-purchase-fails/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Fulton County ended efforts to buy the Atlanta City Detention Center after missing a December 3 deadline, and will pursue a $1.5 billion jail overhaul instead.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/atlanta-city-detention-center-sign-fulton-county-2026-600x338.webp",
+              "video": null
+            },
+            {
+              "title": "Fulton pivots to new jail construction after nearing $68M deal with Atlanta",
+              "url": "https://saportareport.com/fulton-pivots-to-new-jail-construction-after-nearing-68m-deal-with-atlanta/columnists/adrianne-murchison/adrianne-murchison/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "Fulton pivots to new jail construction after nearly reaching a $68 million deal with Atlanta for the detention center, per SaportaReport.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/08/Screenshot-2026-08-20-at-4.00.06-PM.png?fit=1024%2C663&ssl=1",
+              "video": null
+            },
+            {
+              "title": "South DeKalb Mall redevelopment finally set in motion. Any requests?",
+              "url": "https://atlanta.urbanize.city/post/south-dekalb-mall-redevelopment-finally-set-motion-any-requests",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "DeKalb County announced it is moving forward with redevelopment of South DeKalb Mall, one of metro Atlanta's ailing malls.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2022-02/Gallery%20at%20South%20DeKalb%20Mall%20Mason%20Asset.jpg?itok=DPdO9VAr",
+              "video": null
+            },
+            {
+              "title": "Images: Another Midtown tower set to debut marquee restaurant",
+              "url": "https://atlanta.urbanize.city/post/enzo-epicurean-midtown-tower-restaurant-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Another Midtown tower is set to debut a marquee restaurant, continuing a run of signature restaurant announcements in Midtown.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/enzo_006.jpg?itok=_Hyp6dEC",
+              "video": null
+            },
+            {
+              "title": "Huge hotel purchase called rare new investment in ‘north downtown’",
+              "url": "https://atlanta.urbanize.city/post/courtland-grand-hotel-purchase-called-rare-new-investment-north-downtown-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A private equity real estate firm bought the seventh-largest hotel in Georgia, which Urbanize Atlanta calls a rare new investment in north downtown.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Courtland%20Grand%20Hotel_Exec%20Suite%20Parlor.jpg?itok=If0r456w",
+              "video": null
+            },
+            {
+              "title": "Atlanta is all in on affordable housing – but is it really affordable?",
+              "url": "https://saportareport.com/atlanta-is-all-in-on-affordable-housing-but-is-it-really-affordable/columnists/delaney-tarr/delaneytarr/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "SaportaReport asks whether Atlanta's affordable housing push, aiming for 20,000 units by 2030, is really affordable.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/08/DSCF0912-scaled-e1785878866104.jpg?fit=1024%2C689&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Alpharetta project priced from whopping $2M nears sellout",
+              "url": "https://atlanta.urbanize.city/post/alpharetta-hawthorn-project-priced-whopping-2m-nears-sellout",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A Toll Brothers Alpharetta project priced from $2M is nearing sellout, showing how land scarcity is pushing new-construction prices up.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Hawthorn%20Toll%20Brothers.png?itok=XmTy8Zzc",
+              "video": null
+            },
+            {
+              "title": "Project aims to boost appeal, accessibility of downtown Flowery Branch",
+              "url": "https://atlanta.urbanize.city/post/flowery-branch-downtown-townhome-project-aims-boost-appeal-accessibility-downtown-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Traton Homes is working on a project to boost appeal and accessibility of downtown Flowery Branch, a historic downtown.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Larkspur%20site%20plan.png?itok=VGBvhcPh",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Arkio 3.0: VR’s second act starts in the browser",
+              "url": "https://aecmag.com/cad/arkio-3-0-vrs-second-act-starts-in-the-browser/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Arkio 3.0 moves its VR modeling tool into the browser and pairs its volumetric modelling kernel with agentic AI, relevant to design workflows.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "ArcGIS for Autodesk Forma",
+              "url": "https://aecmag.com/sponsored-content/arcgis-for-autodesk-forma/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "ArcGIS for Autodesk Forma brings location intelligence into architectural design, answering 'where' questions for early design decisions.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/02/Digi6.jpg",
+              "video": null
+            },
+            {
+              "title": "AEC Magazine November / December 2026",
+              "url": "https://aecmag.com/technology/aec-magazine-november-december-2026/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "AEC Magazine's November/December issue covers MEP automation, managing AI risk, and future BIM tools and workflows.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/12/mag-post.jpg",
+              "video": null
+            },
+            {
+              "title": "Data Integrity in Revit | BIM Pure Live #119",
+              "url": "https://www.bimpure.com/blog/data-integrity-in-revit-bim-pure-live-119",
+              "source": "BIM Pure blog",
+              "topic": "Architecture",
+              "note": "BIM Pure Live episode on Guardian, a Revit add-in that protects firm standards and stops unwanted model changes, framed around good BIM data in the age of AI.",
+              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/6bdfcc-665f-c8a1-855b-53728260bce2_bp-live-119-blue.png",
+              "video": null
+            },
+            {
+              "title": "KAI - Water Culture House / Kengo Kuma and Associates",
+              "url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Kengo Kuma's KAI Water Culture House in Copenhagen adds a harbor bath to Paper Island, highlighting water's role in the city's history.",
+              "image": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/newsletter/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
+              "video": null
+            },
+            {
+              "title": "Dos Vistas House / Studio Saxe",
+              "url": "https://www.archdaily.com/1189801/dos-vistas-house-studio-saxe",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Dos Vistas House by Studio Saxe sits near 300 meters up on a Costa Rican mountain between the Pacific and the Gulf of Nicoya.",
+              "image": "https://images.adsttc.com/media/images/6b12/eeda/205a/8d01/89a6/e4cc/newsletter/dos-vistas-studio-saxe_20.jpg?1796402947",
+              "video": null
+            },
+            {
+              "title": "Torrey View Buildings / Flad Architects",
+              "url": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Flad Architects' Torrey View Buildings offer Pacific Ocean views and echo the site's layered geology in their coffered facades.",
+              "image": "https://images.adsttc.com/media/images/66a7/970b/c91a/f900/016e/2e4d/newsletter/8_Torrey_View_Photos_by_Jason_ORear_indesign.jpg?1722259294",
+              "video": null
+            },
+            {
+              "title": "Residential Complex Variations in a Box / fala",
+              "url": "https://www.archdaily.com/1189488/residential-complex-variations-in-a-box-fala",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "fala's residential complex on a demolished factory envelope near a motorway and rail line shows how regulations shaped a constrained housing block.",
+              "image": "https://images.adsttc.com/media/images/6b0d/e32c/98bf/8f5e/018e/a68b/newsletter/conjunto-residencial-variations-in-a-box-fala_2.jpg?1796072252",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "Artemis III Crew Inspects Orion",
+              "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's Artemis III crew inspects an Orion spacecraft window panel, a step toward the next crewed lunar mission.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+              "video": null
+            },
+            {
+              "title": "NASA, Italy to Provide Update on Moon Base Plans",
+              "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA will update Italian Space Day on progress toward a sustained lunar surface presence, led by Administrator Jared Isaacman.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+              "video": null
+            },
+            {
+              "title": "Gaia has now spotted 26 hidden black holes by tracking stars",
+              "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "Europe's Gaia observatory has revealed 23 hidden black holes by tracking stars, adding to earlier finds for a total of 26.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_MB_GAIA_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+              "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's Astronomy Picture of the Day marks MESSENGER's first day, with an image and explanation of the cosmos.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+              "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Renewable energy keeps growing globally, especially wind and solar, despite the collapse of UN climate talks.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04204829/AP26336510367724-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+              "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Seabird chicks that ingest plastic are less likely to return to their colony to breed, a study on Lord Howe Island shearwaters.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "World Soil Day: Sustainability for the soil that sustains us",
+              "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Mongabay marks World Soil Day on Dec. 5, covering soils' role in food production, ecosystems, and carbon storage.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160419/Earthhero.jpg",
+              "video": null
+            },
+            {
+              "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
+              "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "The great desert skink in Australia's western deserts finds protection through Indigenous-led conservation.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04063554/sknkChristine-with-sunrise-tjakura-768x512.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AF VEGETABLE MEDLEY",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+      "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "published": "2026-12-03T21:04:00+00:00"
+    },
+    {
+      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "published": "2026-12-03T05:00:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "The greatest danger to our future is apathy.",
+    "who": "Jane Goodall",
+    "about": "Primatologist who studied chimpanzees",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 119–114 vs TOR",
+      "last_date": "Dec 1",
+      "next": "Sun Dec 6 vs PHX",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+      "recent": [
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30",
+        "W 131–93 vs PHI · Nov 28"
+      ],
+      "upcoming": [
+        "Sun Dec 6 vs PHX",
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 20–17 vs SEA",
+      "last_date": "Nov 29",
+      "next": "Sun Dec 6 at NYG",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "recent": [
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15"
+      ],
+      "upcoming": [
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC"
+      ]
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Hacker News front page",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<H"
+    }
+  ],
+  "usage": {
+    "input_tokens": 64551,
+    "output_tokens": 10170
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "Ossoff LOCKS COMMENTS After Lib Backlash To Schumer Vote",
+          "url": "https://www.youtube.com/watch?v=2LRGDJHlLJU",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "The Friday crew discusses Senator Ossoff being criticized for not voting in the Senate leadership race, and the reaction to it.",
+          "image": "https://i3.ytimg.com/vi/2LRGDJHlLJU/hqdefault.jpg",
+          "video": "2LRGDJHlLJU"
+        },
+        {
+          "title": "Report: NO EVIDENCE Boat Strike Targets Were Drug Traffickers",
+          "url": "https://www.youtube.com/watch?v=PCppj4JbCjk",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "The crew breaks down a new report questioning whether targets of Trump's boat strikes were drug traffickers.",
+          "image": "https://i1.ytimg.com/vi/PCppj4JbCjk/hqdefault.jpg",
+          "video": "PCppj4JbCjk"
+        },
+        {
+          "title": "Climate Activist Andreas Malm Arrested By Cops Disguised As Uber Drivers Outside Paris Cafe",
+          "url": "https://www.youtube.com/watch?v=F4oqO6eoQTg",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Reports on climate activist Andreas Malm's arrest outside a Paris cafe, with the arrest described as carried out by officers in disguise.",
+          "image": "https://i3.ytimg.com/vi/F4oqO6eoQTg/hqdefault.jpg",
+          "video": "F4oqO6eoQTg"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "Purdy Talks Injury Recovery, the Giants Defense, and “Taking It One Game at a Time” | 49ers",
+          "url": "https://www.youtube.com/watch?v=b_GUnfwJicg",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers QB Brock Purdy discusses recovering from injuries, facing the Giants' defense, and keeping the focus on one game at a time.",
+          "image": "https://i3.ytimg.com/vi/b_GUnfwJicg/hqdefault.jpg",
+          "video": "b_GUnfwJicg"
+        },
+        {
+          "title": "Shanahan Talks QB Brock Purdy’s Status, Mixing Game Plays, and Staying Consistent in Week 13 | 49ers",
+          "url": "https://www.youtube.com/watch?v=v02yrtpnW2o",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers head coach Kyle Shanahan talks about Brock Purdy's status, trick plays, special teams consistency, and Week 13 preparation.",
+          "image": "https://i3.ytimg.com/vi/v02yrtpnW2o/hqdefault.jpg",
+          "video": "v02yrtpnW2o"
+        },
+        {
+          "title": "BREAKING | Israel Adesanya Gets NEW OPPONENT For UFC Saudi Arabia Main Event | MMA Fighting",
+          "url": "https://www.youtube.com/watch?v=X838UswnJ6M",
+          "source": "MMA Fighting",
+          "topic": "Sports",
+          "note": "Israel Adesanya's UFC Saudi Arabia main event opponent changes to Roman Kopylov on short notice, per MMA Fighting's breaking news report.",
+          "image": "https://i1.ytimg.com/vi/X838UswnJ6M/hqdefault.jpg",
+          "video": "X838UswnJ6M"
+        },
+        {
+          "title": "A SUPER BOWL Preview? Plus, Texans Last Stand & Vikings Feast",
+          "url": "https://www.youtube.com/watch?v=tiEOdp2Viag",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "The Athletic Football Show previews a possible Super Bowl preview matchup, Jaguars versus Bears, in Week 13 and other NFL topics.",
+          "image": "https://i1.ytimg.com/vi/tiEOdp2Viag/hqdefault.jpg",
+          "video": "tiEOdp2Viag"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "7 Free Open-Source Tools for Construction",
+          "url": "https://www.youtube.com/watch?v=I2uez7jMDqs",
+          "source": "Tim Fairley (ConstructIQ)",
+          "topic": "Architecture & Building",
+          "note": "Walks through seven free GitHub repositories useful for everyday construction work and applying AI to construction, plus one bonus agent repo.",
+          "image": "https://i2.ytimg.com/vi/I2uez7jMDqs/hqdefault.jpg",
+          "video": "I2uez7jMDqs"
+        }
+      ]
+    }
+  ]
+}
