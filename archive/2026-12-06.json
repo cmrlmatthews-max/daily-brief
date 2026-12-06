@@ -1,0 +1,1071 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Sunday, December 6, 2026",
+  "generated_at": "2026-12-06T05:00:18-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5",
+    "week": "claude-opus-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Sunday, December 6. Here is what matters today. Our lead story is from Georgia. Google has bought nearly 800 acres in an industrial park in Rincon for a data center. The site is a few miles from the place OpenAI plans to build its own. The mayor of Rincon says he only just learned of the purchase. He says the city found out through a local newspaper. Details on price and timing have not been reported yet. Now the front page. Anthropic has filed a registration statement on Form S-1 with the Securities and Exchange Commission. It relates to a proposed initial public offering of its Class A common stock. Also in tech, OpenAI and Anthropic issued a joint statement. Researchers at both companies separately found weaknesses in some of the cryptography that protects the internet. The statement says the findings do not affect the post-quantum standards from NIST. In world news, the Israeli military says Nafiz Sabih, the head of Hamas's military wing, was killed in an overnight strike in Gaza. Now the sections. In tech, Simon Willison has a video on Datasette Agent, an AI assistant for exploring data in SQLite. A trending GitHub project offers a Claude Code skill bundle for bug hunting. Intel has confirmed a Hyper-Threading flaw in several CPUs that it cannot fix. In politics, The Lever reports the White House asked Nvidia for a twenty-five million dollar ballroom donation before approving chip sales to China. President Trump named Mike Waltz as White House press secretary. Trump also pardoned singer Billie Holiday and dozens of others. In world news, Chinese state media says a truck fire in a tunnel in southeastern China killed twenty-six bus passengers. Barrick has suspended work at its Reko Diq project in Pakistan after militants killed eight hostages. And the US military has carried out its first execution since nineteen sixty-one, of the Fort Hood attacker, by firing squad. In sports, the 49ers say Brock Purdy is set to return against the Giants, while Deebo Samuel Senior is out. There is also a piece on why Perk thinks both sides won in the Green and Murray trade. In Atlanta, Fulton County is moving to new jail construction after nearing a sixty-eight million dollar deal with the city. MARTA is tightening security against fare evasion at all thirty-eight rail stations. And analysts see metro Atlanta heading toward a buyer's market in twenty twenty-seven. In architecture, NXT Activate has named its first seven startups, each getting one hundred thousand dollars. ArchDaily looks at designing with words in the age of AI. AEC Magazine profiles Aircad, a browser-based drafting tool. In science, NASA and Italy will update plans for a Moon base on Tuesday. NASA describes a major storm over record-warm waters in Southern California. And bones in Indonesia suggest people carried wallabies by boat forty-two thousand years ago. That is the brief. Have a good day. This is the Sunday edition. Here is the week in review. Anthropic IPO, encryption warnings and Nvidia's hearings lead the week. Anthropic led the AI news this week. The company announced the closing of its initial public offering (w51), committed shares to a new Public Benefit Fund (w54) and filed an S-1 with the SEC (w134). It also said it found theoretical weaknesses in encryption technology. It said the results have no consequences for systems in use today (w24). It then published a joint statement on moving to post-quantum cryptography (w71). On the API, Claude Sonnet 4.5 is retired and Opus 4.8 fast mode is removed (w28, w30). Managed Agents arrived in beta on Amazon Bedrock (w73). In Washington, Nvidia's Jensen Huang answered about 12 hours of closed-door questions. At a public Senate hearing, he said AI chips were smuggled into China (w50, w90). A released transcript shows he said \"I do not recall\" 138 times (w111). Abroad, Kim Jong Un made his first state visit to China, and both sides agreed to deepen cooperation (w78). The UN weather agency called this year's El Niño the strongest since records began in 1950. November heat reached levels many models did not expect until the 2030s (w77, w67). In Atlanta, DeKalb County plans to buy South DeKalb Mall for $34 million (w103), and demolition began at Mall West End (w41). Fulton County ended its effort to buy the Atlanta jail (w114). Google bought nearly 800 acres in Rincon for a data center (w133). In sports, the Rockets won five straight and reached 17-5 (w79, w124). The 49ers swept Seattle with a 20-17 win (w4), and MLB began a lockout (w58).",
+  "lead": {
+    "title": "Google buys nearly 800 acres for a data center in Rincon, near OpenAI’s. The mayor says he just learned of it",
+    "url": "https://roughdraftatlanta.com/2026/12/05/google-rincon-data-center/",
+    "source": "Rough Draft Atlanta",
+    "topic": "Atlanta",
+    "note": "Google has bought nearly 800 acres in an industrial park in Rincon, Georgia, for a data center. The land is a few miles from the site OpenAI plans to use for its own project. That puts two large AI-related developments in the same small area. The mayor of Rincon says he only just learned of the purchase, and that the city found out through a local newspaper. So the city was not told directly before the deal became public. For an Atlanta architect who follows development and AI, this shows how fast the push for computing infrastructure is reaching smaller Georgia communities. It also raises a plain question about how much notice local officials get when companies buy land at this scale. The summary gives no details on timing, price or construction plans, so those remain to be reported.",
+    "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/rincon-industrial-park-land-tract-google-data-center-2026-600x338.webp",
+    "video": null,
+    "headline": "Google Buys 800 Acres for Rincon Data Center",
+    "decks": [
+      "Site sits in an industrial park, miles from OpenAI's planned data center",
+      "Rincon's mayor says the city learned of the purchase from a newspaper"
+    ]
+  },
+  "front": [
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "source": "Anthropic news",
+      "topic": "Tech & AI",
+      "note": "Anthropic has filed a registration statement on Form S-1 with the SEC for a proposed initial public offering of its Class A common stock.",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "video": null
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "topic": "Tech & AI",
+      "note": "OpenAI and Anthropic researchers separately found weaknesses in some cryptography that protects the internet, according to a joint statement. The statement says the findings do not affect NIST's post-quantum standards.",
+      "image": null,
+      "video": null
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "topic": "World",
+      "note": "The Israeli military says Nafiz Sabih, head of Hamas's military wing, was killed in an overnight strike in Gaza.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "source": "Simon Willison",
+          "topic": "Tech & AI",
+          "note": "Simon Willison's video shows Datasette Agent, an AI assistant for exploring SQLite data, a handy pattern for anyone building personal data tools.",
+          "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+          "video": null
+        },
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "A trending Claude Code skill bundle for bug hunting, with 85 skills and 16 slash commands, relevant to anyone extending Claude Code.",
+          "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+          "video": null
+        },
+        {
+          "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source": "Hacker News front page",
+          "topic": "Tech & AI",
+          "note": "Intel confirms a Hyper-Threading flaw in several CPUs that it cannot fix, according to a report shared on Hacker News.",
+          "image": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "The White House Asked Nvidia For $25M Ballroom Donation Before Okaying Chip Sales To China",
+          "url": "https://www.levernews.com/the-white-house-asked-nvidia-for-25m-ballroom-donation-before-okaying-chip-sales-to-china/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports the White House asked Nvidia for a $25 million ballroom donation before approving chip sales to China.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--7-.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "What you need to know about new White House press secretary Mike Waltz",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "President Trump named U.N. ambassador Mike Waltz as White House press secretary, a role largely vacant since the summer.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg",
+          "video": null
+        },
+        {
+          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Trump pardoned singer Billie Holiday and dozens of others; she was sentenced in 1947 on a federal drug conviction.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+          "video": null
+        },
+        {
+          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Chinese state media says a truck fire in a tunnel in southeastern China killed 26 passengers on a long-distance bus.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
+          "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg",
+          "source": "49ers.com",
+          "topic": "Sports",
+          "note": "The 49ers' injury report has Brock Purdy set to return against the Giants, while Deebo Samuel Sr. is out.",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/abcnzjpcru2zxibejjwb.png",
+          "video": null
+        },
+        {
+          "title": "Why Perk believes both sides won in Green-Murray trade",
+          "url": "https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade",
+          "source": "Houston Rockets",
+          "topic": "Sports",
+          "note": "A Rockets-site piece on why Perk believes both sides won in the Green-Murray trade.",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Fulton pivots to new jail construction after nearing $68M deal with Atlanta",
+          "url": "https://saportareport.com/fulton-pivots-to-new-jail-construction-after-nearing-68m-deal-with-atlanta/columnists/adrianne-murchison/adrianne-murchison/",
+          "source": "SaportaReport",
+          "topic": "Atlanta",
+          "note": "Fulton County turned to new jail construction after nearing a $68 million deal with Atlanta for the city detention center.",
+          "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/08/Screenshot-2026-08-20-at-4.00.06-PM.png?fit=1024%2C663&ssl=1",
+          "video": null
+        },
+        {
+          "title": "MARTA steps up security measures to stop fare evasion at rail stations",
+          "url": "https://roughdraftatlanta.com/2026/12/05/marta-breeze-faregate-rollout/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "MARTA is stepping up security to stop fare evasion now that new Breeze faregates are active at all 38 rail stations.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/02/Marta-Breeze-600x450.jpg?crop=1",
+          "video": null
+        },
+        {
+          "title": "Is Atlanta trending squarely toward a buyer's market in 2027?",
+          "url": "https://atlanta.urbanize.city/post/atl-homes-trending-squarely-toward-buyers-market-2027-outlook-analysis",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Homes.com analysts see metro Atlanta trending toward a buyer's market in 2027, which matters for local development and housing.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/atlanta-2027-home-sales-outlook-october26.png?itok=O2XaBxW0",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "NXT Activate announces first cohort of AEC startups",
+          "url": "https://aecmag.com/business/nxt-activate-announces-first-cohort-of-aec-startups/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "NXT Activate gave seven early-stage AEC software developers $100,000 each in its first cohort, backed by Bentley Ventures.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        },
+        {
+          "title": "Textual Architecture: Designing with Words in the Age of AI",
+          "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "ArchDaily looks at designing with words in the age of AI, using Calvino's Invisible Cities as a starting point.",
+          "image": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+          "video": null
+        },
+        {
+          "title": "Aircad: back to first principles",
+          "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "AEC Magazine profiles Aircad, a browser-based drafting and 3D modelling tool with visual version diffs and an agentic command line.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "NASA, Italy to Provide Update on Moon Base Plans",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA and Italy will give an update on Moon base plans on Tuesday, December 8, led by Administrator Jared Isaacman.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+          "video": null
+        },
+        {
+          "title": "Major Storm Soaks Southern California",
+          "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA describes a storm that intensified over record-warm coastal waters and brought extreme rainfall to Southern California.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&w=300&h=200",
+          "video": null
+        },
+        {
+          "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+          "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "Bones on a remote Indonesian island suggest people carried wallabies by boat 42,000 years ago.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120326_JB_wallabies_main.jpg?w=800",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Congress passes new Epstein bill; Fuel shortages in Gaza; Ansarallah strike kills Syrian military officials in Saudi Arabia",
+              "url": "https://www.dropsitenews.com/p/congress-epstein-fuel-shortage-gaza-ansarallah-syria-saudi-arabia",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site News daily roundup covering a congressional Epstein bill, fuel shortages in Gaza, and a strike that killed Syrian military officials in Saudi Arabia.",
+              "image": "https://substackcdn.com/image/fetch/$s_!Y0jP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbf40177-1931-4d0a-8db0-3e52f1b23712_5764x3843.jpeg",
+              "video": null
+            },
+            {
+              "title": "This Democrat Wants To Regulate Crypto And Wall Street. They Funded Her Campaign.",
+              "url": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports that Rep. Janelle Bynum, who would lead a financial oversight panel, received nearly $1 million from the industries the panel oversees.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-This-Democrat-Wants-To-Regulate-Crypto-And-Wall-Street-They-Funded-Her-Campaign.jpg",
+              "video": null
+            },
+            {
+              "title": "The White House Asked Nvidia For $25M Ballroom Donation Before Okaying Chip Sales To China",
+              "url": "https://www.levernews.com/the-white-house-asked-nvidia-for-25m-ballroom-donation-before-okaying-chip-sales-to-china/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports the White House asked Nvidia for a $25M ballroom donation before approving chip sales to China, and that Congress's physician reportedly ordered prescriptions for patients never examined.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--7-.jpg",
+              "video": null
+            },
+            {
+              "title": "AI Can Break The Internet. What Happens Now?",
+              "url": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever looks at Brad Carson's push for Congress to act on AI risks, including work with a company building the technology.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-LeverTime-He-Wants-To-Slow-Down-AI-Why-Did-Anthropic-Give-Him-Money.jpg",
+              "video": null
+            },
+            {
+              "title": "DOGE Cost Taxpayers $235M In Administrative Leave",
+              "url": "https://www.levernews.com/doge-put-energy-dept-employees-on-235m-paid-leave/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports the Department of Energy paid employees hundreds of millions of dollars in administrative leave under DOGE's deferred resignation program.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--6-.jpg",
+              "video": null
+            },
+            {
+              "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+              "url": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "NPR's weekly politics roundup covers a Senate Banking hearing with Nvidia's Jensen Huang and the sticking points in Congress on a government funding bill.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "Five-Year-Old Palestinian Child Dies of Drowning as Winter Storms Flood Gaza",
+              "url": "https://www.dropsitenews.com/p/gaza-floods-winter-storm-drown-israel-blockade",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site News reports a five-year-old Palestinian child died of drowning as winter storms flooded Gaza, amid continued blockade restrictions.",
+              "image": "https://substackcdn.com/image/fetch/$s_!Oe5_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0739df9b-3a80-4c57-8397-a8538532f4c8_2930x1636.heic",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+              "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Trump pardoned jazz singer Billie Holiday and dozens of others, including Holiday, who was sentenced in 1947 for a federal drug conviction.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+              "video": null
+            },
+            {
+              "title": "US military executes Fort Hood attacker by firing squad",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The US military executed Fort Hood attacker Nidal Hasan by firing squad, the first such military execution since 1961.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+              "video": null
+            },
+            {
+              "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The IDF says it killed Nafiz Sabih, head of Hamas's military wing, in an overnight strike in Gaza.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+              "video": null
+            },
+            {
+              "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Barrick suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg",
+              "video": null
+            },
+            {
+              "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and killing 26 passengers on a long-distance bus, according to state media.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
+              "video": null
+            },
+            {
+              "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+              "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Thousands gathered on Bondi Beach in Sydney to mark a year since a mass shooting at a Hanukkah celebration.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg",
+              "video": null
+            },
+            {
+              "title": "Surfer dies in shark attack in eastern Australia",
+              "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "A surfer died in a shark attack at Handkerchief beach in New South Wales, Australia, police said.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+              "video": null
+            },
+            {
+              "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+              "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Sen. Chris Van Hollen said Commerce Secretary Howard Lutnick knew of warnings about Nvidia chip smuggling to China and did nothing about it.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+              "video": null
+            },
+            {
+              "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+              "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Moscow demanded the release of a Russian TV journalist held in ICE custody, warning of reciprocal action if Washington does not act.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+              "url": "https://www.anthropic.com/news/s1-sec",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic filed an S-1 with the SEC for a proposed initial public offering of its Class A common stock. Relevant to you as a Claude user following the company's direction.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic announced the closing of its initial public offering, including full exercise of the underwriters' option, and a concurrent private placement.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Claude Platform release notes — December 3, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Platform release notes for December 3: a Terraform provider in beta for managing workspaces, service accounts and Claude Managed Agents resources as code.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "elementalsouls/Claude-BugHunter",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "A Claude Code skill bundle for bug hunting and red-team work, with 85 skills and 16 slash commands. Useful if you build personal Claude Code tooling.",
+              "image": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+              "video": null
+            },
+            {
+              "title": "obra/superpowers",
+              "url": "https://github.com/obra/superpowers",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "Superpowers, an agentic skills framework and software development methodology for coding agents, trending on GitHub. Fits your work building tools with Claude.",
+              "image": "https://opengraph.githubassets.com/1/obra/superpowers",
+              "video": null
+            },
+            {
+              "title": "okimesem1983/blender-ai-mcp-addon",
+              "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "An AI assistant and MCP server add-on for Blender with scene tools and multi-agent workflows, supporting Claude among other models. Relevant to 3D and design work.",
+              "image": "https://opengraph.githubassets.com/1/okimesem1983/blender-ai-mcp-addon",
+              "video": null
+            },
+            {
+              "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+              "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Datasette Agent, an AI assistant for analyzing data in SQLite, with a demo of its integration with Datasette Charts.",
+              "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+              "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "Brock Purdy, questionable for Sunday's game against the Giants while awaiting the birth of his second child, arrived in New Jersey and is set to play.",
+              "image": "https://a.espncdn.com/photo/2026/1124/r1750666_2_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
+              "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "The 49ers' practice report: Brock Purdy is set to return, and Deebo Samuel Sr. is out for the game against the Giants.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/abcnzjpcru2zxibejjwb.png",
+              "video": null
+            },
+            {
+              "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
+              "url": "https://www.espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "UFC pulled Shara Magomedov from his bout with illness, so Israel Adesanya will face Roman Kopylov on Saturday's Fight Night card.",
+              "image": "https://a.espncdn.com/photo/2026/0325/r1633510_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Why Perk believes both sides won in Green-Murray trade",
+              "url": "https://www.espn.com/video/clip/_/id/50678101/why-perk-believes-sides-won-green-murray-trade",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Rockets' Perk explains why he believes both sides won the Green-Murray trade.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1203/ss_20261203_160206790_3774368972/ss_20261203_160206790_3774368972.jpg",
+              "video": null
+            },
+            {
+              "title": "Veterans of '94 MLB strike impart wisdom to current players",
+              "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Bobby Bonilla, Cecil Fielder and Tom Glavine spoke to about 40 current MLB players about the 1994 strike-shortened season.",
+              "image": "https://a.espncdn.com/photo/2026/1202/r1754651_1296x729_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Sixers' Joel Embiid, Jaylen Brown, LeBron James miss win over Nuggets",
+              "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Joel Embiid, Jaylen Brown and LeBron James missed the Sixers' win over the Nuggets on Wednesday.",
+              "image": "https://a.espncdn.com/photo/2026/1124/r1750731_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
+              "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Grades and analysis of the 2026-27 MLB offseason's winter signings and big trades, relevant to the Braves.",
+              "image": "https://a.espncdn.com/photo/2025/1202/r1583809_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
+              "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "A ranking and contract projections for the top remaining 2026-27 MLB free agents, relevant to the Braves' offseason.",
+              "image": "https://a.espncdn.com/photo/2026/0617/r1674628_608x342_16-9.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "WNBA’s Atlanta Dream buy significant portion of Atlantic Station",
+              "url": "https://atlanta.urbanize.city/post/wnba-atl-dream-buy-atlantic-station-complex",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "The WNBA's Atlanta Dream bought a significant portion of Atlantic Station, a major move for the franchise and the area's development.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2021-11/Overtime%20Elite%20Atlantic%20Station%20main%20gym.jpg?itok=NsM1Xc63",
+              "video": null
+            },
+            {
+              "title": "Google buys nearly 800 acres for a data center in Rincon, near OpenAI’s. The mayor says he just learned of it",
+              "url": "https://roughdraftatlanta.com/2026/12/05/google-rincon-data-center/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "Google bought nearly 800 acres in Rincon for a data center, miles from OpenAI's planned site; the mayor said the city learned of it through a local newspaper.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/rincon-industrial-park-land-tract-google-data-center-2026-600x338.webp",
+              "video": null
+            },
+            {
+              "title": "Fulton pivots to new jail construction after nearing $68M deal with Atlanta",
+              "url": "https://saportareport.com/fulton-pivots-to-new-jail-construction-after-nearing-68m-deal-with-atlanta/columnists/adrianne-murchison/adrianne-murchison/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "Fulton County is pivoting to new jail construction after nearing a $68 million deal with Atlanta to buy the Atlanta City Detention Center.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/08/Screenshot-2026-08-20-at-4.00.06-PM.png?fit=1024%2C663&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Huge hotel purchase called rare new investment in ‘north downtown’",
+              "url": "https://atlanta.urbanize.city/post/courtland-grand-hotel-purchase-called-rare-new-investment-north-downtown-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "An Atlanta-based private equity firm bought the seventh-largest hotel in Georgia, described as rare new investment in north downtown.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Courtland%20Grand%20Hotel_Exec%20Suite%20Parlor.jpg?itok=If0r456w",
+              "video": null
+            },
+            {
+              "title": "Atlanta is all in on affordable housing – but is it really affordable?",
+              "url": "https://saportareport.com/atlanta-is-all-in-on-affordable-housing-but-is-it-really-affordable/columnists/delaney-tarr/delaneytarr/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "SaportaReport examines whether Atlanta's affordable housing push, including a goal of 20,000 units by 2030, is truly affordable.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/08/DSCF0912-scaled-e1785878866104.jpg?fit=1024%2C689&ssl=1",
+              "video": null
+            },
+            {
+              "title": "MARTA steps up security measures to stop fare evasion at rail stations",
+              "url": "https://roughdraftatlanta.com/2026/12/05/marta-breeze-faregate-rollout/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "MARTA is activating magnetic locks on emergency exits and stepping up security to stop fare evasion after its new Breeze faregates went live.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/02/Marta-Breeze-600x450.jpg?crop=1",
+              "video": null
+            },
+            {
+              "title": "Project aims to boost appeal, accessibility of downtown Flowery Branch",
+              "url": "https://atlanta.urbanize.city/post/flowery-branch-downtown-townhome-project-aims-boost-appeal-accessibility-downtown-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A project aims to boost the appeal and accessibility of downtown Flowery Branch, led by Traton Homes.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Larkspur%20site%20plan.png?itok=VGBvhcPh",
+              "video": null
+            },
+            {
+              "title": "Lots hit market in shadow of MARTA station, growing neighborhood",
+              "url": "https://atlanta.urbanize.city/post/SWATL-lots-hit-market-oakland-marta-station-growing-neighborhood",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Lots near a MARTA station in Southwest Atlanta hit the market, part of Urbanize Atlanta's What Should Go Here series.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/1395%20Oakland%20Drive%20SW%201.jpg?itok=7MqaKf9D",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "NXT Activate announces first cohort of AEC startups",
+              "url": "https://aecmag.com/business/nxt-activate-announces-first-cohort-of-aec-startups/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Seven early-stage AEC software developers each received $100,000 from NXT Activate, backed by an initial $3 million commitment from Bentley Ventures.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Aircad: back to first principles",
+              "url": "https://aecmag.com/cad/aircad-back-to-first-principles/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Aircad offers browser-based 2D drafting, 3D solid modelling, visual version diffs and an agentic command line, relevant to your BIM and software interests.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "ArcGIS for Autodesk Forma",
+              "url": "https://aecmag.com/sponsored-content/arcgis-for-autodesk-forma/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "ArcGIS for Autodesk Forma brings location intelligence into architectural design, answering where a project should go.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/02/Digi6.jpg",
+              "video": null
+            },
+            {
+              "title": "AEC Magazine November / December 2026",
+              "url": "https://aecmag.com/technology/aec-magazine-november-december-2026/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "AEC Magazine's November/December issue covers MEP automation, managing AI risk, and future BIM tools and workflows.",
+              "image": "https://aecmag.com/wp-content/uploads/2026/12/mag-post.jpg",
+              "video": null
+            },
+            {
+              "title": "House in Sanjo / Tato Architects",
+              "url": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "House in Sanjo renovates a small 44-square-meter Kyoto machiya on a 1.9-meter-wide lane, designed as a second home for an overseas client.",
+              "image": "https://images.adsttc.com/media/images/6b09/a609/3a16/4b00/0109/323d/newsletter/18_House_in_Sanjo.jpg?1795794493",
+              "video": null
+            },
+            {
+              "title": "Textual Architecture: Designing with Words in the Age of AI",
+              "url": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "An ArchDaily essay on designing with words in the age of AI, drawing on Calvino's Invisible Cities.",
+              "image": "https://images.adsttc.com/media/images/6b00/5994/c23f/1f6a/4351/6c8d/newsletter/textual-architectures-designing-with-words-in-the-age-of-ai_7.jpg?1795185049",
+              "video": null
+            },
+            {
+              "title": "Community Pavilion / studio sādrśya",
+              "url": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "A 95-square-meter community pavilion designed as a shared space for gatherings without prescribing how it is used.",
+              "image": "https://images.adsttc.com/media/images/6b0e/e017/3a16/4b00/0109/3d89/newsletter/8.jpg?1796137031",
+              "video": null
+            },
+            {
+              "title": "Villa Argentina / 3LHD",
+              "url": "https://www.archdaily.com/1188644/villa-argentina-3lhd",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "The reconstruction of Villa Argentina in Dubrovnik adapts a 1920 residence and later hotel to contemporary hospitality standards while preserving its identity.",
+              "image": "https://images.adsttc.com/media/images/6af7/cf6a/eabd/2a00/0192/f1e7/newsletter/18.jpg?1794625488",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+              "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA analyzed data from volunteer tracking of Artemis II and is evaluating ways to expand spacecraft connectivity for future Moon missions.",
+              "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&h=1440&fit=clip&crop=faces%2Cfocalpoint",
+              "video": null
+            },
+            {
+              "title": "NASA, Italy to Provide Update on Moon Base Plans",
+              "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA will share progress on a sustained lunar surface presence at Italian Space Day on December 8, led by Administrator Jared Isaacman.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA's Astronomy Picture of the Day for December 6 features sounds of the solar wind recorded by the Parker Solar Probe.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+              "video": null
+            },
+            {
+              "title": "People may have sailed the seas with wallabies in tow 42,000 years ago",
+              "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "Bones on a remote Indonesian island suggest people may have transported wallabies by boat about 42,000 years ago.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120326_JB_wallabies_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+              "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Mongabay reports seabird chicks that ingest plastic are less likely to return to their colony to breed.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+              "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Renewable energy electricity, especially wind and solar, keeps growing globally despite the collapse of UN climate talks, per AP via Mongabay.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04204829/AP26336510367724-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "World Soil Day: Sustainability for the soil that sustains us",
+              "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "World Soil Day, marked December 5, highlights soil's role in food production, ecosystems and carbon storage, with a call for sustainable management.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04160419/Earthhero.jpg",
+              "video": null
+            },
+            {
+              "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+              "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Rare-earth mining exploration in Cobquecura, Chile, covers an area larger than Mexico City, raising concerns for a coastal community.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "published": "2026-12-03T21:04:00+00:00"
+    },
+    {
+      "title": "NOVACAB S.A.P.I. de C.V. RECALLS MULTIPLE CAKE PRODUCTS BECAUSE OF POSSIBLE HEALTH RISK",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+      "published": "2026-12-03T05:00:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "Without friends no one would choose to live, though he had all other goods.",
+    "who": "Aristotle",
+    "about": "Greek philosopher and scientist",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 119–114 vs TOR",
+      "last_date": "Dec 1",
+      "next": "Sun Dec 6 vs PHX",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910072/raptors-rockets",
+      "recent": [
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30",
+        "W 131–93 vs PHI · Nov 28"
+      ],
+      "upcoming": [
+        "Sun Dec 6 vs PHX",
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 20–17 vs SEA",
+      "last_date": "Nov 29",
+      "next": "Sun Dec 6 at NYG",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+      "recent": [
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22",
+        "W 46–40 at DAL · Nov 15"
+      ],
+      "upcoming": [
+        "Sun Dec 6 at NYG",
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC"
+      ]
+    }
+  ],
+  "source_errors": [],
+  "usage": {
+    "input_tokens": 80146,
+    "output_tokens": 12727
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "Schumer Already Under Siege | David Dayen | TMR",
+          "url": "https://www.youtube.com/watch?v=GYW5zjeZXvE",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "David Dayen recaps the week's news, covering the Senate majority leadership vote and Jensen Huang's Senate Banking Committee hearing.",
+          "image": "https://i4.ytimg.com/vi/GYW5zjeZXvE/hqdefault.jpg",
+          "video": "GYW5zjeZXvE"
+        },
+        {
+          "title": "ISRAEL DERANGEMENT: Haley Stevens LOSES IT On Elissa Slotkin",
+          "url": "https://www.youtube.com/watch?v=ZCSsQT17ZFM",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Breaking Points hosts discuss a public dispute between Elissa Slotkin and Haley Stevens over Israel.",
+          "image": "https://i3.ytimg.com/vi/ZCSsQT17ZFM/hqdefault.jpg",
+          "video": "ZCSsQT17ZFM"
+        },
+        {
+          "title": "Ben Shapiro Declares War On JD Vance",
+          "url": "https://www.youtube.com/watch?v=qHknGu1mqRA",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "The Majority Report discusses Ben Shapiro's criticism of JD Vance.",
+          "image": "https://i2.ytimg.com/vi/qHknGu1mqRA/hqdefault.jpg",
+          "video": "qHknGu1mqRA"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "UFC Saudi Arabia RESULTS & LIVE REACTION | Kopylov Upsets Adesanya, Machado Garry Gets Finish",
+          "url": "https://www.youtube.com/watch?v=GpPGDhE6460",
+          "source": "MMA Fighting",
+          "topic": "Sports",
+          "note": "MMA Fighting reacts to UFC Saudi Arabia results, including Roman Kopylov's upset of Israel Adesanya and Machado Garry's finish.",
+          "image": "https://i4.ytimg.com/vi/GpPGDhE6460/hqdefault.jpg",
+          "video": "GpPGDhE6460"
+        },
+        {
+          "title": "Every Knockout & Submission From UFC Saudi Arabia | UFC Highlights",
+          "url": "https://www.youtube.com/watch?v=SSHZnFQK0rg",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "Highlights of all five finishes from UFC Saudi Arabia, knockouts and submissions.",
+          "image": "https://i4.ytimg.com/vi/SSHZnFQK0rg/hqdefault.jpg",
+          "video": "SSHZnFQK0rg"
+        },
+        {
+          "title": "49ers Vault: Wild Card Win Against the Giants",
+          "url": "https://www.youtube.com/watch?v=IHbXcSHgNDI",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers Vault revisits the 2002 Wild Card win over the New York Giants, a comeback from behind.",
+          "image": "https://i2.ytimg.com/vi/IHbXcSHgNDI/hqdefault.jpg",
+          "video": "IHbXcSHgNDI"
+        },
+        {
+          "title": "The Most Disappointing Team That No One Is Talking About",
+          "url": "https://www.youtube.com/watch?v=5m2XwaXdOrU",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "The Athletic Football Show looks at the disappointing New Orleans Saints season, including the handling of Tyler Shough's injury.",
+          "image": "https://i2.ytimg.com/vi/5m2XwaXdOrU/hqdefault.jpg",
+          "video": "5m2XwaXdOrU"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "Anthropic's Advice on How to Actually Use AI (Applied to Construction)",
+          "url": "https://www.youtube.com/watch?v=bba8DbhodAY",
+          "source": "Tim Fairley (ConstructIQ)",
+          "topic": "Architecture & Building",
+          "note": "Walks through Anthropic's research on effective Claude Code use and applies its advice to construction and AI workflows.",
+          "image": "https://i3.ytimg.com/vi/bba8DbhodAY/hqdefault.jpg",
+          "video": "bba8DbhodAY"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "After 35 Years of Renovating I Started a Tool Company",
+          "url": "https://www.youtube.com/watch?v=8viDKDYpiR4",
+          "source": "Home RenoVision DIY",
+          "topic": "Make & Cook",
+          "note": "Veteran renovator Jeff introduces Caveman Tools, a homeowner-focused tool company and its drill bit kit.",
+          "image": "https://i1.ytimg.com/vi/8viDKDYpiR4/hqdefault.jpg",
+          "video": "8viDKDYpiR4"
+        }
+      ]
+    }
+  ],
+  "week": {
+    "from": "2026-11-30",
+    "to": "2026-12-06",
+    "headline": "Anthropic IPO, encryption warnings and Nvidia's hearings lead the week",
+    "summary": "Anthropic led the AI news this week. The company announced the closing of its initial public offering (w51), committed shares to a new Public Benefit Fund (w54) and filed an S-1 with the SEC (w134). It also said it found theoretical weaknesses in encryption technology. It said the results have no consequences for systems in use today (w24). It then published a joint statement on moving to post-quantum cryptography (w71). On the API, Claude Sonnet 4.5 is retired and Opus 4.8 fast mode is removed (w28, w30). Managed Agents arrived in beta on Amazon Bedrock (w73).\n\nIn Washington, Nvidia's Jensen Huang answered about 12 hours of closed-door questions. At a public Senate hearing, he said AI chips were smuggled into China (w50, w90). A released transcript shows he said \"I do not recall\" 138 times (w111). Abroad, Kim Jong Un made his first state visit to China, and both sides agreed to deepen cooperation (w78). The UN weather agency called this year's El Niño the strongest since records began in 1950. November heat reached levels many models did not expect until the 2030s (w77, w67).\n\nIn Atlanta, DeKalb County plans to buy South DeKalb Mall for $34 million (w103), and demolition began at Mall West End (w41). Fulton County ended its effort to buy the Atlanta jail (w114). Google bought nearly 800 acres in Rincon for a data center (w133). In sports, the Rockets won five straight and reached 17-5 (w79, w124). The 49ers swept Seattle with a 20-17 win (w4), and MLB began a lockout (w58).",
+    "top": [
+      {
+        "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+        "url": "https://www.anthropic.com/news/ipo-close",
+        "source": "Anthropic news",
+        "topic": "Tech & AI",
+        "note": "Anthropic announced the closing of its initial public offering, including full exercise of the underwriters' option and a concurrent private placement.",
+        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "video": null
+      },
+      {
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "topic": "World",
+        "note": "Anthropic says it found theoretical weaknesses in encryption, with no effect on today's systems, which started a week of post-quantum statements.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
+        "video": null
+      },
+      {
+        "title": "Claude Platform release notes — November 30, 2026",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement",
+        "source": "Claude Platform release notes",
+        "topic": "Tech & AI",
+        "note": "Claude Sonnet 4.5 is retired on the API and requests now return an error, so check any personal tools that still call it.",
+        "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+        "video": null
+      },
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "topic": "World",
+        "note": "In a Senate hearing, Jensen Huang said advanced AI chips were smuggled into China, after a long closed-door session earlier in the week.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+        "video": null
+      },
+      {
+        "title": "Record-breaking El Niño pushes global temperatures to new heights",
+        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "topic": "World",
+        "note": "The UN weather agency says this year's El Niño is the strongest since records began in 1950, tied to record global temperatures.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
+        "video": null
+      }
+    ],
+    "liked": [],
+    "suggestions": [
+      {
+        "change": "Drop the source 49ers.com from Sports and keep the San Francisco 49ers feed.",
+        "reason": "There were no likes this week to go on, but the San Francisco 49ers feed gave six stories and 49ers.com gave three that covered the same games and injuries."
+      },
+      {
+        "change": "Drop the source Atlanta Braves from Sports and keep MLB.com Braves.",
+        "reason": "With no likes to guide this, coverage shows MLB.com Braves gave three Braves stories this week and the Atlanta Braves feed gave only one."
+      },
+      {
+        "change": "Add this line to the reader profile: \"He wants short updates on post-quantum cryptography and AI security.\"",
+        "reason": "The encryption story ran all week across Anthropic news, BBC World and Simon Willison, but with no likes it is not yet clear the reader wants this."
+      },
+      {
+        "change": "Add this line to the reader profile: \"He wants new browser-based and AI-driven CAD and BIM tools.\"",
+        "reason": "AEC Magazine gave three stories on tools like Arkio 3.0 and Aircad this week, but there were no likes to confirm interest, so this is a proposal to test."
+      }
+    ]
+  }
+}
