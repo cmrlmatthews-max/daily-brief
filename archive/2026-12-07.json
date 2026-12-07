@@ -1,0 +1,1031 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Monday, December 7, 2026",
+  "generated_at": "2026-12-07T05:00:15-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Monday, December 7. Our lead story is from Israel. Gadi Eisenkot, the former military chief and opposition leader, says he has formed a government to replace Benjamin Netanyahu as prime minister. He told President Herzog that he has formed a coalition and is ready to seek approval from the Knesset. If the vote succeeds, he would become Israel's fifteenth prime minister. He described it as an emergency government. He said he had no choice but to form it before continuing talks to broaden his coalition. Now the front page. Anthropic announced the closing of its initial public offering. That includes full exercise of the underwriters' option to buy more shares, and a concurrent private placement. In architecture technology, That Open Company has put together a browser-based modelling, coordination and drafting suite built on open-source libraries. AEC Magazine says it takes aim at Revit. In sports, Alperen Sengun scored thirty-five points as the Houston Rockets beat the Phoenix Suns, one twenty-one to one ten. That sweeps a six-game homestand and makes the Rockets thirteen and one at home. Now the sections. In tech and AI, Simon Willison writes about the tells of LLM-generated user interfaces. In politics, Senator Chuck Schumer says he will retire in twenty twenty-eight. A soldier who helped oust Nicolás Maduro also goes on trial, charged with using inside information to make over four hundred thousand dollars. In world news, a skyscraper in Saudi Arabia's capital was hit in an attack claimed by Iran-backed Houthis. Ukraine's president, visiting the UK, says Russia will increase hybrid attacks and target financial markets. In sports, Brock Purdy led the 49ers past the Giants after the birth of his daughter. In Atlanta, DeKalb County has set the South DeKalb Mall redevelopment in motion. Also, Two Urban Licks on the Beltline will close on December thirty-first after twenty-two years. In architecture, a six-bedroom house in Goa was designed around sixty-two existing mature trees. In science and nature, a new global estimate finds nearly a billion people face water challenges, and not always from lack of water. That is the brief. Have a good day.",
+  "lead": {
+    "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+    "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "note": "Gadi Eisenkot, the former military chief and Israeli opposition leader, says he has formed a government to replace Benjamin Netanyahu as prime minister. According to NPR, he told President Herzog that he has formed a coalition and is ready to seek approval from the Knesset. If that vote succeeds, he would become Israel's 15th prime minister. BBC reports that he described the step as an \"emergency government,\" and said he had no choice but to form it before continuing negotiations to broaden his coalition. NPR also reports that he has secured enough support to form a coalition government. The key point for now is that a Knesset vote still lies ahead, and the coalition may change as talks continue. This is the main world story of the morning, and other outlets are already asking what a new government could mean for Israel's domestic and regional affairs.",
+    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "video": null,
+    "headline": "Eisenkot Forms Government to Replace Netanyahu",
+    "decks": [
+      "Former military chief says he formed an \"emergency government\"",
+      "He plans to keep negotiating to broaden his coalition",
+      "Knesset approval is the next step"
+    ]
+  },
+  "front": [
+    {
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "source": "Anthropic news",
+      "topic": "Tech & AI",
+      "note": "Anthropic announced the closing of its initial public offering, including full exercise of the underwriters' option to buy more shares, and a concurrent private placement.",
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "video": null
+    },
+    {
+      "title": "Open source takes aim at Revit",
+      "url": "https://aecmag.com/bim/open-source-takes-aim-at-revit/",
+      "source": "AEC Magazine",
+      "topic": "Architecture",
+      "note": "That Open Company has put together a browser-based modelling, coordination and drafting suite built on open-source libraries, aimed at Revit's territory.",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+      "video": null
+    },
+    {
+      "title": "Rockets beat Suns to sweep 6-game homestand and improve to an NBA-best 13-1 at home",
+      "url": "http://www.espn.com/nba/recap?gameId=401937096",
+      "source": "Houston Rockets",
+      "topic": "Sports",
+      "note": "Alperen Sengun scored 35 as the Rockets beat the Suns 121-110, sweeping a six-game homestand and moving to an NBA-best 13-1 at home.",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937096.png?templateId=espn.applewatch.awayhome.1",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "LLM UI Smells & How to Avoid Them",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "source": "Simon Willison",
+          "topic": "Tech & AI",
+          "note": "Simon Willison catalogs the tells of LLM-generated UI, useful if you design interfaces with Claude.",
+          "image": null,
+          "video": null
+        },
+        {
+          "title": "okimesem1983/blender-ai-mcp-addon",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "source": "GitHub new popular repos",
+          "topic": "Tech & AI",
+          "note": "A popular new repo offers an AI assistant and MCP server for Blender that works with Claude and other models.",
+          "image": "https://opengraph.githubassets.com/1/okimesem1983/blender-ai-mcp-addon",
+          "video": null
+        },
+        {
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "Chrome DevTools for coding agents lets tools such as Claude control and inspect a live Chrome browser, which could help with your own tools.",
+          "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "Lever Weekly: Your Apocalypse Is Loading",
+          "url": "https://www.levernews.com/lever-weekly-your-apocalypse-is-loading/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever's weekly roundup covers AI alarm bells, Israeli influence operations and JFK files.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/LW-12-26-26.png",
+          "video": null
+        },
+        {
+          "title": "Senator Schumer announces plans to retire",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "Sen. Chuck Schumer says he will step down in 2028, after a half-century in public life.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        },
+        {
+          "title": "Soldier accused of profiting from bet on Nicolás Maduro's removal goes on trial",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067181/soldier-accused-of-profiting-from-bet-on-nicolas-maduros-removal-goes-on-trial",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "A soldier who helped oust Nicolás Maduro goes on trial, charged with using inside information to make over $400,000 on a bet.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "source": "NPR World",
+          "topic": "World",
+          "note": "A skyscraper in Saudi Arabia's capital was hit in an attack claimed by Iran-backed Houthis, the latest front in the Iran war.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+          "video": null
+        },
+        {
+          "title": "Zelensky warns UK that Russia 'hates you'",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "topic": "World",
+          "note": "Ukraine's president, visiting the UK, says Russia will increase hybrid attacks and target financial markets.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
+          "video": null
+        },
+        {
+          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5394x3596+0+0/resize/5394x3596!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2F83%2F316fb0844d9b9145f47cc0af7473%2Fap26341168017778.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+          "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Brock Purdy flew east after the birth of his daughter and led the 49ers to a win over the Giants.",
+          "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg",
+          "video": null
+        },
+        {
+          "title": "Why every win matters for the 49ers this season",
+          "url": "https://www.espn.com/video/clip/_/id/50710196/why-every-win-matters-49ers-season",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "A look at the 49ers' chase for the top NFC seed after the win over the Giants.",
+          "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Giants_beat_niners_IA/dm_261206_Giants_beat_niners_IA.jpg",
+          "video": null
+        },
+        {
+          "title": "LIVE: Baker enters Hall on Contemporary Baseball Era Ballot",
+          "url": "https://www.mlb.com/braves/news/hall-of-fame-contemporary-baseball-era-committee-ballot-results-2026",
+          "source": "MLB.com Braves",
+          "topic": "Sports",
+          "note": "Baker enters the Hall of Fame on the Contemporary Baseball Era Ballot, per MLB.com's Braves coverage.",
+          "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/sio4xkmymv9o3wovxoex.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "South DeKalb Mall redevelopment finally set in motion. Any requests?",
+          "url": "https://atlanta.urbanize.city/post/south-dekalb-mall-redevelopment-finally-set-motion-any-requests",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "DeKalb County has set the South DeKalb Mall redevelopment in motion, a development story for another ailing metro mall property.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2022-02/Gallery%20at%20South%20DeKalb%20Mall%20Mason%20Asset.jpg?itok=DPdO9VAr",
+          "video": null
+        },
+        {
+          "title": "Images: Another Midtown tower set to debut marquee restaurant",
+          "url": "https://atlanta.urbanize.city/post/enzo-epicurean-midtown-tower-restaurant-images",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "Another Midtown tower is set to debut a marquee restaurant, continuing a run of signature openings.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/enzo_006.jpg?itok=_Hyp6dEC",
+          "video": null
+        },
+        {
+          "title": "Eastside Beltline restaurant Two Urban Licks closing after 22 years",
+          "url": "https://roughdraftatlanta.com/2026/12/06/two-urban-licks-closing-beltline-atlanta/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "Two Urban Licks on the Eastside Beltline will close Dec. 31 after 22 years in the Old Fourth Ward.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/two-urban-licks-exterior-600x347.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "Villa Moira / Abraham John Architects",
+          "url": "https://www.archdaily.com/1189778/villa-moira-abraham-john-architects",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "A six-bedroom house in Goa is designed around 62 existing mature trees, all of which were kept.",
+          "image": "https://images.adsttc.com/media/images/6b12/a7da/1c13/4b00/01b8/7c74/newsletter/AJA_Villa_Moira_20_Prakhar_Rai.jpg?1796384825",
+          "video": null
+        },
+        {
+          "title": "Roket BTM / INS Studio",
+          "url": "https://www.archdaily.com/1189786/roket-btm-ins-studio",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "A retired couple turned half of their property into a coffee shop that is also open to the public.",
+          "image": "https://images.adsttc.com/media/images/6b12/b730/205a/8d01/89a6/e41e/newsletter/roket-btm-ins-studio_17.jpg?1796388755",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "Nearly a billion people face water challenges — and not always from lack",
+          "url": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "A new global estimate suggests nearly a billion people face water challenges, and access alone does not explain them.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120426_AS_water-insecure_main.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "Artemis III Crew Inspects Orion",
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "The Artemis III crew inspected an Orion spacecraft window panel in a November photo from NASA.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+          "video": null
+        },
+        {
+          "title": "Can a Planet X2 explain the oddities of the outer solar system?",
+          "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "Astronomers propose a smaller hidden world, Planet X2, to explain oddities in the outer solar system.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_MB_PlanetX2_main.jpg?w=800",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Soldier accused of profiting from bet on Nicolás Maduro's removal goes on trial",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067181/soldier-accused-of-profiting-from-bet-on-nicolas-maduros-removal-goes-on-trial",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "A soldier who helped oust Nicolás Maduro goes on trial, charged with using inside information to make over $400,000 betting on the timing of Maduro's removal.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace",
+              "url": "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site News profiles the pilot who flew into Cuba's airspace, describing his associates' accounts of his political views and self-described goals.",
+              "image": "https://substackcdn.com/image/fetch/$s_!0Ef-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c8ed214-27f4-4623-b2f6-2b736498c463_2000x1880.jpeg",
+              "video": null
+            },
+            {
+              "title": "Smile, You’re In Mark Penn’s Israeli Influence Campaign",
+              "url": "https://www.levernews.com/smile-youre-in-mark-penns-israeli-influence-campaign/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports from foreign-agent filings that Mark Penn's firm is helping Israel produce videos aimed at American audiences.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Mark-Penn-Fox-News.jpg",
+              "video": null
+            },
+            {
+              "title": "What the New JFK Files Reveal, According to a Leading Investigator",
+              "url": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever interviews Jefferson Morley on what the CIA knew about Oswald and why the new House JFK report took 60 years to surface these records.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-What-the-New-JFK-Files-Reveal-According-to-a-Leading-Investigator-1.png",
+              "video": null
+            },
+            {
+              "title": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
+              "url": "https://www.levernews.com/majority-democrats-fec-filings/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports FEC filings showing that Majority Democrats' What's Next summit cost at least $2.5 million, with billionaire attendees.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Whats-Next-Conference-Majority-Dems.png",
+              "video": null
+            },
+            {
+              "title": "This Democrat Wants To Regulate Crypto And Wall Street. They Funded Her Campaign.",
+              "url": "https://www.levernews.com/this-democrat-wants-to-regulate-crypto-and-wall-street-they-funded-her-campaign/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports that Rep. Janelle Bynum received nearly $1 million from industries overseen by a financial panel she is set to lead.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-This-Democrat-Wants-To-Regulate-Crypto-And-Wall-Street-They-Funded-Her-Campaign.jpg",
+              "video": null
+            },
+            {
+              "title": "Nvidia CEO faces hearing with House Intelligence Committee",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "Nvidia CEO Jensen Huang faces a House Intelligence Committee hearing, a development touching on AI policy and oversight.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "AI Can Break The Internet. What Happens Now?",
+              "url": "https://www.levernews.com/he-wants-to-slow-down-ai-why-did-anthropic-give-him-money/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever examines Rep. Brad Carson's push for Congress to act on AI risks, a policy question that is also a company-backed effort.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-LeverTime-He-Wants-To-Slow-Down-AI-Why-Did-Anthropic-Give-Him-Money.jpg",
+              "video": null
+            },
+            {
+              "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "Senate Democratic leader Chuck Schumer said he will step down at the end of 2028, passing leadership to the next generation.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4766x3179+0+0/resize/4766x3179!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F5a%2Ff09e6b79425ea2a72d5a1a796034%2Fgettyimages-2308548604.jpg",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Former military chief Gadi Eisenkot says he formed an emergency government to replace Netanyahu, and will continue negotiations to broaden his coalition before a Knesset vote.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+              "video": null
+            },
+            {
+              "title": "Israeli strike kills Hamas military chief in Gaza",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "An Israeli strike killed Hamas's military chief in Gaza, as the Board of Peace works on a plan for Hamas to disarm and Israeli forces to withdraw.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
+              "video": null
+            },
+            {
+              "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+              "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "A Saudi skyscraper in Riyadh was hit in an attack claimed by Iran-backed Houthis, the latest escalation in the wider Iran war.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+              "video": null
+            },
+            {
+              "title": "Zelensky warns UK that Russia 'hates you'",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Zelensky told the UK that Russia will increase hybrid attacks and may target financial markets, according to his visit remarks.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
+              "video": null
+            },
+            {
+              "title": "Warning ticket prices will rise if more budget airlines collapse",
+              "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Airlines face a sustained rise in fuel costs from the Middle East conflict, and the BBC warns ticket prices will rise if more budget airlines collapse.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+              "video": null
+            },
+            {
+              "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+              "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "The search for missing flight MH370 has resumed, more than a decade after the Malaysia Airlines jet vanished in 2014.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+              "video": null
+            },
+            {
+              "title": "California could be the first state to require standards for powerful AI models",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "California lawmakers passed a bill requiring companies that build large AI models to test them to prevent catastrophic harm, which could be the first such state standard.",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic and OpenAI published a joint statement on weaknesses found in cryptography while testing unreleased models, and on moving to post-quantum standards. Directly relevant to Claude news.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Claude Platform release notes — December 4, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Platform release notes: file checks through Inference hooks are in beta for Enterprise organizations, letting a security server allow or deny uploads before storage.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "Anthropic launches roadshow for proposed initial public offering",
+              "url": "https://www.anthropic.com/news/roadshow-launch",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic has launched a roadshow for its proposed IPO, a company milestone that bears on the Claude platform's future.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic announced the closing of its initial public offering, including the full exercise of the underwriters' option, and a concurrent private placement.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
+              "title": "okimesem1983/blender-ai-mcp-addon",
+              "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "An open-source Blender add-on that puts an AI assistant and MCP server inside Blender, including Claude support. Fits your BIM and 3D interests.",
+              "image": "https://opengraph.githubassets.com/1/okimesem1983/blender-ai-mcp-addon",
+              "video": null
+            },
+            {
+              "title": "wrong-nebula/forma",
+              "url": "https://github.com/wrong-nebula/forma",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "A pure-Rust rewrite of headless Blender built for AI agents, with a B-rep modeling engine and MCP server. Popular and relevant to 3D modeling workflows.",
+              "image": "https://opengraph.githubassets.com/1/wrong-nebula/forma",
+              "video": null
+            },
+            {
+              "title": "LLM UI Smells & How to Avoid Them",
+              "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+              "source": "Simon Willison",
+              "topic": "Tech & AI",
+              "note": "Simon Willison on recognizing LLM-generated UI patterns and avoiding them, a practical read for someone who designs interfaces with Claude.",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "RinDig/icm-architect",
+              "url": "https://github.com/RinDig/icm-architect",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "An agent skill that designs processes into folder-structured agent workspaces, useful if you build personal tools with Claude.",
+              "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "Brock Purdy's Four-Touchdown Return Powers 49ers Past Giants; Takeaways from #SFvsNYG",
+              "url": "https://www.49ers.com/news/brock-purdy-s-4-touchdown-return-powers-49ers-past-giants-takeaways-from-sfvsnyg",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "Brock Purdy threw four touchdowns in the 49ers' 33-23 win over the Giants, and the team's takeaways are summarized after the game.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/xbpa8gyjrc8xc0kwg44m.png",
+              "video": null
+            },
+            {
+              "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
+              "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "Purdy flew from the birth of his daughter to lead the 49ers to a win over the Giants, a whirlwind weekend story for a 49ers fan.",
+              "image": "https://a.espncdn.com/photo/2026/1206/r1756574_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "Rockets beat Suns to sweep 6-game homestand and improve to an NBA-best 13-1 at home",
+              "url": "http://www.espn.com/nba/recap?gameId=401937096",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Alperen Sengun scored 35 as the Rockets beat the Suns 121-110 to improve to 13-1 at home, the best home record in the NBA.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937096.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "Why every win matters for the 49ers this season",
+              "url": "https://www.espn.com/video/clip/_/id/50710196/why-every-win-matters-49ers-season",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "The 49ers' win over the Giants keeps them in the chase for the NFC's top seed, which Wagoner explains.",
+              "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_Giants_beat_niners_IA/dm_261206_Giants_beat_niners_IA.jpg",
+              "video": null
+            },
+            {
+              "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+              "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "NFL Week 13 takeaways from Sunday's games, including what the results mean for the 49ers' playoff picture.",
+              "image": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "2027 NBA mock draft: Projecting all 30 first-round picks",
+              "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "A 2027 NBA mock draft projecting all 30 first-round picks, a look at prospects for the Rockets' future.",
+              "image": "https://a.espncdn.com/photo/2026/1201/nba_mockdraft_16x9.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "Obituary: Businessman and community leader Harry Maziar dies at 92",
+              "url": "https://roughdraftatlanta.com/2026/12/06/harry-maziar-obituary/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/IMG_1564-450x600.jpeg?crop=1",
+              "video": null
+            },
+            {
+              "title": "Eastside Beltline restaurant Two Urban Licks closing after 22 years",
+              "url": "https://roughdraftatlanta.com/2026/12/06/two-urban-licks-closing-beltline-atlanta/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/two-urban-licks-exterior-600x347.png",
+              "video": null
+            },
+            {
+              "title": "Landmark Properties raises $200,000 for Athens, Atlanta Habitat for Humanity projects",
+              "url": "https://roughdraftatlanta.com/2026/12/06/landmark-properties-golf-tournament/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/landmark-habitat-athens-atllanta-600x400.jpg",
+              "video": null
+            },
+            {
+              "title": "‘Liza’s Christmas with a Z’ brings queer holiday camp to Out Front Theatre",
+              "url": "https://roughdraftatlanta.com/2026/12/06/out-front-theatre-liza-christmaz/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/936665115_1170107988833250_984921728740212430_n-600x400.jpg",
+              "video": null
+            },
+            {
+              "title": "Enzo Steakhouse & Bar opens Dec. 8 at Epicurean Atlanta in Midtown",
+              "url": "https://roughdraftatlanta.com/2026/12/06/enzo-steakhouse-opens-epicurean-midtown-atlanta/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/enzomidtown-dining-heidiharris-600x400.jpg",
+              "video": null
+            },
+            {
+              "title": "WATCH: Remembering Warren Buffett; Chaka Khan Foundation; Fayette Classical Academy; U.S. House & historic preservation",
+              "url": "https://saportareport.com/watch-remembering-warren-buffett-chaka-khan-foundation-fayette-classical-academy-u-s-house-historic-preservation/media/oli/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-6.46.15-PM.png?fit=434%2C664&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Images: Another Midtown tower set to debut marquee restaurant",
+              "url": "https://atlanta.urbanize.city/post/enzo-epicurean-midtown-tower-restaurant-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/enzo_006.jpg?itok=_Hyp6dEC",
+              "video": null
+            },
+            {
+              "title": "South DeKalb Mall redevelopment finally set in motion. Any requests?",
+              "url": "https://atlanta.urbanize.city/post/south-dekalb-mall-redevelopment-finally-set-motion-any-requests",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2022-02/Gallery%20at%20South%20DeKalb%20Mall%20Mason%20Asset.jpg?itok=DPdO9VAr",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "Villa Moira / Abraham John Architects",
+              "url": "https://www.archdaily.com/1189778/villa-moira-abraham-john-architects",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Villa Moira in Goa was designed around 62 existing mature trees, all retained, with rooms and courtyards arranged across a sloping site.",
+              "image": "https://images.adsttc.com/media/images/6b12/a7da/1c13/4b00/01b8/7c74/newsletter/AJA_Villa_Moira_20_Prakhar_Rai.jpg?1796384825",
+              "video": null
+            },
+            {
+              "title": "Open source takes aim at Revit",
+              "url": "https://aecmag.com/bim/open-source-takes-aim-at-revit/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "That Open Company has assembled a browser-based modeling, coordination and drafting suite built on open-source libraries, positioned against Revit.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Eliva House / Archirie",
+              "url": "https://www.archdaily.com/1189544/eliva-house-archirie",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Eliva House by Archirie uses multiple spatial layers to create depth and respond to the external environment.",
+              "image": "https://images.adsttc.com/media/images/6b0e/ec4f/98bf/8f52/457e/1522/newsletter/eliva-house-archirie_15.jpg?1796140124",
+              "video": null
+            },
+            {
+              "title": "Macchina Hybrid Gallery Café / Studio Ruei",
+              "url": "https://www.archdaily.com/1189688/macchina-hybrid-gallery-cafe-studio-ruei",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Macchina, by Studio Ruei, is a gallery café that presents automobiles as cultural artefacts where engineering, design and hospitality meet.",
+              "image": "https://images.adsttc.com/media/images/6b11/1dee/205a/8d01/89a6/dd62/newsletter/macchina-hybrid-gallery-cafe-studio-ruei_11.jpg?1796283929",
+              "video": null
+            },
+            {
+              "title": "Roket BTM / INS Studio",
+              "url": "https://www.archdaily.com/1189786/roket-btm-ins-studio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Roket BTM by INS Studio converts half of a retired couple's property into a coffee shop and public space, a reuse story relevant to small-site development.",
+              "image": "https://images.adsttc.com/media/images/6b12/b730/205a/8d01/89a6/e41e/newsletter/roket-btm-ins-studio_17.jpg?1796388755",
+              "video": null
+            },
+            {
+              "title": "Evanescence Residency / hahn_hanh",
+              "url": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Evanescence Residency by hahn_hanh uses the conventional 4x4 meter grid as a generative module for housing in Ho Chi Minh City.",
+              "image": "https://images.adsttc.com/media/images/6b05/9b9a/dd54/ea01/8880/f365/newsletter/evanescence-residency-hahn-hanh_16.jpg?1795529658",
+              "video": null
+            },
+            {
+              "title": "Rancho 106 / Granatti Studio",
+              "url": "https://www.archdaily.com/1189674/rancho-106-granatti-studio",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Rancho 106 by Granatti Studio was designed around family gathering and was reworked from a house with three windowless-bath suites.",
+              "image": "https://images.adsttc.com/media/images/6b10/586b/c1e6/c900/01d6/3e2c/newsletter/IMG_1325-alta.jpg?1796233352",
+              "video": null
+            },
+            {
+              "title": "El Pozo House / Vagón Arquitectura",
+              "url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "El Pozo House by Vagón Arquitectura responds to the sloping Buenos Aires coastline, shaped to the landscape and the sea.",
+              "image": "https://images.adsttc.com/media/images/6b15/688f/1c13/4b00/01b8/7ffe/newsletter/08.jpg?1796565152",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "Indonesia’s river dolphins face steep decline, but conservation actions may show promise: Study",
+              "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Indonesia's Irrawaddy river dolphins face steep decline, though conservation actions may show promise, according to a new study on Borneo's Mahakam River.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04161658/c.-BANNER-%C2%A9-Stephan-Walgenbach-2-original-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 7 – Deep Andromeda",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "Astronomy Picture of the Day shows the Deep Andromeda image, a wide view of the neighboring galaxy.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Can a Planet X2 explain the oddities of the outer solar system?",
+              "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "Astronomers propose a relatively small world, Planet X2, to explain orbital oddities in the outer solar system.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_MB_PlanetX2_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "Artemis III Crew Inspects Orion",
+              "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA shows Artemis III crew inspecting an Orion spacecraft window panel, a concrete look at preparations for the next crewed Moon mission.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+              "video": null
+            },
+            {
+              "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+              "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Renewable energy keeps growing globally despite the collapse of UN climate talks, with wind and solar output rising sharply over the past decade.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04204829/AP26336510367724-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Nearly a billion people face water challenges — and not always from lack",
+              "url": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "A new global estimate finds nearly a billion people face water challenges that access measures miss, drawing on how people experience water.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120426_AS_water-insecure_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+              "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Rare-earth mining companies are exploring an area larger than Mexico City on Chile's coast, alarming residents of a fishing and farming town.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/04190753/01-rare-earth-mining-in-Chile-768x512.jpeg",
+              "video": null
+            },
+            {
+              "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+              "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Sable shearwater chicks that ingest plastic are less likely to return to their colony to breed, a study on Lord Howe Island.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/03082725/Image-4-Silke_Stuckenbrock_DSC4035-768x512.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "BLUE CHIP GROUP ISSUES ALLERGY ALERT ON UNDECLARED WHEAT IN AUGASON FARMS VEGETABLE MEDLEY",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
+      "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
+      "title": "Raw Shrooms Recalls Rest Blend Gummies Due to Possible Health Risk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+      "published": "2026-12-03T21:04:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "Every new set of discoveries raises a host of questions which we were never before wise enough even to ask.",
+    "who": "Carl Sagan",
+    "about": "Astronomer and science teacher",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 121–110 vs PHX",
+      "last_date": "Dec 6",
+      "next": "Thu Dec 10 at LAC",
+      "url": "https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets",
+      "recent": [
+        "W 121–110 vs PHX · Dec 6",
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30"
+      ],
+      "upcoming": [
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI",
+        "Mon Dec 14 vs NY"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 33–23 at NYG",
+      "last_date": "Dec 6",
+      "next": "Sun Dec 13 vs LAR",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
+      "recent": [
+        "W 33–23 at NYG · Dec 6",
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22"
+      ],
+      "upcoming": [
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC",
+        "Sun Dec 27 at KC"
+      ]
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Hacker News front page",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage (Caused by ConnectTimeoutError(<H"
+    }
+  ],
+  "usage": {
+    "input_tokens": 58282,
+    "output_tokens": 8394
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "Netanyahu Out, Eisenkot In? | Mairav Zonszein | TMR",
+          "url": "https://www.youtube.com/watch?v=9gxmtCEFkB0",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Journalist Mairav Zonszein discusses the new Israeli government and its leadership change, with analysis from an international crisis think tank.",
+          "image": "https://i2.ytimg.com/vi/9gxmtCEFkB0/hqdefault.jpg",
+          "video": "9gxmtCEFkB0"
+        },
+        {
+          "title": "They're Still Doing It, Folks",
+          "url": "https://www.youtube.com/watch?v=fE2Rk1oUaSU",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Majority Report live discussion of current US political developments; the description is mostly standard show information.",
+          "image": "https://i3.ytimg.com/vi/fE2Rk1oUaSU/hqdefault.jpg",
+          "video": "fE2Rk1oUaSU"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "San Francisco 49ers Players Talk Run Game, Team Poise, and Rallying Around Their QB | 49ers",
+          "url": "https://www.youtube.com/watch?v=gdiVZLpfmD8",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers players Purdy, Allen, Warner, McCaffrey and Kittle discuss the road win in New York, the halftime reset and second-half plays.",
+          "image": "https://i4.ytimg.com/vi/gdiVZLpfmD8/hqdefault.jpg",
+          "video": "gdiVZLpfmD8"
+        },
+        {
+          "title": "Allen Breaks Down First Touchdown as a Niner, Win in New York",
+          "url": "https://www.youtube.com/watch?v=E86EOPE_N7o",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Keenan Allen talks about his first touchdown as a 49ers player, staying reliable under pressure, and his connection with Brock Purdy.",
+          "image": "https://i2.ytimg.com/vi/E86EOPE_N7o/hqdefault.jpg",
+          "video": "E86EOPE_N7o"
+        },
+        {
+          "title": "BIG Wins for Bears + Browns, Bills SWEPT by Patriots, Purdy + Jefferson STAR in Wins",
+          "url": "https://www.youtube.com/watch?v=H2jP-J7kW9o",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "Athletic Football Show recaps Week 13 winners and losers, including Brock Purdy, Justin Jefferson and the Bears and Browns results.",
+          "image": "https://i1.ytimg.com/vi/H2jP-J7kW9o/hqdefault.jpg",
+          "video": "H2jP-J7kW9o"
+        },
+        {
+          "title": "UFC 335 Countdown - Oliveira vs Lopes",
+          "url": "https://www.youtube.com/watch?v=yoDYHVOqOCI",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "UFC 335 countdown preview of the BMF title fight between Charles Oliveira and Diego Lopes.",
+          "image": "https://i2.ytimg.com/vi/yoDYHVOqOCI/hqdefault.jpg",
+          "video": "yoDYHVOqOCI"
+        },
+        {
+          "title": "UFC 335 Countdown - Pereira vs Pavlovich",
+          "url": "https://www.youtube.com/watch?v=C1DAnT-LXtE",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "UFC 335 countdown preview of the heavyweight bout between Sergei Pavlovich and Alex Pereira.",
+          "image": "https://i4.ytimg.com/vi/C1DAnT-LXtE/hqdefault.jpg",
+          "video": "C1DAnT-LXtE"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "How to Use AI for Electrical Takeoffs - Step by Step",
+          "url": "https://www.youtube.com/watch?v=HYNItPFbM0U",
+          "source": "Tim Fairley (ConstructIQ)",
+          "topic": "Architecture & Building",
+          "note": "Step-by-step walkthrough of using Claude connected to zzTakeoff via MCP to run electrical quantity takeoffs from drawings.",
+          "image": "https://i1.ytimg.com/vi/HYNItPFbM0U/hqdefault.jpg",
+          "video": "HYNItPFbM0U"
+        }
+      ]
+    },
+    {
+      "group": "Tech & Science",
+      "items": [
+        {
+          "title": "Be Good for Nothing | Taoist Philosophy",
+          "url": "https://www.youtube.com/watch?v=CYXigyrz8mc",
+          "source": "Einzelgänger",
+          "topic": "Tech & Science",
+          "note": "A philosophical look at Taoist ideas about usefulness and productivity, asking whether being good for nothing is necessarily bad.",
+          "image": "https://i4.ytimg.com/vi/CYXigyrz8mc/hqdefault.jpg",
+          "video": "CYXigyrz8mc"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "Forget Beef Wellington. Make THIS Instead!",
+          "url": "https://www.youtube.com/watch?v=nqcUyrwm8-4",
+          "source": "Sam the Cooking Guy",
+          "topic": "Make & Cook",
+          "note": "Sam the Cooking Guy makes a salmon Wellington as an alternative to beef, covering the filling, seasoning and puff pastry.",
+          "image": "https://i3.ytimg.com/vi/nqcUyrwm8-4/hqdefault.jpg",
+          "video": "nqcUyrwm8-4"
+        },
+        {
+          "title": "The Final Boss of Italian Cooking",
+          "url": "https://www.youtube.com/watch?v=XeBt_nfGCZ0",
+          "source": "Brian Lagerstrom",
+          "topic": "Make & Cook",
+          "note": "Brian Lagerstrom builds a rich Sunday gravy with three meats and restaurant techniques for a deeper tomato sauce.",
+          "image": "https://i1.ytimg.com/vi/XeBt_nfGCZ0/hqdefault.jpg",
+          "video": "XeBt_nfGCZ0"
+        }
+      ]
+    }
+  ]
+}
