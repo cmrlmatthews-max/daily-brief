@@ -12,7 +12,7 @@ Do the parts in order. Each part ends with a check.
 - **API key** means a secret password that lets a script use your Claude API credits.
 - **Repository (repo)** means a project folder on GitHub.
 - **Secret** means an encrypted setting in a GitHub repository. Only the script can read it.
-- **Workflow** means a script that GitHub runs for you on a schedule.
+- **Workflow** means a script that GitHub runs for you when you start it.
 
 ---
 
@@ -104,7 +104,7 @@ GitHub saves this choice immediately. There is no save button.
 
 ## Part 5. Run the first brief
 
-The main morning run is the 5:00 AM iPhone Shortcut (Part 9). GitHub's schedule is a backup at 6:47 AM Eastern (5:47 AM in winter). It builds only if no paper exists for today. Run it now one time to test it.
+The workflow runs only when you start it. It has no schedule. After Part 9, the Print a New Edition button starts it. Run it now one time to test it.
 
 1. In the repository, click the **Actions** tab.
 2. In the left list, click **Daily brief**.
@@ -162,19 +162,18 @@ Each run also records its token use at the bottom of `brief.json` on the site. T
 |---|---|---|
 | Page says "Today's brief is not ready yet." | The first run did not finish, or it failed. | Do Part 5 again. Send me the error text. |
 | Run fails with an authentication error. | The secret name or value is wrong. | Delete the secret. Make a new key. Do Part 3 again. |
-| The brief stops updating after about two months. | GitHub turns off schedules in public repositories after 60 days without changes. GitHub sends an email first. | Open **Actions** > **Daily brief** > **Enable workflow**. Or ask me to add an automatic fix. |
 | One topic is empty. | A source was down that day. | Do nothing. The footer shows "sources skipped" with the names. |
 | You want different sources. | — | Edit `sources.yaml` in the repository, or ask me. |
 
 ---
 
-## Part 9. The Print button and the morning run
+## Part 9. The Print button
 
 The button named Print a New Edition is at the bottom of the page. The button runs an Apple Shortcut. An Apple Shortcut is a saved list of actions. An action is one step that the Shortcut runs.
 
 The Shortcut must have this exact name: Print Daily Brief. The Shortcut tells GitHub to build a new paper. To build a paper means to create a new edition of the brief.
 
-The same Shortcut can run automatically each morning. GitHub's own schedule remains turned on as a backup at 6:47 AM. It builds only if no paper exists for today. The button always builds.
+The paper prints only when you tap the button. Nothing prints automatically.
 
 **Step A. Make a GitHub token (fine-grained personal access token)**
 
@@ -211,16 +210,9 @@ Use an iPhone for this step. iCloud syncs the Shortcut to your Mac. A URL is a w
 
 **Test:** Tap the Shortcut. After about 2 minutes, reload the page. The Printed time at the bottom of the page changes. If nothing changes, open github.com/cmrlmatthews-max/daily-brief/actions. Look at the newest run.
 
-**Step C. Run the Shortcut each morning**
+**Step C. Do not add a morning automation**
 
-An automation is a Shortcut that starts automatically. Use an automation to run the Shortcut each morning.
-
-1. In the Shortcuts app, tap Automation. Then tap +.
-2. Choose Time of Day. Set the time to 5:00 AM. Set Repeat to Daily.
-3. Choose Run Immediately. If you do not want a notice, turn off Notify When Run.
-4. Tap Next. Choose Print Daily Brief. Tap Done.
-
-**Note:** The phone must be on and connected to the internet at 5:00 AM. The phone can stay locked.
+Do not run the Shortcut from a Shortcuts automation. The paper prints only when you tap the button. If an automation for Print Daily Brief exists, delete it: in the Shortcuts app, tap Automation, swipe left on it, and tap Delete.
 
 **Step D. Use the button**
 

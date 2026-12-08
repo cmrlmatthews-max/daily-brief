@@ -6,7 +6,7 @@ Live at https://cmrlmatthews-max.github.io/daily-brief/
 
 ## How it works
 
-1. GitHub Actions runs `brief.py` every morning.
+1. GitHub Actions runs `brief.py` when you tap **Print a New Edition**. There is no schedule.
 2. The script reads the feeds listed in `sources.yaml`.
 3. It sends the items to Claude twice (a third call picks the YouTube videos). Call 1 writes the front page: the lead, a few front stories, and 2 to 3 items per topic. Call 2 (the "desk") picks the 6 to 10 best items per topic, with a short note each, for the topic tabs. If call 2 fails, the run still succeeds: each tab then shows the newest items of each topic (up to 8) with no notes, and the log says `desk: fallback`.
 4. Claude only returns item ids. The script maps them back to the real titles and links. Unknown ids are dropped, so links are never invented.
@@ -51,7 +51,7 @@ Mail uses one more Claude call. It sees sender, subject, and snippet only (never
 
 ## Print a new edition
 
-The foot of the page has a "Print a New Edition" button. It opens the Apple Shortcut named `Print Daily Brief` (set by `SHORTCUT_NAME` in `site/index.html`), which starts the GitHub run. The page then checks `brief.json` every 15 seconds. When a newer edition arrives, it reloads. After 12 minutes it gives up and links to the runs on GitHub. The Shortcut comes back to the page with `?printed=<time>`, and the page keeps waiting from there. The scheduled 2:17 AM run first runs `python brief.py --check-today`. If a paper was already printed that day (New York time), it skips the build and the deploy. Manual runs always build.
+The foot of the page has a "Print a New Edition" button. It opens the Apple Shortcut named `Print Daily Brief` (set by `SHORTCUT_NAME` in `site/index.html`), which starts the GitHub run. The page then checks `brief.json` every 15 seconds. When a newer edition arrives, it reloads. After 12 minutes it gives up and links to the runs on GitHub. The Shortcut comes back to the page with `?printed=<time>`, and the page keeps waiting from there. The paper prints only from this button. The workflow has no schedule.
 
 ## Models
 

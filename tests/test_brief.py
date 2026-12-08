@@ -961,18 +961,18 @@ def test_fetch_live_brief_fails_soft(monkeypatch):
     assert brief.fetch_live_brief("https://x.test/") is None
 
 
-def test_workflow_guard_wiring():
+def test_workflow_runs_only_by_hand():
     wf = yaml.safe_load((ROOT / ".github/workflows/daily-brief.yml").read_text())
-    assert set(wf[True]) == {"schedule", "workflow_dispatch"}                 # YAML reads "on" as True
+    assert set(wf[True]) == {"workflow_dispatch"}                             # YAML reads "on" as True; no schedule
     build, deploy = wf["jobs"]["build"], wf["jobs"]["deploy"]
     steps = {s.get("id") or s.get("name"): s for s in build["steps"]}
-    assert steps["check"]["if"] == "github.event_name == 'schedule'"
-    assert build["outputs"]["skip"] == "${{ steps.check.outputs.skip }}"
-    assert steps["Generate brief"]["if"] == "steps.check.outputs.skip != 'true'"
+    assert "check" not in steps and "outputs" not in build
+    assert "if" not in steps["Generate brief"]
     # the build uploads the finished site as a normal artifact; the assemble job publishes it to Pages
     assert not any(s.get("uses", "").startswith("actions/upload-pages-artifact") for s in build["steps"])
     assert any(s.get("uses", "").startswith("actions/upload-artifact") and s["with"]["name"] == "site" and
-               s["if"] == "steps.check.outputs.skip != 'true'" for s in build["steps"])
+               "if" not in s for s in build["steps"])
+    assert "if" not in wf["jobs"]["audio"] and "skip" not in wf["jobs"]["assemble"]["if"]
     assert any(s.get("uses", "").startswith("actions/upload-pages-artifact") for s in wf["jobs"]["assemble"]["steps"])
     assert deploy["needs"] == "assemble" and deploy["if"] == "needs.assemble.result == 'success'"
 
@@ -1454,9 +1454,9 @@ def test_daily_workflow_saves_back_issues():
     assert data_checkout["uses"] == "actions/checkout@v4" and data_checkout["continue-on-error"] is True
     assert data_checkout["with"] == {"ref": "data", "path": "data"}
     paper_step = next(s for s in steps if s.get("uses", "").startswith("actions/upload-artifact@v4"))
-    assert paper_step["if"] == "steps.check.outputs.skip != 'true'"
+    assert "if" not in paper_step
     assert paper_step["with"] == {"name": "paper", "path": "site/brief.json", "retention-days": 3}
-    assert save["needs"] == "build" and save["if"] == "needs.build.outputs.skip != 'true'"
+    assert save["needs"] == "build" and "if" not in save
     assert save["runs-on"] == "ubuntu-latest" and save["timeout-minutes"] == 5
     assert save["permissions"] == {"contents": "write"}
     assert save["concurrency"] == {"group": "data-branch", "cancel-in-progress": False}
