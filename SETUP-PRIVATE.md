@@ -187,7 +187,7 @@ If the run shows a red X, click the run and then **build**. Copy only the error 
 
 ## Part 5. Daily use and the "Remember" setting
 
-- The paper builds at 5:00 AM from the iPhone Shortcut (see SETUP.md, Part 9), or when you tap **Print a New Edition**. **Today** and **Mail** show the snapshot from that time.
+- The paper builds only when you tap **Print a New Edition** (see SETUP.md, Part 9). **Today** and **Mail** show the snapshot from that time.
 - To read a message, click its line in **Mail**. Gmail opens in a new tab.
 
 > **CAUTION:** "Remember on this device" saves a locked key in this browser, not the passphrase. Your other GitHub Pages sites (for example your anatomy app and your political map) share storage with this site, because they all use `cmrlmatthews-max.github.io`. A bad script on any of those sites cannot read the passphrase, but it could use the locked key to open Today and Mail. Keep those other sites free of scripts from outside services. For full separation, move this site to its own address.

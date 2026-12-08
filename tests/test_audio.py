@@ -431,9 +431,9 @@ def test_job_graph():
     j = jobs()
     assert set(j) == {"build", "audio", "assemble", "deploy", "save"}
     assert j["build"]["timeout-minutes"] == 15 and "needs" not in j["build"]
-    assert j["audio"]["needs"] == "build" and j["audio"]["if"] == "needs.build.outputs.skip != 'true'"
+    assert j["audio"]["needs"] == "build" and "if" not in j["audio"]
     assert j["assemble"]["needs"] == ["build", "audio"]
-    assert j["assemble"]["if"] == "always() && needs.build.result == 'success' && needs.build.outputs.skip != 'true'"
+    assert j["assemble"]["if"] == "always() && needs.build.result == 'success'"
     assert j["deploy"]["needs"] == "assemble" and j["deploy"]["permissions"] == {"pages": "write", "id-token": "write"}
     assert j["save"]["needs"] == "build"
     # the audio steps are not in the build job
@@ -446,7 +446,7 @@ def test_build_uploads_the_paper_and_the_site_artifacts():
     assert [u["with"] for u in uploads] == [
         {"name": "paper", "path": "site/brief.json", "retention-days": 3},
         {"name": "site", "path": "site", "retention-days": 1}]
-    assert all(u["if"] == "steps.check.outputs.skip != 'true'" for u in uploads)
+    assert all("if" not in u for u in uploads)
 
 
 def test_audio_job_is_isolated():
