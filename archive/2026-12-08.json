@@ -3,63 +3,54 @@
   "tagline": "The Daily Brief",
   "edition": "Atlanta Edition",
   "date_label": "Tuesday, December 8, 2026",
-  "generated_at": "2026-12-08T09:42:10-05:00",
+  "generated_at": "2026-12-08T09:45:16-05:00",
   "model": "claude-sonnet-5-5",
   "models": {
     "front": "claude-sonnet-5-5",
     "desk": "claude-haiku-5-5",
     "videos": "claude-haiku-5-5"
   },
-  "listen": "Good morning. This is The Daily Brief for Tuesday, December 8. Our lead story is from space. NASA has released seven new views from its Nancy Grace Roman Space Telescope. The agency says they show the power of rapidly surveying the universe in high resolution. The images were unveiled on Monday. NASA also says they prove new technologies that will later be used to directly image planets outside our solar system. Now the front page. In Germany, the Alternative for Germany has formed its first regional government, in Saxony-Anhalt. It is the first time a far-right party has led a German state since World War Two. Opponents had tried to stop it. In the United States, Alexandria Ocasio-Cortez says she will run for the Senate. She would seek the seat held by Chuck Schumer, whose term ends at the end of 2028. In Atlanta, the City Council unanimously passed an ordinance on surveillance technology. It sets standards, oversight and transparency rules for how the city uses it. In architecture, AEC Magazine looks at Snaptrude. The company set out to build a cloud-native alternative to Revit. The arrival of AI sent it in a different direction. Now the sections. In tech, Simon Willison demonstrates the LLM command-line tool with reasoning support and Datasette integration. Also, HashiCorp has disclosed a security update about a breach of its CI systems. In politics, the White House confirmed it plans to fund President Trump's D.C. arch with three hundred million dollars from a TikTok settlement. Critics call that illegal. In world news, the Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the U.S. government shuts down after the December eleventh budget deadline. Also, charges against teen suspects in the New York subway killing of Liang Jie Cai have been upgraded to murder. In sports, 49ers player C.J. West is expected to miss three to four weeks with an MCL injury. The team also moved to eleven and one after Brock Purdy's four-touchdown return. In Atlanta, Killer Mike is backing a condo project planned for a Westside neighborhood. In architecture, a BIM Pure guide sums up the year in AI and BIM, and says the old BIM is dead. In science and nature, a new Roman image shows the center of the Milky Way, home to a monster black hole. Another report finds that asking AI the same question in other languages can sharply raise its energy use. That is the brief. Have a good day.",
+  "listen": "Good morning. This is The Daily Brief for Tuesday, December 8. Our lead story is from the Supreme Court. The court will hear a case from Arizona that tests how far a state can go in running voter registration. The case focuses on two provisions of Arizona's voting law. One concerns mass purges of voter rolls. The other concerns requiring U.S. citizenship documents when registering voters for federal elections. Now the front page. Nvidia's general counsel, Tim Teter, told Congress the company made a non-public agreement with China. He was questioned about the terms Nvidia agreed to when it acquired an Israeli firm. In tools for builders, Chrome DevTools MCP is trending on GitHub. It lets a coding agent, such as Claude, control and inspect a live Chrome browser. And in Washington, the Trump administration wants to use money from a TikTok settlement to pay for a D.C. arch. Democrats call that illegal. The arch is currently blocked by courts. Now the sections. In tech, Simon Willison has a list of the tells of LLM-generated interface design. That is useful if you use Claude for design work. In politics, Drop Site News reports that Germany intends to deport a journalist to Mexico over his association with the pro-Palestinian scene. The Lever reports that a Democratic summit attended by billionaires cost at least two and a half million dollars. In world news, a Chinese chef's death in the United States has prompted outrage in China. A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight alongside Sudan's RSF militia. And a Kenyan court declared a two and a half billion dollar U.S. health deal unconstitutional. In sports, Brock Purdy returned with four touchdowns as the 49ers beat the Giants, thirty-three to twenty-three. Kyle Shanahan also gave injury updates after the game. In UFC, Ian Machado Garry holds his place in the welterweight rankings. In Atlanta, a new section of the West Highlands housing development is coming to market. DeKalb County has set the South DeKalb Mall redevelopment in motion. And Virginia-Highland holds an open house on Thursday on two master plans. In architecture, Buildots has expanded its construction intelligence platform across enterprises. AEC Magazine also looks at the rise of building services automation. In science, NASA's Roman telescope image of the Orion Nebula shows widespread star birth in crisp detail. A new estimate says nearly a billion people face water challenges. And otters are returning to Seoul's waterways. That is the brief. Have a good day.",
   "lead": {
-    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-    "source": "NASA",
-    "topic": "Science & Nature",
-    "note": "NASA has released seven new views from its Nancy Grace Roman Space Telescope. The agency says they show the power of rapidly surveying the universe in high resolution. The images were unveiled on Monday. NASA also says they prove new technologies that will ultimately be used to directly image planets outside our solar system. In plain terms, this is the first public look at what the new telescope can do. It pairs a wide view of the sky with detailed pictures, and it tests the tools meant for studying distant worlds. For a reader who follows space and science, this is the most substantial story of the day. It marks the point where a new observatory moves from promise to first results, and the pictures are the evidence NASA is offering that its approach works.",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+    "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+    "source": "NPR News",
+    "topic": "World",
+    "note": "The Supreme Court will hear a case from Arizona that tests how far a state can go in running voter registration. The dispute centers on two provisions of Arizona's voting law. One concerns mass purges of voter rolls. The other concerns requiring U.S. citizenship documents when registering voters for federal elections. NPR describes the case as testing the limits of a state's power over registration. The summary does not say how the justices are leaning or when a ruling will come, so those details remain open. For a reader following domestic politics, the case is about who stays on the rolls and what proof can be demanded. It is worth watching as the court takes it up and as the arguments become clearer.",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4839x3226+0+0/resize/4839x3226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Fb0%2F7224feff4839b02fccf7ecd41571%2Fap26307828749491.jpg",
     "video": null,
-    "headline": "Roman Space Telescope Releases Its First Images",
+    "headline": "Supreme Court Tests States' Voter Registration Powers",
     "decks": [
-      "Seven new views show rapid, high-resolution surveying of the universe",
-      "Images also prove technology for imaging planets outside our solar system"
+      "Arizona case examines mass purges of voter rolls",
+      "Court also weighs citizenship documents for federal registration"
     ]
   },
   "front": [
     {
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "topic": "World",
-      "note": "The Alternative for Germany forms its first regional government in Saxony-Anhalt, the first far-right state leadership since World War Two, after opponents tried to stop it.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg",
+      "note": "Nvidia's general counsel Tim Teter told Congress the company made a non-public agreement with China, in questioning about terms tied to its purchase of an Israeli firm.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
       "video": null
     },
     {
-      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-      "source": "NPR News",
-      "topic": "World",
-      "note": "Alexandria Ocasio-Cortez says she will run for the U.S. Senate seat held by Chuck Schumer, whose term ends at the end of 2028.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/7515x5010!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub trending (daily)",
+      "topic": "Tech & AI",
+      "note": "Chrome DevTools MCP lets a coding agent such as Claude control and inspect a live Chrome browser, a useful tool for building personal software.",
+      "image": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
       "video": null
     },
     {
-      "title": "Atlanta City Council passes surveillance oversight ordinance",
-      "url": "https://roughdraftatlanta.com/2026/12/07/atlanta-council-passes-surveillance-ordinance/",
-      "source": "Rough Draft Atlanta",
-      "topic": "Atlanta",
-      "note": "Atlanta City Council unanimously passed an ordinance setting standards, oversight and transparency rules for the city's use of surveillance technology.",
-      "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Flock-safety-camera-WSB-TV-600x337.png",
-      "video": null
-    },
-    {
-      "title": "The next generation of Revit is not Revit",
-      "url": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit/",
-      "source": "AEC Magazine",
-      "topic": "Architecture",
-      "note": "Snaptrude set out to build a cloud-native Revit alternative, but the arrival of AI sent the company in a different direction.",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+      "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+      "source": "NPR Politics",
+      "topic": "Politics",
+      "note": "The Trump administration wants to pay for a D.C. arch with TikTok settlement money; Democrats call that illegal, and courts have currently blocked the arch.",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
       "video": null
     }
   ],
@@ -68,30 +59,30 @@
       "topic": "Tech & AI",
       "items": [
         {
-          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "title": "LLM UI Smells & How to Avoid Them",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
           "source": "Simon Willison",
           "topic": "Tech & AI",
-          "note": "Simon Willison shows the LLM command-line tool's reasoning support, OpenAI endpoints and Datasette integration, useful for anyone building personal tools around models.",
-          "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+          "note": "Simon Willison collects the tells of LLM-generated UI design, a handy checklist if you use Claude for interface work.",
+          "image": null,
           "video": null
         },
         {
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-          "source": "Simon Willison",
+          "title": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "source": "GitHub trending (daily)",
           "topic": "Tech & AI",
-          "note": "A web app built with Claude Opus 5.5 adds live transcription to Cohere's new open-licensed Transcribe 2 speech models.",
-          "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+          "note": "A trending agent harness for coordinating multi-agent workflows, with native Claude Code integration, relevant to your own tool building.",
+          "image": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
           "video": null
         },
         {
-          "title": "HashiCorp Has Been Breached",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-          "source": "Hacker News front page",
+          "title": "datasette-llm 0.3a0",
+          "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+          "source": "Simon Willison",
           "topic": "Tech & AI",
-          "note": "HashiCorp has disclosed a security update regarding its CI systems, a breach that draws heavy discussion among developers.",
-          "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+          "note": "A new datasette-llm alpha lets permitted users choose default models and allow or block models, with changes stored in Datasette's database.",
+          "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
           "video": null
         }
       ]
@@ -100,30 +91,30 @@
       "topic": "Politics",
       "items": [
         {
-          "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-          "source": "NPR Politics",
-          "topic": "Politics",
-          "note": "The White House confirmed it plans to pay for Trump's D.C. arch with $300 million from a TikTok settlement; critics call that illegal.",
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/7960x5307!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
-          "video": null
-        },
-        {
-          "title": "Trump’s Golf Course Could Get A BAAJA Bailout",
-          "url": "https://www.levernews.com/trump-wields-baaja-in-d-c-golf-course-fight/",
-          "source": "The Lever",
-          "topic": "Politics",
-          "note": "The Lever reports administration lawyers argue new permitting legislation makes environmental challenges to Trump's D.C. golf course moot.",
-          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--2-.png",
-          "video": null
-        },
-        {
-          "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
-          "url": "https://www.dropsitenews.com/p/yemen-hodeidah-ports-saudi-coalition-strikes-food-fuel",
+          "title": "Germany Moves to Deport Journalist for Covering Pro-Palestine Protests",
+          "url": "https://www.dropsitenews.com/p/germany-moves-to-deport-journalist",
           "source": "Drop Site News",
           "topic": "Politics",
-          "note": "Drop Site News reports Saudi-led coalition airstrikes on Yemen's main ports are threatening food and fuel supplies for millions.",
-          "image": "https://substackcdn.com/image/fetch/$s_!I6Cf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20a7fc17-35b9-47d6-951f-bdc13f0cc62f_6016x4010.jpeg",
+          "note": "Drop Site News reports Germany has notified journalist Ignacio Rosaslanda it intends to deport him to Mexico over his association with the pro-Palestinian scene.",
+          "image": "https://substackcdn.com/image/fetch/$s_!f9b9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63ab77ca-10da-43b7-bb34-8164d6be8f56_8192x5464.jpeg",
+          "video": null
+        },
+        {
+          "title": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
+          "url": "https://www.levernews.com/majority-democrats-fec-filings/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports new FEC filings show a Majority Democrats summit attended by billionaires and party leaders cost at least $2.5 million.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Whats-Next-Conference-Majority-Dems.png",
+          "video": null
+        },
+        {
+          "title": "What the New JFK Files Reveal, According to a Leading Investigator",
+          "url": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever interviews Jefferson Morley, who helped write the House's new JFK report, on what the CIA knew about Oswald.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-What-the-New-JFK-Files-Reveal-According-to-a-Leading-Investigator-1.png",
           "video": null
         }
       ]
@@ -132,30 +123,30 @@
       "topic": "World",
       "items": [
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
+          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+          "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+          "source": "NPR News",
           "topic": "World",
-          "note": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the U.S. government shuts down after the 11 December budget deadline.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+          "note": "A Chinese chef's death in the U.S. has prompted outrage in China, with concerns raised about discrimination and security, and tributes from Asian stars.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg",
           "video": null
         },
         {
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
+          "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+          "source": "NPR World",
           "topic": "World",
-          "note": "Charges against teen suspects in the killing of subway rider Liang Jie Cai, a chef and Chinese immigrant, were upgraded to murder.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+          "note": "A new report finds the UAE armed and trained Colombian mercenaries to fight with Sudan's RSF, putting its bid for the UN's top job under scrutiny.",
+          "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
           "video": null
         },
         {
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC World",
           "topic": "World",
-          "note": "Woolworths and Australia Post were hit by suspected cyber-attacks, and a separate breach compromised data of more than five million people.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+          "note": "A Kenyan court declared a $2.5bn U.S. health deal unconstitutional, finding breaches of public participation and data protection rules.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
           "video": null
         }
       ]
@@ -164,30 +155,30 @@
       "topic": "Sports",
       "items": [
         {
-          "title": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-          "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
-          "source": "San Francisco 49ers",
-          "topic": "Sports",
-          "note": "49ers player C.J. West is expected to miss three to four weeks with an MCL injury, according to Kyle Shanahan.",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-          "video": null
-        },
-        {
-          "title": "Morning Report: Purdy Returns with 4-TDs, 49ers Go 11-1 in the Big Apple 🗞️",
-          "url": "https://www.49ers.com/news/morning-reports/morning-report-purdy-returns-with-4-tds-49ers-go-11-1-in-the-big-apple",
+          "title": "Brock Purdy's Four-Touchdown Return Powers 49ers Past Giants; Takeaways from #SFvsNYG",
+          "url": "https://www.49ers.com/news/brock-purdy-s-4-touchdown-return-powers-49ers-past-giants-takeaways-from-sfvsnyg",
           "source": "49ers.com",
           "topic": "Sports",
-          "note": "The 49ers' morning report covers Brock Purdy's four-touchdown return and the team improving to 11-1 in New York.",
-          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/mzzjoymnrcem6mysxd3x.jpg",
+          "note": "Brock Purdy returned with four touchdowns as the 49ers beat the Giants 33-23 at MetLife Stadium.",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/xbpa8gyjrc8xc0kwg44m.png",
           "video": null
         },
         {
-          "title": "Best fits for top remaining MLB free agents",
-          "url": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
-          "source": "Atlanta Braves",
+          "title": "After Further Review: Shanahan Talks Injury Updates, Purdy's Return, and More",
+          "url": "https://www.49ers.com/news/after-further-review-shanahan-talks-injury-updates-purdy-s-return-and-more",
+          "source": "49ers.com",
           "topic": "Sports",
-          "note": "A look at six top remaining MLB free agents, with the case for and against each.",
-          "image": "https://a.espncdn.com/photo/2026/1207/r1756948_608x342_16-9.jpg",
+          "note": "Kyle Shanahan gave injury updates and discussed Purdy's return after the 49ers' Week 13 win in New York.",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/pk1iggiawgebj8cvu6ds.png",
+          "video": null
+        },
+        {
+          "title": "Ian Machado Garry secures his position in welterweight rankings",
+          "url": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "ESPN's updated rankings across UFC, PFL and beyond, with Ian Machado Garry holding his place in the welterweight division.",
+          "image": "https://a.espncdn.com/photo/2026/1207/r1757002_608x342_16-9.jpg",
           "video": null
         }
       ]
@@ -196,30 +187,30 @@
       "topic": "Atlanta",
       "items": [
         {
-          "title": "Killer Mike-backed condo stack bound for Westside neighborhood",
-          "url": "https://atlanta.urbanize.city/post/killer-mike-condos-park-brawley-westside-neighborhood-construction",
+          "title": "At cusp of Atlanta's biggest park, fresh housing comes to market",
+          "url": "https://atlanta.urbanize.city/post/parc-terrace-atl-biggest-park-fresh-housing-for-sale-images",
           "source": "Urbanize Atlanta",
           "topic": "Atlanta",
-          "note": "Killer Mike is backing a for-sale condo project planned for a Westside neighborhood.",
-          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/The%20Park%20at%20Brawley%202.png?itok=hArhNNbx",
+          "note": "A new section of the West Highlands housing development near Atlanta's largest park is coming to market.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/smallest%20Brock%20Built%20Parc%20Terrace%20at%20West%20Highlands%201600%20Johnson%20Road.jpg.png?itok=xDoEhys4",
           "video": null
         },
         {
-          "title": "Kyle Waide calls his new job a ‘once-in-a-lifetime opportunity to unlock the potential of downtown’",
-          "url": "https://saportareport.com/kyle-waide-calls-his-new-job-a-once-in-a-lifetime-opportunity-to-unlock-the-potential-of-downtown/columnists/mariasmetro/maria_saporta/",
-          "source": "SaportaReport",
+          "title": "South DeKalb Mall redevelopment finally set in motion. Any requests?",
+          "url": "https://atlanta.urbanize.city/post/south-dekalb-mall-redevelopment-finally-set-motion-any-requests",
+          "source": "Urbanize Atlanta",
           "topic": "Atlanta",
-          "note": "Kyle Waide, in his first week leading Downtown Atlanta Inc., calls the job a chance to unlock downtown's potential.",
-          "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/featured-photo-scaled.jpeg?fit=1024%2C789&ssl=1",
+          "note": "DeKalb County has set the South DeKalb Mall redevelopment in motion, a possible turnaround for an ailing metro property.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2022-02/Gallery%20at%20South%20DeKalb%20Mall%20Mason%20Asset.jpg?itok=DPdO9VAr",
           "video": null
         },
         {
-          "title": "Developer: Corner remake near Pullman Yards 'progressing on schedule'",
-          "url": "https://atlanta.urbanize.city/post/kirkwood-developer-corner-pullman-yards-progress-update",
-          "source": "Urbanize Atlanta",
+          "title": "Virginia-Highland master plans open house set for Dec. 10",
+          "url": "https://roughdraftatlanta.com/2026/12/08/virginia-highland-master-plan-open-house/",
+          "source": "Rough Draft Atlanta",
           "topic": "Atlanta",
-          "note": "Developers say the mixed-use remake of a Kirkwood corner near Pullman Yards is progressing on schedule a year after construction began.",
-          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/tentative%20206%20Rogers%20Street%20The%20Rogers.png?itok=CNpCZiuI",
+          "note": "Virginia-Highland holds an open house on Dec. 10 to gather input on two master plan efforts.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Virginia-Highland-signs--600x342.png",
           "video": null
         }
       ]
@@ -228,30 +219,30 @@
       "topic": "Architecture",
       "items": [
         {
-          "title": "AI in 2026: The Old BIM is Dead",
-          "url": "https://www.bimpure.com/blog/the-old-bim-is-dead",
-          "source": "BIM Pure blog",
-          "topic": "Architecture",
-          "note": "A BIM Pure guide summarizes this year's AI, BIM and AEC tech changes, arguing the old BIM is dead.",
-          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/b8f78a-8e35-d623-2d4b-07e7cbaadf2_revit-railings-properties.jpg",
-          "video": null
-        },
-        {
-          "title": "Graphisoft and the next chapter of BIM",
-          "url": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim/",
+          "title": "Buildots takes construction intelligence enterprise-wide",
+          "url": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide/",
           "source": "AEC Magazine",
           "topic": "Architecture",
-          "note": "Nemetschek is bringing its brands, including Graphisoft, together through shared AI, cloud and data technologies.",
+          "note": "Buildots expands its construction intelligence platform enterprise-wide, offering an AI-ready data backbone for benchmarking and schedule validation.",
           "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
           "video": null
         },
         {
-          "title": "AI is becoming business as usual. Is our risk management keeping up?",
-          "url": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up/",
+          "title": "MEP a-go-go: building services automation",
+          "url": "https://aecmag.com/mep/mep-a-go-go-building-services-automation/",
           "source": "AEC Magazine",
           "topic": "Architecture",
-          "note": "AEC Magazine asks whether contracts, governance and risk management are keeping pace as AI becomes routine in the industry.",
+          "note": "AEC Magazine examines the surge in building services automation driven by venture capital, autonomous agents and physics engines.",
           "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        },
+        {
+          "title": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily",
+          "url": "https://www.archdaily.com/1189886/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily",
+          "source": "ArchDaily",
+          "topic": "Architecture",
+          "note": "ArchDaily looks back at 2026 through its theme of an Architecture of Care, across 4,000 published projects.",
+          "image": "https://images.adsttc.com/media/images/6b16/7a2e/1c72/c96d/fef3/b420/newsletter/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily_13.jpg?1796635189",
           "video": null
         }
       ]
@@ -260,30 +251,30 @@
       "topic": "Science & Nature",
       "items": [
         {
-          "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+          "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
           "source": "NASA",
           "topic": "Science & Nature",
-          "note": "A new Roman image shows a large band of the Milky Way, including the heart of the galaxy and its central black hole.",
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip",
+          "note": "NASA's Roman telescope image of the Orion Nebula shows widespread star birth in crisp detail across the whole nebula.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
           "video": null
         },
         {
-          "title": "Ask AI the same question in another language and its energy use can soar",
-          "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
+          "title": "Nearly a billion people face water challenges — and not always from lack",
+          "url": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
           "source": "Science News",
           "topic": "Science & Nature",
-          "note": "Asking AI the same question in other languages can raise its energy use more than 100 times, and answers tended to be less accurate.",
-          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_LB_AI-languages_main.jpg?w=800",
+          "note": "A new global estimate suggests nearly a billion people face water challenges, and access alone does not explain them.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120426_AS_water-insecure_main.jpg?w=800",
           "video": null
         },
         {
-          "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-          "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+          "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+          "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
           "source": "Mongabay",
           "topic": "Science & Nature",
-          "note": "Law enforcement pressure has pushed the illegal jaguar trade in Latin America underground, making it more discreet and opportunistic, investigators say.",
-          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07193416/jaguar1-768x512.jpg",
+          "note": "Otters are returning in growing numbers to Seoul's waterways after habitat rehabilitation.",
+          "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
           "video": null
         }
       ]
@@ -298,30 +289,48 @@
           "topic": "Politics",
           "items": [
             {
-              "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-              "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+              "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
               "source": "NPR Politics",
               "topic": "Politics",
-              "note": "The White House confirmed plans to fund Trump's D.C. arch with $300 million from a TikTok child privacy settlement, and critics call the plan illegal.",
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7960x5307+0+0/resize/7960x5307!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fbe%2Fda6d34584554b4b8f3778382c84f%2Fgettyimages-2300894767.jpg",
+              "note": "",
+              "image": "https://www.npr.org/2026/12/08/g-s1-158048/undefined",
               "video": null
             },
             {
-              "title": "Trump’s Golf Course Could Get A BAAJA Bailout",
-              "url": "https://www.levernews.com/trump-wields-baaja-in-d-c-golf-course-fight/",
-              "source": "The Lever",
+              "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+              "source": "NPR Politics",
               "topic": "Politics",
-              "note": "Administration lawyers are arguing that new permitting legislation makes environmental challenges to Trump's D.C. golf course moot, per The Lever.",
-              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--2-.png",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
               "video": null
             },
             {
-              "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
-              "url": "https://www.dropsitenews.com/p/yemen-hodeidah-ports-saudi-coalition-strikes-food-fuel",
-              "source": "Drop Site News",
+              "title": "Rep. Don Beyer on Trump administration's plan to use TikTok settlement for D.C. arch",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/rep-don-beyer-on-trump-administrations-plan-to-use-tiktok-settlement-for-d-c-arch",
+              "source": "NPR Politics",
               "topic": "Politics",
-              "note": "Drop Site News reports Saudi-led coalition airstrikes on Yemen's Hodeidah, Ras Isa and Saleef ports, which handle food and fuel for millions.",
-              "image": "https://substackcdn.com/image/fetch/$s_!I6Cf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F20a7fc17-35b9-47d6-951f-bdc13f0cc62f_6016x4010.jpeg",
+              "note": "",
+              "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+              "video": null
+            },
+            {
+              "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4839x3226+0+0/resize/4839x3226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Fb0%2F7224feff4839b02fccf7ecd41571%2Fap26307828749491.jpg",
+              "video": null
+            },
+            {
+              "title": "Trump celebrates Kennedy Center Honors that was moved across town",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6127x4085+0+0/resize/6127x4085!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2Fbf%2F3f23848b4711b7766e40f0d163c7%2Fap26342022811675.jpg",
               "video": null
             },
             {
@@ -329,26 +338,26 @@
               "url": "https://www.dropsitenews.com/p/germany-moves-to-deport-journalist",
               "source": "Drop Site News",
               "topic": "Politics",
-              "note": "Germany intends to deport journalist Ignacio Rosaslanda over his association with the pro-Palestinian scene, raising press freedom questions.",
+              "note": "",
               "image": "https://substackcdn.com/image/fetch/$s_!f9b9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63ab77ca-10da-43b7-bb34-8164d6be8f56_8192x5464.jpeg",
               "video": null
             },
             {
-              "title": "Democrats’ Billionaire Afterparty Cost At Least $2.5 Million",
-              "url": "https://www.levernews.com/majority-democrats-fec-filings/",
-              "source": "The Lever",
+              "title": "How AOC's rise could offer a roadmap for a new generation of political outsiders",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
+              "source": "NPR Politics",
               "topic": "Politics",
-              "note": "New FEC filings show the Majority Democrats' What's Next summit cost at least $2.5 million, a look at party fundraising spending from The Lever.",
-              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-Whats-Next-Conference-Majority-Dems.png",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6557x4371+0+0/resize/6557x4371!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F50%2F655835b24c6e8f292755180c8907%2Fgettyimages-2305111214.jpg",
               "video": null
             },
             {
-              "title": "What the New JFK Files Reveal, According to a Leading Investigator",
-              "url": "https://www.levernews.com/cia-jfk-oswald-jefferson-morley/",
-              "source": "The Lever",
+              "title": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz",
+              "url": "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz",
+              "source": "Drop Site News",
               "topic": "Politics",
-              "note": "Jefferson Morley explains what the new JFK files reveal about what the CIA knew about Oswald, from The Lever.",
-              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/TheLeverNews-What-the-New-JFK-Files-Reveal-According-to-a-Leading-Investigator-1.png",
+              "note": "",
+              "image": "https://substackcdn.com/image/fetch/$s_!nVRr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd847918-8fed-4a72-981d-8b516fbeacbf_4500x3000.jpeg",
               "video": null
             }
           ]
@@ -357,21 +366,39 @@
           "topic": "World",
           "items": [
             {
-              "title": "A Supreme Court case tests the limits of a state's power over voter registration",
-              "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-              "source": "NPR News",
+              "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
               "topic": "World",
-              "note": "The Supreme Court will test limits on state power over voter rolls, including mass purges and citizenship documents for voter registration in Arizona.",
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4839x3226+0+0/resize/4839x3226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2Fb0%2F7224feff4839b02fccf7ecd41571%2Fap26307828749491.jpg",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
               "video": null
             },
             {
-              "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-              "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+              "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg",
+              "video": null
+            },
+            {
+              "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
               "source": "NPR News",
               "topic": "World",
-              "note": "Alexandria Ocasio-Cortez says she will run for U.S. Senate in 2028 to succeed Chuck Schumer, who is ending his Senate term.",
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/7515x5010!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2F60%2F03c3684a48d3800097de3a13b6dd%2Fap26341686091986.jpg",
+              "video": null
+            },
+            {
+              "title": "A far-right party will lead a German state for the first time since the Nazi era",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6365x4243+0+0/resize/6365x4243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2Fb3%2Fb9e5198a41f4b0f5ed254e593ca5%2Fap26341473771940.jpg",
               "video": null
             },
             {
@@ -379,71 +406,35 @@
               "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
               "source": "NPR News",
               "topic": "World",
-              "note": "The far-right Alternative for Germany's Ulrich Siegmund won the governorship of Saxony-Anhalt, the first far-right leader of a German state since World War II.",
+              "note": "",
               "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6365x4243+0+0/resize/6365x4243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2Fb3%2Fb9e5198a41f4b0f5ed254e593ca5%2Fap26341473771940.jpg",
               "video": null
             },
             {
-              "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-              "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+              "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
               "source": "NPR World",
               "topic": "World",
-              "note": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu in Israel.",
-              "image": "https://www.npr.org/2026/12/07/g-s1-157811/undefined",
+              "note": "",
+              "image": "https://www.npr.org/2026/12/08/g-s1-158048/undefined",
               "video": null
             },
             {
-              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "topic": "World",
-              "note": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down after the 11 December budget deadline.",
-              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-              "video": null
-            },
-            {
-              "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-              "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "topic": "World",
-              "note": "A Kenyan court declared a $2.5 billion US health deal unconstitutional, finding the government breached public participation and data protection rules.",
-              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
-              "video": null
-            },
-            {
-              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "topic": "World",
-              "note": "Nvidia's general counsel told Congress the company made a non-public agreement with China when acquiring an Israeli firm.",
-              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-              "video": null
-            },
-            {
-              "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-              "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "topic": "World",
-              "note": "Charges against teen suspects in the NYC subway killing of chef Liang Jie Cai were upgraded to murder.",
-              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-              "video": null
-            },
-            {
-              "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-              "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC World",
-              "topic": "World",
-              "note": "Woolworths and Australia Post were hit by suspected cyber-attacks, with data of more than five million people compromised in a separate attack.",
-              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
-              "video": null
-            },
-            {
-              "title": "Inside one company's plans to mass-produce nuclear power",
-              "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+              "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+              "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
               "source": "NPR News",
               "topic": "World",
-              "note": "Austin-based Aalo Atomics plans to mass-produce small nuclear plants within years, a development in energy infrastructure.",
-              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3001+0+0/resize/4500x3001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F57%2Fb7f9a2424f228a826d4fcd0bb8ca%2Faalo-atomics-34.JPG",
+              "note": "",
+              "image": "https://www.npr.org/2026/12/08/g-s1-158048/undefined",
+              "video": null
+            },
+            {
+              "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+              "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
               "video": null
             }
           ]
@@ -458,11 +449,20 @@
           "topic": "Tech & AI",
           "items": [
             {
+              "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+              "url": "https://www.anthropic.com/news/ipo-close",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic announced the closing of its initial public offering, including full exercise of the underwriters' option. Relevant to your interest in Anthropic's business and direction.",
+              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+              "video": null
+            },
+            {
               "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
               "url": "https://www.anthropic.com/news/joint-statement-cryptography",
               "source": "Anthropic news",
               "topic": "Tech & AI",
-              "note": "Anthropic and OpenAI published a joint statement on recent cryptography advances, including weaknesses their researchers found while testing unreleased models, and support for moving quickly to post-quantum standards.",
+              "note": "Anthropic and OpenAI published a joint statement on cryptography weaknesses found while testing unreleased models, and on supporting a move to post-quantum standards.",
               "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
               "video": null
             },
@@ -471,62 +471,8 @@
               "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
               "source": "Anthropic news",
               "topic": "Tech & AI",
-              "note": "Anthropic's joint statement on the transition to post-quantum cryptography, relevant to anyone tracking how AI labs and standards bodies handle security.",
+              "note": "Anthropic published a joint statement on the transition to post-quantum cryptography, a standards shift that affects software security broadly.",
               "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-              "video": null
-            },
-            {
-              "title": "HashiCorp Has Been Breached",
-              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-              "source": "Hacker News front page",
-              "topic": "Tech & AI",
-              "note": "HashiCorp reports a breach of its CI systems, a security update that matters for anyone running HashiCorp tooling in their build pipelines.",
-              "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-              "video": null
-            },
-            {
-              "title": "A web app for running live transcription through Cohere Transcribe 2",
-              "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-              "source": "Simon Willison",
-              "topic": "Tech & AI",
-              "note": "A web app built with Claude for live transcription through Cohere's new Transcribe 2 models, both released under Apache 2.0. A practical example of building personal tools with Claude.",
-              "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
-              "video": null
-            },
-            {
-              "title": "RinDig/icm-architect",
-              "url": "https://github.com/RinDig/icm-architect",
-              "source": "GitHub trending (daily)",
-              "topic": "Tech & AI",
-              "note": "An agent skill that turns a process or folder structure into an ICM workspace, offered as a way to design agent architecture. Relevant to your interest in building tools with Claude.",
-              "image": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
-              "video": null
-            },
-            {
-              "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-              "url": "https://simonwillison.net/2026/Dec/7/llm/",
-              "source": "Simon Willison",
-              "topic": "Tech & AI",
-              "note": "Simon Willison's video on the LLM CLI tool with reasoning and OpenAI endpoints, part of the Datasette advent series. Useful if you build personal tools around LLM workflows.",
-              "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
-              "video": null
-            },
-            {
-              "title": "Anthropic prices initial public offering",
-              "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-              "source": "Anthropic news",
-              "topic": "Tech & AI",
-              "note": "Anthropic has priced its initial public offering, a major company milestone for the AI company you follow closely.",
-              "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-              "video": null
-            },
-            {
-              "title": "Nvidia legal chief distances himself from customer vetting over smuggling",
-              "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
-              "source": "Hacker News front page",
-              "topic": "Tech & AI",
-              "note": "Nvidia's legal chief distances the company from customer vetting over chip smuggling, a story on AI hardware supply and export enforcement.",
-              "image": null,
               "video": null
             }
           ]
@@ -541,57 +487,21 @@
           "topic": "Sports",
           "items": [
             {
-              "title": "Brock Purdy's Four-Touchdown Return Powers 49ers Past Giants; Takeaways from #SFvsNYG",
-              "url": "https://www.49ers.com/news/brock-purdy-s-4-touchdown-return-powers-49ers-past-giants-takeaways-from-sfvsnyg",
-              "source": "49ers.com",
-              "topic": "Sports",
-              "note": "Brock Purdy threw four touchdowns in the 49ers' 33-23 win over the Giants, a result that keeps San Francisco rolling.",
-              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/xbpa8gyjrc8xc0kwg44m.png",
-              "video": null
-            },
-            {
-              "title": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
-              "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
-              "source": "San Francisco 49ers",
-              "topic": "Sports",
-              "note": "49ers C.J. West will miss three to four weeks with an MCL injury, according to coach Kyle Shanahan.",
-              "image": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
-              "video": null
-            },
-            {
-              "title": "Rockets face the Suns on 5-game win streak",
-              "url": "http://www.espn.com/nba/preview?gameId=401937096",
-              "source": "Houston Rockets",
-              "topic": "Sports",
-              "note": "The Rockets, 17-5 and second in the West, face the Suns on a five-game win streak.",
-              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937096.png?templateId=espn.applewatch.awayhome.1",
-              "video": null
-            },
-            {
-              "title": "The untold origin story of the BMF title, told by the man who created it",
-              "url": "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it",
-              "source": "UFC (ESPN)",
-              "topic": "Sports",
-              "note": "The origin of the UFC BMF title, told by the man who created it, with Oliveira and Lopes tied to its history.",
-              "image": "https://a.espncdn.com/photo/2026/0302/r1622328_1296x729_16-9.jpg",
-              "video": null
-            },
-            {
               "title": "Ian Machado Garry secures his position in welterweight rankings",
               "url": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
               "source": "UFC (ESPN)",
               "topic": "Sports",
-              "note": "Ian Machado Garry secured his position in the UFC welterweight rankings, a look at where the division stands.",
+              "note": "",
               "image": "https://a.espncdn.com/photo/2026/1207/r1757002_608x342_16-9.jpg",
               "video": null
             },
             {
-              "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
-              "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-              "source": "UFC (ESPN)",
+              "title": "The NBA impact if Chris Paul had joined the Lakers, 15 years later",
+              "url": "https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant",
+              "source": "Houston Rockets",
               "topic": "Sports",
-              "note": "A tracker of sports betting suspensions, arrests and bans since PASPA was repealed, relevant to the league scandals around your teams.",
-              "image": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1207/nba_cp3_lakers_alternate_history_cr_16x9_608x342.jpg",
               "video": null
             },
             {
@@ -599,17 +509,53 @@
               "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
               "source": "San Francisco 49ers",
               "topic": "Sports",
-              "note": "Projected 2027 NFL draft order through Week 13 shows Dolphins, Chargers and Titans fighting for the No. 1 pick.",
+              "note": "",
               "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
               "video": null
             },
             {
-              "title": "Best fits for top remaining MLB free agents",
-              "url": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
-              "source": "Atlanta Braves",
+              "title": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+              "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
+              "source": "San Francisco 49ers",
               "topic": "Sports",
-              "note": "Six top remaining MLB free agents are assessed for best fits, a useful read for Braves offseason planning.",
-              "image": "https://a.espncdn.com/photo/2026/1207/r1756948_608x342_16-9.jpg",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1208/r1757146_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
+              "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
+              "video": null
+            },
+            {
+              "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
+              "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+              "source": "San Francisco 49ers",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://a.espncdn.com/photo/2026/1207/r1756738_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "After Further Review: Shanahan Talks Injury Updates, Purdy's Return, and More",
+              "url": "https://www.49ers.com/news/after-further-review-shanahan-talks-injury-updates-purdy-s-return-and-more",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/pk1iggiawgebj8cvu6ds.png",
+              "video": null
+            },
+            {
+              "title": "What the 49ers and Giants Had to Say After Week 13",
+              "url": "https://www.49ers.com/news/what-the-49ers-and-giants-had-to-say-after-week-13",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/wnvwbkrgy8fww6siqmru.png",
               "video": null
             }
           ]
@@ -624,12 +570,12 @@
           "topic": "Atlanta",
           "items": [
             {
-              "title": "Atlanta City Council passes surveillance oversight ordinance",
-              "url": "https://roughdraftatlanta.com/2026/12/07/atlanta-council-passes-surveillance-ordinance/",
+              "title": "Virginia-Highland master plans open house set for Dec. 10",
+              "url": "https://roughdraftatlanta.com/2026/12/08/virginia-highland-master-plan-open-house/",
               "source": "Rough Draft Atlanta",
               "topic": "Atlanta",
-              "note": "Atlanta City Council unanimously passed ordinance 26-O-1401 setting standards and oversight for city use of surveillance technology.",
-              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Flock-safety-camera-WSB-TV-600x337.png",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Virginia-Highland-signs--600x342.png",
               "video": null
             },
             {
@@ -637,53 +583,26 @@
               "url": "https://roughdraftatlanta.com/2026/12/08/parents-challenge-washington-youth-laws/",
               "source": "Rough Draft Atlanta",
               "topic": "Atlanta",
-              "note": "The Supreme Court heard arguments on whether parents can challenge a Washington law protecting LGBTQ youth, a case with wide implications.",
+              "note": "",
               "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/20260113_outside_US_Supreme_Court_building_following_oral_arguments_insert_c_Washington_Blade_by_Michael_Key-600x400.jpg",
               "video": null
             },
             {
-              "title": "Killer Mike-backed condo stack bound for Westside neighborhood",
-              "url": "https://atlanta.urbanize.city/post/killer-mike-condos-park-brawley-westside-neighborhood-construction",
-              "source": "Urbanize Atlanta",
-              "topic": "Atlanta",
-              "note": "Killer Mike is backing a for-sale condo project on the Westside, adding housing supply to a neighborhood in transition.",
-              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/The%20Park%20at%20Brawley%202.png?itok=hArhNNbx",
-              "video": null
-            },
-            {
-              "title": "At cusp of Atlanta's biggest park, fresh housing comes to market",
-              "url": "https://atlanta.urbanize.city/post/parc-terrace-atl-biggest-park-fresh-housing-for-sale-images",
-              "source": "Urbanize Atlanta",
-              "topic": "Atlanta",
-              "note": "Fresh housing comes to market in the next section of West Highlands, near Atlanta's largest greenspace, a collaboration between developers.",
-              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/smallest%20Brock%20Built%20Parc%20Terrace%20at%20West%20Highlands%201600%20Johnson%20Road.jpg.png?itok=xDoEhys4",
-              "video": null
-            },
-            {
-              "title": "Developer: Corner remake near Pullman Yards 'progressing on schedule'",
-              "url": "https://atlanta.urbanize.city/post/kirkwood-developer-corner-pullman-yards-progress-update",
-              "source": "Urbanize Atlanta",
-              "topic": "Atlanta",
-              "note": "A mixed-use project remaking a city block in Kirkwood is progressing on schedule, per developers, near Pullman Yards.",
-              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/tentative%20206%20Rogers%20Street%20The%20Rogers.png?itok=CNpCZiuI",
-              "video": null
-            },
-            {
-              "title": "Virginia-Highland master plans open house set for Dec. 10",
-              "url": "https://roughdraftatlanta.com/2026/12/08/virginia-highland-master-plan-open-house/",
+              "title": "🚨 Surveillance ordinance passes",
+              "url": "https://roughdraftatlanta.com/2026/12/08/surveillance-ordinance-passes/",
               "source": "Rough Draft Atlanta",
               "topic": "Atlanta",
-              "note": "Virginia-Highland holds a community open house on Dec. 10 to get input on two master plan efforts.",
-              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Virginia-Highland-signs--600x342.png",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/05/Red_Website-Daily-Newsletter-Image_800x600_Updated-May-2026-600x450.png?crop=1",
               "video": null
             },
             {
-              "title": "Kyle Waide calls his new job a ‘once-in-a-lifetime opportunity to unlock the potential of downtown’",
-              "url": "https://saportareport.com/kyle-waide-calls-his-new-job-a-once-in-a-lifetime-opportunity-to-unlock-the-potential-of-downtown/columnists/mariasmetro/maria_saporta/",
+              "title": "HOPE Global Forums brings financial empowerment and economic opportunity into focus in Atlanta",
+              "url": "https://saportareport.com/hope-global-forums-brings-financial-empowerment-and-economic-opportunity-into-focus-in-atlanta/columnists/gabi-hart/gabriella-hart/",
               "source": "SaportaReport",
               "topic": "Atlanta",
-              "note": "Kyle Waide, the new Downtown Atlanta Inc. CEO, lays out his vision for downtown after merging CAP and the Atlanta Downtown Improvement District.",
-              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/featured-photo-scaled.jpeg?fit=1024%2C789&ssl=1",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/image-2.jpeg?fit=1024%2C496&ssl=1",
               "video": null
             },
             {
@@ -691,8 +610,35 @@
               "url": "https://saportareport.com/democrats-grapple-with-problems-they-used-to-wish-they-had/columnists/tom/",
               "source": "SaportaReport",
               "topic": "Atlanta",
-              "note": "Georgia Democrats face internal problems, including threats to their House majority and state officials taking heat.",
+              "note": "",
               "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/pickawinner.png?fit=1024%2C576&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Community outpouring helps defray Giving Grace storage heist, mystery deepens about theft",
+              "url": "https://roughdraftatlanta.com/2026/12/07/dunwoody-giving-grace-heist-recovery/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/11/Giving-Grace-600x388.jpg",
+              "video": null
+            },
+            {
+              "title": "The Statue",
+              "url": "https://saportareport.com/the-statue/media/stories-of-atlanta/lancerussell/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/216-Lifting-the-Veil.jpg?fit=1024%2C576&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Holiday Giving: Five Ways to Make Your Giving Go Further",
+              "url": "https://saportareport.com/holiday-giving-five-ways-to-make-your-giving-go-further/thought-leadership/commitment-to-community-atl/bank-of-america/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/GettyImages-1278552863-scaled.jpg?fit=1024%2C682&ssl=1",
               "video": null
             }
           ]
@@ -701,48 +647,30 @@
           "topic": "Architecture",
           "items": [
             {
-              "title": "AI in 2026: The Old BIM is Dead",
-              "url": "https://www.bimpure.com/blog/the-old-bim-is-dead",
-              "source": "BIM Pure blog",
-              "topic": "Architecture",
-              "note": "A BIM Pure guide to where AI and BIM stand after 2026, a concise summary aimed at architects who missed the year's developments.",
-              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/b8f78a-8e35-d623-2d4b-07e7cbaadf2_revit-railings-properties.jpg",
-              "video": null
-            },
-            {
-              "title": "The next generation of Revit is not Revit",
-              "url": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit/",
-              "source": "AEC Magazine",
-              "topic": "Architecture",
-              "note": "Snaptrude set out to build a cloud-native Revit alternative but AI pushed it in a different direction, relevant to the future of BIM tools.",
-              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
-              "video": null
-            },
-            {
-              "title": "Graphisoft and the next chapter of BIM",
-              "url": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim/",
-              "source": "AEC Magazine",
-              "topic": "Architecture",
-              "note": "Graphisoft's parent Nemetschek is unifying its brands through shared AI, cloud and data technologies, a shift in BIM software.",
-              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
-              "video": null
-            },
-            {
-              "title": "AI is becoming business as usual. Is our risk management keeping up?",
-              "url": "https://aecmag.com/ai/ai-is-becoming-business-as-usual-is-our-risk-management-keeping-up/",
-              "source": "AEC Magazine",
-              "topic": "Architecture",
-              "note": "AEC Magazine asks whether contracts, governance and risk management are keeping pace as AI becomes routine in the industry.",
-              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
-              "video": null
-            },
-            {
               "title": "Buildots takes construction intelligence enterprise-wide",
               "url": "https://aecmag.com/construction/buildots-takes-construction-intelligence-enterprise-wide/",
               "source": "AEC Magazine",
               "topic": "Architecture",
-              "note": "Buildots launches an enterprise-wide construction intelligence platform with an AI-ready data backbone for schedule validation.",
+              "note": "",
               "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily",
+              "url": "https://www.archdaily.com/1189886/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b16/7a2e/1c72/c96d/fef3/b420/newsletter/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily_13.jpg?1796635189",
+              "video": null
+            },
+            {
+              "title": "Floating Futures: 5 Projects Turning Waterways into Civic Platforms",
+              "url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/newsletter/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg?1795891430",
               "video": null
             },
             {
@@ -750,7 +678,25 @@
               "url": "https://aecmag.com/construction/dalux-summit-2026-building-on-independence/",
               "source": "AEC Magazine",
               "topic": "Architecture",
-              "note": "Dalux positions itself as a European alternative to US construction clouds, a note on the software market in AEC.",
+              "note": "",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Cityweft: from city models to geospatial infrastructure",
+              "url": "https://aecmag.com/geospatial/cityweft-from-city-models-to-geospatial-infrastructure/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "MEP a-go-go: building services automation",
+              "url": "https://aecmag.com/mep/mep-a-go-go-building-services-automation/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "",
               "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
               "video": null
             },
@@ -759,17 +705,17 @@
               "url": "https://www.archdaily.com/1189561/metro-tunnel-rshp-plus-hassell-plus-ww-plus-p-architects",
               "source": "ArchDaily",
               "topic": "Architecture",
-              "note": "Melbourne's Metro Tunnel opened five new underground stations, including the first connection between the city's train lines.",
+              "note": "",
               "image": "https://images.adsttc.com/media/images/6b0e/ff85/e442/ec01/8a49/a4b8/newsletter/metro-tunnel-hassell-plus-ww-plus-p-architects-plus-rshp_23.jpg?1796145047",
               "video": null
             },
             {
-              "title": "Floating Futures: 5 Projects Turning Waterways into Civic Platforms",
-              "url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms",
+              "title": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism",
+              "url": "https://www.archdaily.com/1189950/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism",
               "source": "ArchDaily",
               "topic": "Architecture",
-              "note": "Five projects turn waterways into civic platforms, from Seoul's Cheongye stream to Singapore's overflows, a relevant urban design read.",
-              "image": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/newsletter/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg?1795891430",
+              "note": "",
+              "image": "https://images.adsttc.com/media/images/6b17/cb78/205a/8d71/0ca2/10b9/newsletter/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism_5.jpg?1796721569",
               "video": null
             }
           ]
@@ -784,66 +730,12 @@
           "topic": "Science & Nature",
           "items": [
             {
-              "title": "NASA’s Roman Space Telescope First Images Revealed",
-              "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-              "source": "NASA",
-              "topic": "Science & Nature",
-              "note": "NASA released the first images from the Nancy Grace Roman Space Telescope, including a billion-pixel view of the Carina Nebula.",
-              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
-              "video": null
-            },
-            {
-              "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-              "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-              "source": "NASA",
-              "topic": "Science & Nature",
-              "note": "Seven new views from the Roman telescope show rapid high-resolution surveys and technology aimed at imaging planets outside the solar system.",
-              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
-              "video": null
-            },
-            {
-              "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-              "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-              "source": "NASA",
-              "topic": "Science & Nature",
-              "note": "Roman's new mosaic shows a large chunk of the Milky Way's band, including the galaxy's home of a monster black hole.",
-              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&h=1536&fit=clip",
-              "video": null
-            },
-            {
-              "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
-              "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/",
+              "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
+              "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
               "source": "Mongabay",
               "topic": "Science & Nature",
-              "note": "Strong law enforcement has pushed the illegal jaguar trade in Latin America underground, according to Wildlife Justice Commission investigations.",
-              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07193416/jaguar1-768x512.jpg",
-              "video": null
-            },
-            {
-              "title": "Ask AI the same question in another language and its energy use can soar",
-              "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
-              "source": "Science News",
-              "topic": "Science & Nature",
-              "note": "In some languages AI used over 100 times as much energy as in English and gave more wrong answers, a finding on AI's resource costs.",
-              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120226_LB_AI-languages_main.jpg?w=800",
-              "video": null
-            },
-            {
-              "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
-              "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
-              "source": "Mongabay",
-              "topic": "Science & Nature",
-              "note": "Otters are returning to Seoul in growing numbers after habitat rehabilitation along Seongnae Creek.",
-              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
-              "video": null
-            },
-            {
-              "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
-              "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
-              "source": "Mongabay",
-              "topic": "Science & Nature",
-              "note": "West Africa's vulture declines are raising public health and ecological concerns, with butchers' waste once feeding flocks.",
-              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07145803/Image_3-768x512.jpeg",
+              "note": "",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07102921/Foto-Drone_WALHI-Sultra_Penambangan-Nikel-di-Kabaena-1-768x512.jpg",
               "video": null
             },
             {
@@ -851,8 +743,62 @@
               "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/",
               "source": "Mongabay",
               "topic": "Science & Nature",
-              "note": "Kenyan conservancy Ol Pejeta named an interim head after its CEO was arrested on suspicion of poaching and trophy possession.",
+              "note": "",
               "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08082401/51975545832_54de54b80c_k-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+              "video": null
+            },
+            {
+              "title": "Mongabay’s Amazon microplastics series wins UN correspondents’ silver award",
+              "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/07/17154508/AP23279763823430-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Public health and ecological concerns rise as West Africa’s vultures fall",
+              "url": "https://news.mongabay.com/2026/12/flying-blind-public-health-and-ecological-concerns-rise-as-west-africas-vultures-fall/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07145803/Image_3-768x512.jpeg",
+              "video": null
+            },
+            {
+              "title": "How Mongabay became more than I imagined",
+              "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/08042630/mongabay-staff-2026-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
+              "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07112733/otters_seoul_2-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "NASA’s Roman Space Telescope First Images Revealed",
+              "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
               "video": null
             }
           ]
@@ -929,39 +875,39 @@
   ],
   "source_errors": [],
   "usage": {
-    "input_tokens": 64881,
-    "output_tokens": 9835
+    "input_tokens": 58263,
+    "output_tokens": 6932
   },
   "videos": [
     {
       "group": "News & Politics",
       "items": [
         {
-          "title": "Sam Altman Says SINGULARITY IS HERE But Will Be Fine",
-          "url": "https://www.youtube.com/watch?v=CHAWvrTI7W4",
+          "title": "BREAKING: AOC RUNS FOR NY SENATE, 2028 LEFT LANE WIDE OPEN",
+          "url": "https://www.youtube.com/watch?v=2A5qjOTTrfQ",
           "source": "Breaking Points",
           "topic": "News & Politics",
-          "note": "Krystal, Saagar and Max Tegmark discuss Sam Altman's claim that the AI singularity is here, with commentary from the hosts.",
-          "image": "https://i4.ytimg.com/vi/CHAWvrTI7W4/hqdefault.jpg",
-          "video": "CHAWvrTI7W4"
+          "note": "Hosts report that Alexandria Ocasio-Cortez is running for New York's Senate seat in 2028, a seat now held by Chuck Schumer.",
+          "image": "https://i3.ytimg.com/vi/2A5qjOTTrfQ/hqdefault.jpg",
+          "video": "2A5qjOTTrfQ"
         },
         {
-          "title": "REVEALED: Secret NSA Plan To PAUSE ALL AI Encryption Research",
-          "url": "https://www.youtube.com/watch?v=ZePfANV39h4",
-          "source": "Breaking Points",
-          "topic": "News & Politics",
-          "note": "Krystal, Saagar and Max Tegmark discuss a reported NSA plan to pause AI encryption research.",
-          "image": "https://i3.ytimg.com/vi/ZePfANV39h4/hqdefault.jpg",
-          "video": "ZePfANV39h4"
-        },
-        {
-          "title": "Schumer Says He's \"Going Out On Top\" With 30% Approval",
-          "url": "https://www.youtube.com/watch?v=JrHJLi_Oheo",
+          "title": "Stephen Crowder's Stupidity Stuns Podcast Host",
+          "url": "https://www.youtube.com/watch?v=iVv4VFmYDFs",
           "source": "The Majority Report",
           "topic": "News & Politics",
-          "note": "The Majority Report discusses Senator Schumer's remarks about his 30% approval rating and his plans.",
-          "image": "https://i3.ytimg.com/vi/JrHJLi_Oheo/hqdefault.jpg",
-          "video": "JrHJLi_Oheo"
+          "note": "Majority Report host discusses a recent exchange with Stephen Crowder, a podcast segment on the commentator's remarks.",
+          "image": "https://i2.ytimg.com/vi/iVv4VFmYDFs/hqdefault.jpg",
+          "video": "iVv4VFmYDFs"
+        },
+        {
+          "title": "Bulwark Tries To Rehabilitate Paul Ryan",
+          "url": "https://www.youtube.com/watch?v=fFJl685MYQw",
+          "source": "The Majority Report",
+          "topic": "News & Politics",
+          "note": "Majority Report segment critiques the Bulwark's efforts to rehabilitate former House Speaker Paul Ryan.",
+          "image": "https://i3.ytimg.com/vi/fFJl685MYQw/hqdefault.jpg",
+          "video": "fFJl685MYQw"
         }
       ]
     },
@@ -969,40 +915,40 @@
       "group": "Sports",
       "items": [
         {
-          "title": "Seahawks THUMP Cowboys, 36-10",
-          "url": "https://www.youtube.com/watch?v=d3O562qZ-B0",
+          "title": "Allen Breaks Down First Touchdown as a Niner, Win in New York",
+          "url": "https://www.youtube.com/watch?v=E86EOPE_N7o",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers wide receiver Keenan Allen discusses his first touchdown for the team, his reliability under pressure, and his connection with Brock Purdy after the Week 13 Giants win.",
+          "image": "https://i2.ytimg.com/vi/E86EOPE_N7o/hqdefault.jpg",
+          "video": "E86EOPE_N7o"
+        },
+        {
+          "title": "Week 13 Coverage: Packers-Saints, Chargers-Buccaneers, Lions-Falcons",
+          "url": "https://www.youtube.com/watch?v=aY7AfAjVIVU",
           "source": "The Athletic Football Show",
           "topic": "Sports",
-          "note": "The Athletic Football Show recaps the Seattle Seahawks' 36-10 Monday night win over the Dallas Cowboys.",
-          "image": "https://i1.ytimg.com/vi/d3O562qZ-B0/hqdefault.jpg",
-          "video": "d3O562qZ-B0"
+          "note": "The Athletic's Week 13 recap covers the Lions' Penei Sewell knee injury, the Packers, and other games from the weekend.",
+          "image": "https://i2.ytimg.com/vi/aY7AfAjVIVU/hqdefault.jpg",
+          "video": "aY7AfAjVIVU"
         },
         {
-          "title": "Go Inside the 49ers Locker Room Following Week 13 vs. Giants",
-          "url": "https://www.youtube.com/watch?v=xaQoBN7XEaM",
-          "source": "San Francisco 49ers",
-          "topic": "Sports",
-          "note": "49ers players and staff give an inside look at the locker room after the team's Week 13 win over the Giants.",
-          "image": "https://i1.ytimg.com/vi/xaQoBN7XEaM/hqdefault.jpg",
-          "video": "xaQoBN7XEaM"
-        },
-        {
-          "title": "Osa Odighizuwa Talks D-Line Brotherhood, Wrestling Roots & Gameday Fits | You’ve Got Mail",
-          "url": "https://www.youtube.com/watch?v=GAaYAWZut2A",
-          "source": "San Francisco 49ers",
-          "topic": "Sports",
-          "note": "49ers defensive lineman Osa Odighizuwa talks about his career game against Seattle, his roots, music, and gameday fashion.",
-          "image": "https://i4.ytimg.com/vi/GAaYAWZut2A/hqdefault.jpg",
-          "video": "GAaYAWZut2A"
-        },
-        {
-          "title": "Alex Pereira vs Israel Adesanya | FULL FIGHT",
-          "url": "https://www.youtube.com/watch?v=qUnUCbOswE8",
+          "title": "UFC 335 Countdown - Pereira vs Pavlovich",
+          "url": "https://www.youtube.com/watch?v=C1DAnT-LXtE",
           "source": "UFC",
           "topic": "Sports",
-          "note": "Full fight replay of Alex Pereira versus Israel Adesanya from UFC.",
-          "image": "https://i2.ytimg.com/vi/qUnUCbOswE8/hqdefault.jpg",
-          "video": "qUnUCbOswE8"
+          "note": "UFC 335 countdown previews the BMF title defense of Charles Oliveira against Diego Lopes and the heavyweight bout of Sergei Pavlovich and Alex Pereira.",
+          "image": "https://i4.ytimg.com/vi/C1DAnT-LXtE/hqdefault.jpg",
+          "video": "C1DAnT-LXtE"
+        },
+        {
+          "title": "BIG Wins for Bears + Browns, Bills SWEPT by Patriots, Purdy + Jefferson STAR in Wins",
+          "url": "https://www.youtube.com/watch?v=H2jP-J7kW9o",
+          "source": "The Athletic Football Show",
+          "topic": "Sports",
+          "note": "The Athletic's Week 13 review covers standout performances from Brock Purdy, Justin Jefferson, and the Bears, Browns, and Patriots results.",
+          "image": "https://i1.ytimg.com/vi/H2jP-J7kW9o/hqdefault.jpg",
+          "video": "H2jP-J7kW9o"
         }
       ]
     },
@@ -1010,22 +956,13 @@
       "group": "Architecture & Building",
       "items": [
         {
-          "title": "The Old BIM is Dead",
-          "url": "https://www.youtube.com/watch?v=R0tOMV2xvuQ",
-          "source": "BIM Pure",
-          "topic": "Architecture & Building",
-          "note": "BIM Pure recaps 2026 developments in AI, AEC tech, BIM and architecture, including AI agents in Revit and an MCP server.",
-          "image": "https://i3.ytimg.com/vi/R0tOMV2xvuQ/hqdefault.jpg",
-          "video": "R0tOMV2xvuQ"
-        },
-        {
-          "title": "I've Helped 20+ Construction Companies Implement AI - Here's how to build an AI Operating System",
-          "url": "https://www.youtube.com/watch?v=nsc2G7askrw",
+          "title": "How to Use AI for Electrical Takeoffs - Step by Step",
+          "url": "https://www.youtube.com/watch?v=HYNItPFbM0U",
           "source": "Tim Fairley (ConstructIQ)",
           "topic": "Architecture & Building",
-          "note": "Tim Fairley outlines a step-by-step roadmap for construction companies to implement AI, including building an AI operating system.",
-          "image": "https://i3.ytimg.com/vi/nsc2G7askrw/hqdefault.jpg",
-          "video": "nsc2G7askrw"
+          "note": "Step-by-step walkthrough of using Claude connected to zzTakeoff via MCP to run electrical quantity takeoffs from drawings.",
+          "image": "https://i1.ytimg.com/vi/HYNItPFbM0U/hqdefault.jpg",
+          "video": "HYNItPFbM0U"
         }
       ]
     },
@@ -1033,22 +970,22 @@
       "group": "Tech & Science",
       "items": [
         {
-          "title": "LIVE: Triggering Megalophobia 😳🪐 How the Universe Works | Science Channel",
-          "url": "https://www.youtube.com/watch?v=xyQ4lOZo4A4",
-          "source": "Science Channel",
+          "title": "Be Good for Nothing | Taoist Philosophy",
+          "url": "https://www.youtube.com/watch?v=CYXigyrz8mc",
+          "source": "Einzelgänger",
           "topic": "Tech & Science",
-          "note": "Science Channel explores the scale of cosmic phenomena such as neutron stars and Jupiter's storms.",
-          "image": "https://i1.ytimg.com/vi/xyQ4lOZo4A4/hqdefault.jpg",
-          "video": "xyQ4lOZo4A4"
+          "note": "Philosophical essay on Taoist ideas about whether being useful is necessary for a life to be good.",
+          "image": "https://i4.ytimg.com/vi/CYXigyrz8mc/hqdefault.jpg",
+          "video": "CYXigyrz8mc"
         },
         {
-          "title": "Boat Mysteriously EXPLODES in Taiwanese Harbor! | Strange Evidence | Science Channel",
-          "url": "https://www.youtube.com/watch?v=Ktr2ALWhkJg",
+          "title": "LIVE 🍁 Everything Autumn | How It's Made | Science Channel",
+          "url": "https://www.youtube.com/watch?v=rN-P5lCet9k",
           "source": "Science Channel",
           "topic": "Tech & Science",
-          "note": "Science Channel investigates a fishing boat that exploded in a Taiwanese harbor and whether it could be a disguised spy ship.",
-          "image": "https://i4.ytimg.com/vi/Ktr2ALWhkJg/hqdefault.jpg",
-          "video": "Ktr2ALWhkJg"
+          "note": "Science Channel compilation showing how autumn favorites like apple pies, maple syrup, and cast iron cookware are manufactured.",
+          "image": "https://i3.ytimg.com/vi/rN-P5lCet9k/hqdefault.jpg",
+          "video": "rN-P5lCet9k"
         }
       ]
     },
@@ -1056,13 +993,22 @@
       "group": "Make & Cook",
       "items": [
         {
-          "title": "3 Sauces Every Cook Should Master",
-          "url": "https://www.youtube.com/watch?v=lBpaubQtryE",
-          "source": "ThatDudeCanCook",
+          "title": "The Final Boss of Italian Cooking",
+          "url": "https://www.youtube.com/watch?v=XeBt_nfGCZ0",
+          "source": "Brian Lagerstrom",
           "topic": "Make & Cook",
-          "note": "ThatDudeCanCook shows three essential sauces every cook should master, with tool recommendations from the host.",
-          "image": "https://i1.ytimg.com/vi/lBpaubQtryE/hqdefault.jpg",
-          "video": "lBpaubQtryE"
+          "note": "Brian Lagerstrom shows how to make a rich three-meat Sunday gravy using restaurant techniques.",
+          "image": "https://i1.ytimg.com/vi/XeBt_nfGCZ0/hqdefault.jpg",
+          "video": "XeBt_nfGCZ0"
+        },
+        {
+          "title": "Forget Beef Wellington. Make THIS Instead!",
+          "url": "https://www.youtube.com/watch?v=nqcUyrwm8-4",
+          "source": "Sam the Cooking Guy",
+          "topic": "Make & Cook",
+          "note": "Sam the Cooking Guy makes a salmon Wellington as an alternative to the beef version, with step-by-step filling and pastry work.",
+          "image": "https://i3.ytimg.com/vi/nqcUyrwm8-4/hqdefault.jpg",
+          "video": "nqcUyrwm8-4"
         }
       ]
     }
