@@ -1,0 +1,1067 @@
+{
+  "masthead": "CMRLM",
+  "tagline": "The Daily Brief",
+  "edition": "Atlanta Edition",
+  "date_label": "Thursday, December 10, 2026",
+  "generated_at": "2026-12-10T11:14:26-05:00",
+  "model": "claude-sonnet-5-5",
+  "models": {
+    "front": "claude-sonnet-5-5",
+    "desk": "claude-haiku-5-5",
+    "videos": "claude-haiku-5-5"
+  },
+  "listen": "Good morning. This is The Daily Brief for Thursday, December 10. Our lead story comes from Science News. AI companies have found a weakness in encryption. Few details are public. Suspicion is aimed at elliptic curve cryptography. The article looks at what the finding could mean for internet security. Related to that, Anthropic and OpenAI have published a joint statement on recent advances in cryptography. It includes weaknesses their researchers separately found while testing unreleased models. Both companies support the government's call to move quickly to post-quantum standards. In Claude news, Claude Managed Agents now has permission policies for custom tools. Choose auto to have the server check each call. Choose always ask to approve each one yourself. In Atlanta, MARTA says its new railcars begin service and take paying customers next week. Officials call them the most technologically advanced in the country. Now the sections. In tech, a free local plugin called context mode keeps tool output out of your coding agent's context window. Also, Reuters reports the ShinyHunters hack of the FBI affected more than one hundred thousand people. In politics, the House passed a bill that would ban lawmakers from buying stocks. It would also apply to the president, vice president and Supreme Court members. Lawmakers face a Friday shutdown deadline, and the House and Senate have taken different approaches. In world news, Israel's parliament is expected to approve a new government led by Gadi Eisenkot. Vladimir Putin held his year-end news conference and claimed gains in Ukraine. U.S. inflation was three point seven percent in November. In sports, the 49ers promoted receiver Brandin Cooks to the active roster. Baseball's lockout is underway, with teams still facing work on the free agent market. And Dana White says he apologized to the Obamas over an insult from a UFC fighter. In Atlanta, the Essence Festival is moving from New Orleans to Atlanta in 2027. In architecture, Chaos acquired Finch and plans to add generative building design to Enscape in 2027. In science, NASA's Roman space telescope has released its first images. That is the brief. Have a good day.",
+  "lead": {
+    "title": "AI found a weakness in internet security. Here’s what that could mean",
+    "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+    "source": "Science News",
+    "topic": "Science & Nature",
+    "note": "Science News reports that AI companies have found a weakness in encryption. Few details are public so far, and suspicion is aimed at elliptic curve cryptography, one family of methods for protecting information online. The report is framed as a weakness in internet security, which is why it matters beyond the research community. For a reader who builds software tools, the practical point is that encryption sits underneath much of what those tools rely on. Because the details are limited, the full scope of the problem is not yet clear, and the article focuses on what the finding could mean. A separate item in today's brief, a joint statement from Anthropic and OpenAI, also covers recent advances in cryptography.",
+    "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_EC_ellipticcurve_main.jpg?w=800",
+    "video": null,
+    "headline": "AI Finds Weakness in Internet Encryption",
+    "decks": [
+      "AI companies found a weakness in encryption, Science News reports.",
+      "Few details are public; suspicion falls on elliptic curve cryptography.",
+      "The article asks what the finding could mean for internet security."
+    ]
+  },
+  "front": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic news",
+      "topic": "Tech & AI",
+      "note": "Anthropic and OpenAI published a joint statement on cryptography advances, including weaknesses found while testing unreleased models, and back a quick move to post-quantum standards.",
+      "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+      "video": null
+    },
+    {
+      "title": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+      "source": "Claude Platform release notes",
+      "topic": "Tech & AI",
+      "note": "Claude Managed Agents now support permission policies on custom tools: auto lets the server check each call, while always_ask has you approve each one.",
+      "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+      "video": null
+    },
+    {
+      "title": "At long last , cutting-edge new MARTA trains are days from debut",
+      "url": "https://atlanta.urbanize.city/post/new-marta-trains-fleet-set-to-debut-railcars",
+      "source": "Urbanize Atlanta",
+      "topic": "Atlanta",
+      "note": "MARTA's new railcars, described by officials as the most technologically advanced in the U.S., begin service and accept paying customers next week.",
+      "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-01/New%20MARTA%20Train%20CQ400%20train.jpg?itok=LEGD6y33",
+      "video": null
+    }
+  ],
+  "sections": [
+    {
+      "topic": "Tech & AI",
+      "items": [
+        {
+          "title": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "A free local plugin that keeps tool output out of a coding agent's context window, and it works with Claude Code.",
+          "image": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+          "video": null
+        },
+        {
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "source": "GitHub trending (daily)",
+          "topic": "Tech & AI",
+          "note": "An open source inference engine that spreads models across GPU, RAM and SSD so they can run on everyday Macs and PCs.",
+          "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+          "video": null
+        },
+        {
+          "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+          "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+          "source": "Hacker News front page",
+          "topic": "Tech & AI",
+          "note": "Reuters reports the ShinyHunters hack of the FBI affected more than 100,000 people, including judges and White House staff.",
+          "image": null,
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Politics",
+      "items": [
+        {
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "The House passed a bill barring lawmakers from buying stocks, and it would also cover the president, vice president and Supreme Court members.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8618x5746+0+0/resize/8618x5746!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F86%2Fd75944a34ac79f85df4bb263a5db%2Fap26323678599076.jpg",
+          "video": null
+        },
+        {
+          "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+          "source": "NPR Politics",
+          "topic": "Politics",
+          "note": "With a shutdown deadline near, the House passed a narrow stopgap while the Senate worked on a broader bill.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5849x3899+0+0/resize/5849x3899!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2F2c%2F9ed7f11c4203818db7e322354a0d%2Fgettyimages-2309053682.jpg",
+          "video": null
+        },
+        {
+          "title": "Trump Just Turned Your 401k Into His Donors’ Bailout",
+          "url": "https://www.levernews.com/trump-just-turned-your-401k-into-his-donors-bailout/",
+          "source": "The Lever",
+          "topic": "Politics",
+          "note": "The Lever reports that pension funds are pulling back from private equity and that retirement savings are a new source of cash for the industry.",
+          "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--12-.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "World",
+      "items": [
+        {
+          "title": "What to know about Israel's new government",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+          "source": "NPR World",
+          "topic": "World",
+          "note": "Israel's parliament is expected to vote on a new government led by Gadi Eisenkot, to be sworn in Thursday afternoon local time.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2514x1676+0+0/resize/2514x1676!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F29%2F1e3c97ca49239e576f627f41482f%2Fgettyimages-2308179905.jpg",
+          "video": null
+        },
+        {
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "In his year-end news conference, Putin claimed gains in Ukraine and said Russia has more battlefield nuclear weapons than NATO.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+          "video": null
+        },
+        {
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+          "source": "NPR News",
+          "topic": "World",
+          "note": "U.S. inflation was 3.7% in November, the Labor Department reported, even as gasoline prices fell.",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3872+0+0/resize/6000x3872!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fed%2F53b31a504f86ade15c43b48ef2af%2Fgettyimages-2304499362.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Sports",
+      "items": [
+        {
+          "title": "49ers Promote WR Cooks to Active Roster, Sign LB Eifler, and Other Moves",
+          "url": "https://www.49ers.com/news/49ers-promote-wr-cooks-to-active-roster-sign-lb-eifler-and-other-moves",
+          "source": "49ers.com",
+          "topic": "Sports",
+          "note": "The 49ers promoted wide receiver Brandin Cooks to the active roster and placed defensive lineman C.J. West on injured reserve.",
+          "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/vhbgnukgtj8jjnpua4cu.png",
+          "video": null
+        },
+        {
+          "title": "The biggest contender holes coming out of MLB's free agent frenzy",
+          "url": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
+          "source": "Atlanta Braves",
+          "topic": "Sports",
+          "note": "A look at which contenders still have work to do on the free agent and trade market as MLB's lockout begins.",
+          "image": "https://a.espncdn.com/photo/2026/1209/r1757764_608x342_16-9.jpg",
+          "video": null
+        },
+        {
+          "title": "UFC's Dana White says he apologized to Obamas for Josh Hokit insult",
+          "url": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
+          "source": "UFC (ESPN)",
+          "topic": "Sports",
+          "note": "Dana White says he called Barack Obama to apologize after UFC fighter Josh Hokit insulted Michelle Obama.",
+          "image": "https://a.espncdn.com/photo/2026/1208/r1757345_600x400_3-2.jpg",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Atlanta",
+      "items": [
+        {
+          "title": "Essence Festival moving from New Orleans to Atlanta in 2027",
+          "url": "https://roughdraftatlanta.com/2026/12/10/essence-festival-moving-atlanta/",
+          "source": "Rough Draft Atlanta",
+          "topic": "Atlanta",
+          "note": "The Essence Festival of Culture is moving from New Orleans to Atlanta in 2027, the festival announced Thursday.",
+          "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Essence-Festival-website-600x364.png",
+          "video": null
+        },
+        {
+          "title": "Pocket neighborhood pitched for block west of Midtown",
+          "url": "https://atlanta.urbanize.city/post/howell-station-pocket-neighborhood-pitched-corner-west-midtown",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "A pocket neighborhood of standalone homes is pitched for a block west of Midtown, relevant to anyone following small-scale residential design.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/full%20943%20Rice%20St%20NW%2C%20.jpg?itok=fsh-iHE1",
+          "video": null
+        },
+        {
+          "title": "Mayor unveils zoning rules to shape ATL growth, seeks public 2 cents",
+          "url": "https://atlanta.urbanize.city/post/atl-mayor-dickens-drafts-zoning-code-shape-growth-seeks-public-2-cents",
+          "source": "Urbanize Atlanta",
+          "topic": "Atlanta",
+          "note": "The mayor unveiled a revised tentative zoning plan to address Atlanta's growth and inequality, and is seeking public comment.",
+          "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Plan%20A%20zoning%20update.png?itok=bFNjpLOV",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Architecture",
+      "items": [
+        {
+          "title": "AI in 2026: The Old BIM is Dead",
+          "url": "https://www.bimpure.com/blog/the-old-bim-is-dead",
+          "source": "BIM Pure blog",
+          "topic": "Architecture",
+          "note": "BIM Pure's founder offers a concise summary of where AI, BIM and AEC tech stand after this year.",
+          "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/b8f78a-8e35-d623-2d4b-07e7cbaadf2_revit-railings-properties.jpg",
+          "video": null
+        },
+        {
+          "title": "Chaos acquires Finch to expand into AI-driven architectural design",
+          "url": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "Chaos acquired Finch and plans to bring generative building design into Enscape in 2027.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        },
+        {
+          "title": "The one-man geometry kernel",
+          "url": "https://aecmag.com/cad/the-one-man-geometry-kernel/",
+          "source": "AEC Magazine",
+          "topic": "Architecture",
+          "note": "John Bacus built an open-source, exact-surface geometry kernel for architecture called the Commonplace Kernel.",
+          "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+          "video": null
+        }
+      ]
+    },
+    {
+      "topic": "Science & Nature",
+      "items": [
+        {
+          "title": "See the first images from NASA’s Roman space telescope",
+          "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+          "source": "Science News",
+          "topic": "Science & Nature",
+          "note": "The first images from NASA's Roman space telescope show vast expanses in high detail, with searches planned for dark energy and exoplanets.",
+          "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+          "video": null
+        },
+        {
+          "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA opened media accreditation for the Artemis III short stack tanking test at Kennedy Space Center.",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048",
+          "video": null
+        },
+        {
+          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+          "source": "NASA",
+          "topic": "Science & Nature",
+          "note": "NASA upgraded its modeling system to forecast weather weeks and months ahead, using satellite observations and an atmosphere-ocean model.",
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&h=1080&fit=clip",
+          "video": null
+        }
+      ]
+    }
+  ],
+  "tabs": [
+    {
+      "id": "news",
+      "name": "News",
+      "sections": [
+        {
+          "topic": "Politics",
+          "items": [
+            {
+              "title": "Trump Just Turned Your 401k Into His Donors’ Bailout",
+              "url": "https://www.levernews.com/trump-just-turned-your-401k-into-his-donors-bailout/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports pension funds are pulling back from private equity and that Trump has given the industry a new source of cash from retirement savings.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--12-.jpg",
+              "video": null
+            },
+            {
+              "title": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
+              "url": "https://www.levernews.com/ai-industry-aipac-playbook-democrats/",
+              "source": "The Lever",
+              "topic": "Politics",
+              "note": "The Lever reports an AI super PAC funded by OpenAI's president and Andreessen Horowitz's founders put $700,000 into super PACs aligned with Democratic caucuses before the election.",
+              "image": "https://storage.ghost.io/c/6f/ad/6fad5a21-601b-4ea2-b70d-6b3c28cd62be/content/images/2026/12/HERO-Images--2--2.png",
+              "video": null
+            },
+            {
+              "title": "Democratic leadership surrenders on FISA; November temps exceed 2C; HIV deaths in Zambia spiked after USAID cuts",
+              "url": "https://www.dropsitenews.com/p/democrats-fisa-november-climate-record-hiv-zambia-usaid",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site Daily covers Democratic leadership's position on FISA, November temperatures above 2C, and HIV deaths in Zambia after USAID cuts.",
+              "image": "https://substackcdn.com/image/fetch/$s_!e3Rg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd3934523-8b03-4e78-9a76-8d1160226411_7610x5073.jpeg",
+              "video": null
+            },
+            {
+              "title": "UAE Paid Firm Led by Senior Democratic Operatives to Lobby on Sudan War",
+              "url": "https://www.dropsitenews.com/p/uae-thegroupdc-democrats-sudan-genocide",
+              "source": "Drop Site News",
+              "topic": "Politics",
+              "note": "Drop Site News reports former Democratic operatives represented the UAE government while lobbying lawmakers over Abu Dhabi's support for the RSF in Sudan.",
+              "image": "https://substackcdn.com/image/fetch/$s_!oVeb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd42d912c-f7f3-4d63-bb2c-325d0f9d2d1b_5616x3744.jpeg",
+              "video": null
+            },
+            {
+              "title": "House passes bill that would ban lawmakers from buying stocks",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "The House passed a bill that would bar lawmakers from buying stocks and also apply to the president, vice president, and Supreme Court justices.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8618x5746+0+0/resize/8618x5746!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F86%2Fd75944a34ac79f85df4bb263a5db%2Fap26323678599076.jpg",
+              "video": null
+            },
+            {
+              "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "Cybersecurity experts say hacks on U.S. water treatment facilities over the summer reached thousands of industrial devices in more than two dozen countries.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7915x5277+0+0/resize/7915x5277!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F2f%2F5abb5c984842a4a2ad4179676b56%2Fap26211784682407.jpg",
+              "video": null
+            },
+            {
+              "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+              "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+              "source": "NPR Politics",
+              "topic": "Politics",
+              "note": "The Supreme Court will weigh the administration's third-country deportation policy, and the U.S. has indicted a Chinese executive over alleged diversion of Nvidia tech.",
+              "image": "https://www.npr.org/2026/12/09/g-s1-158286/undefined",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "World",
+          "items": [
+            {
+              "title": "How Nvidia has tried to influence congressional regulation",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Nvidia CEO Jensen Huang testifies in a closed-door House intelligence committee hearing, following reporting on the company's lobbying on congressional regulation.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3c%2Fb0f006fb4b239c04d864cf280dc1%2Fgettyimages-2307483624.jpg",
+              "video": null
+            },
+            {
+              "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+              "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Senate and House Republicans have divergent plans to fund the government ahead of a Friday deadline, while Israel's parliament is set to approve a new government.",
+              "image": "https://www.npr.org/2026/12/10/g-s1-158611/undefined",
+              "video": null
+            },
+            {
+              "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+              "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "Putin, in his year-end news conference, claimed Russia has more battlefield nuclear weapons than NATO and that his forces are making gains in Ukraine.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+              "video": null
+            },
+            {
+              "title": "What to know about Israel's new government",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+              "source": "NPR World",
+              "topic": "World",
+              "note": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot, following October's elections.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2514x1676+0+0/resize/2514x1676!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F29%2F1e3c97ca49239e576f627f41482f%2Fgettyimages-2308179905.jpg",
+              "video": null
+            },
+            {
+              "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+              "source": "NPR News",
+              "topic": "World",
+              "note": "The Labor Department reports inflation stayed at 3.7% in November even as gasoline prices fell, with overall cost of living still rising.",
+              "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3872+0+0/resize/6000x3872!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fed%2F53b31a504f86ade15c43b48ef2af%2Fgettyimages-2304499362.jpg",
+              "video": null
+            },
+            {
+              "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "US officials confirm FBI Director Kash Patel made an unannounced visit to Russia, after a US plane sighting in Moscow sparked rumours.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg",
+              "video": null
+            },
+            {
+              "title": "Nigeria demands justice after citizen is shot dead by South African police",
+              "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Nigeria demands justice after a Nigerian citizen was shot dead by South African police amid rising xenophobic attacks on foreign nationals.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb94/live/29229900-f46a-11f1-8bf9-7390056e8750.jpg",
+              "video": null
+            },
+            {
+              "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "In his annual phone-in, Putin says conquest of eastern Ukraine is inevitable and vows to continue the war until victory.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
+              "video": null
+            },
+            {
+              "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+              "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC World",
+              "topic": "World",
+              "note": "Data of 1.7 million passengers was stolen in a hack at Singapore's Changi airport, and the airport warns passengers about scam calls and emails.",
+              "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Tech & AI",
+      "sections": [
+        {
+          "topic": "Tech & AI",
+          "items": [
+            {
+              "title": "Claude Platform release notes — December 9, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Platform adds permission policies to custom tools in Managed Agents, letting you choose server-side checks or manual approval for each call. Relevant to anyone building with Claude tools.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "Claude Platform release notes — December 9, 2026",
+              "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
+              "source": "Claude Platform release notes",
+              "topic": "Tech & AI",
+              "note": "Claude Platform launches async tools on the Messages API, so a slow tool call can return a running status while Claude keeps working. Useful for long-running personal tooling.",
+              "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
+              "video": null
+            },
+            {
+              "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+              "source": "Anthropic news",
+              "topic": "Tech & AI",
+              "note": "Anthropic and OpenAI publish a joint statement on recent cryptography advances, including weaknesses found during testing, and support moving quickly to post-quantum standards.",
+              "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
+              "video": null
+            },
+            {
+              "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
+              "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "Reuters reports the ShinyHunters hack of FBI systems reached more than 100,000 people, including judges and White House staff.",
+              "image": null,
+              "video": null
+            },
+            {
+              "title": "Qwen-SVG",
+              "url": "https://github.com/QwenLM/Qwen-SVG",
+              "source": "Hacker News front page",
+              "topic": "Tech & AI",
+              "note": "Qwen-SVG is a new open project from QwenLM on Hacker News with strong early interest, relevant to generative design and vector graphics work.",
+              "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
+              "video": null
+            },
+            {
+              "title": "zed-industries/gpui",
+              "url": "https://github.com/zed-industries/gpui",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "GPUI is an open-source GPU-accelerated Rust UI framework from the Zed team, running on macOS, Windows, Linux, and in the browser.",
+              "image": "https://opengraph.githubassets.com/1/zed-industries/gpui",
+              "video": null
+            },
+            {
+              "title": "magnitudedev/magnitude",
+              "url": "https://github.com/magnitudedev/magnitude",
+              "source": "GitHub trending (daily)",
+              "topic": "Tech & AI",
+              "note": "Magnitude is an open-source inference engine that spreads models across GPU, RAM, and SSD so they can run on everyday hardware.",
+              "image": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+              "video": null
+            },
+            {
+              "title": "RitOnchain/awesome-claude-trading",
+              "url": "https://github.com/RitOnchain/awesome-claude-trading",
+              "source": "GitHub new popular repos",
+              "topic": "Tech & AI",
+              "note": "A curated GitHub list of Claude trading resources with over 4,000 stars, relevant to Claude-based tooling.",
+              "image": "https://opengraph.githubassets.com/1/RitOnchain/awesome-claude-trading",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "sections": [
+        {
+          "topic": "Sports",
+          "items": [
+            {
+              "title": "49ers Promote WR Cooks to Active Roster, Sign LB Eifler, and Other Moves",
+              "url": "https://www.49ers.com/news/49ers-promote-wr-cooks-to-active-roster-sign-lb-eifler-and-other-moves",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "The 49ers promoted WR Brandin Cooks to the active roster, signed LB Milo Eifler and DL Timmy Horne to the practice squad, and placed DL C.J. West on injured reserve.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/vhbgnukgtj8jjnpua4cu.png",
+              "video": null
+            },
+            {
+              "title": "49ers Promote DL McKinnley Jackson, Place S Malik Mustapha on the Injured Reserve List, Sign CB Art Green to Practice Squad",
+              "url": "https://www.49ers.com/news/49ers-promote-dl-mckinnley-jackson-place-s-malik-mustapha-on-the-injured-reserve-list-sign-cb-art-green-to-practice-squad",
+              "source": "49ers.com",
+              "topic": "Sports",
+              "note": "The 49ers promoted DL McKinnley Jackson, placed S Malik Mustapha on injured reserve, and signed CB Art Green to the practice squad.",
+              "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/49ers/newrmrolctv3jwotvmqy.png",
+              "video": null
+            },
+            {
+              "title": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
+              "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Updated NBA title odds have the Spurs and Wemby in front, with the Celtics next, ahead of a Friday NBA Cup final between the two top favorites.",
+              "image": "https://a.espncdn.com/photo/2026/1209/r1757751_1296x729_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Los Angeles faces Houston, aims to stop home losing streak",
+              "url": "http://www.espn.com/nba/preview?gameId=401937117",
+              "source": "Houston Rockets",
+              "topic": "Sports",
+              "note": "Houston Rockets (18-5) face the Los Angeles Clippers (5-17), with the Clippers aiming to stop a home losing streak.",
+              "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937117.png?templateId=espn.applewatch.awayhome.1",
+              "video": null
+            },
+            {
+              "title": "UFC's Dana White says he apologized to Obamas for Josh Hokit insult",
+              "url": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted Michelle Obama.",
+              "image": "https://a.espncdn.com/photo/2026/1208/r1757345_600x400_3-2.jpg",
+              "video": null
+            },
+            {
+              "title": "The biggest contender holes coming out of MLB's free agent frenzy",
+              "url": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "An overview of the biggest contender holes left after MLB's free agent frenzy, with work still to do on the market and in trades for the Braves' rivals.",
+              "image": "https://a.espncdn.com/photo/2026/1209/r1757764_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "Best fits for top remaining MLB free agents",
+              "url": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
+              "source": "Atlanta Braves",
+              "topic": "Sports",
+              "note": "Six players remain on the free agent board, with the case for and against each, relevant to the Braves' offseason.",
+              "image": "https://a.espncdn.com/photo/2026/1207/r1756948_608x342_16-9.jpg",
+              "video": null
+            },
+            {
+              "title": "The untold origin story of the BMF title, told by the man who created it",
+              "url": "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it",
+              "source": "UFC (ESPN)",
+              "topic": "Sports",
+              "note": "Charles Oliveira and Diego Lopes owe their BMF title chances to Nate Diaz, per the man who created the belt.",
+              "image": "https://a.espncdn.com/photo/2026/0302/r1622328_1296x729_16-9.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlanta",
+      "name": "Atlanta",
+      "sections": [
+        {
+          "topic": "Atlanta",
+          "items": [
+            {
+              "title": "At long last , cutting-edge new MARTA trains are days from debut",
+              "url": "https://atlanta.urbanize.city/post/new-marta-trains-fleet-set-to-debut-railcars",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "MARTA's new railcars, described as the most technologically advanced in the U.S., begin service and accept paying riders next week.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-01/New%20MARTA%20Train%20CQ400%20train.jpg?itok=LEGD6y33",
+              "video": null
+            },
+            {
+              "title": "Essence Festival moving from New Orleans to Atlanta in 2027",
+              "url": "https://roughdraftatlanta.com/2026/12/10/essence-festival-moving-atlanta/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "The Essence Festival of Culture moves from New Orleans to Atlanta in 2027, refocusing on Black women.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2026/12/Essence-Festival-website-600x364.png",
+              "video": null
+            },
+            {
+              "title": "Georgia Supreme Court to hear child abuse cases against Archdiocese of Atlanta",
+              "url": "https://roughdraftatlanta.com/2026/12/10/georgia-supreme-court-archdiocese-atlanta-abuse-cases/",
+              "source": "Rough Draft Atlanta",
+              "topic": "Atlanta",
+              "note": "The Georgia Supreme Court agreed to hear 12 lawsuits alleging the Archdiocese of Atlanta concealed child sexual abuse by priests.",
+              "image": "https://roughdraftatlanta.com/wp-content/uploads/2024/10/Georgia-Supreme-Court-600x450.jpg?crop=1",
+              "video": null
+            },
+            {
+              "title": "Mayor unveils zoning rules to shape ATL growth, seeks public 2 cents",
+              "url": "https://atlanta.urbanize.city/post/atl-mayor-dickens-drafts-zoning-code-shape-growth-seeks-public-2-cents",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "Atlanta leaders released a revised tentative zoning plan for growth and inequality and are seeking public comment, relevant to your work in city development.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/Plan%20A%20zoning%20update.png?itok=bFNjpLOV",
+              "video": null
+            },
+            {
+              "title": "Pocket neighborhood pitched for block west of Midtown",
+              "url": "https://atlanta.urbanize.city/post/howell-station-pocket-neighborhood-pitched-corner-west-midtown",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A pocket neighborhood of standalone homes is proposed for 943 Rice St. NW, west of Midtown, if current plans advance.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/full%20943%20Rice%20St%20NW%2C%20.jpg?itok=fsh-iHE1",
+              "video": null
+            },
+            {
+              "title": "Near MARTA station, mixed-uses set to replace warehouses",
+              "url": "https://atlanta.urbanize.city/post/near-marta-station-development-retail-affordable-housing-set-replace-warehouses-images",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "The Atlanta City Council unanimously approved a mixed-use project replacing warehouses near a MARTA station in southern Sweet Auburn.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-12/full%20site%20460%20Decatur%20St.%20SE%2C%20478%20DECATUR%20STREET%2C%20High%20Street.png?itok=sPGbmmuv",
+              "video": null
+            },
+            {
+              "title": "50 years in, Sweet Auburn looks to another half-century of historic preservation",
+              "url": "https://saportareport.com/50-years-in-sweet-auburn-looks-to-another-half-century-of-historic-preservation/columnists/delaney-tarr/delaneytarr/",
+              "source": "SaportaReport",
+              "topic": "Atlanta",
+              "note": "Sweet Auburn is marking 50 years of historic preservation work and looking toward another half-century of protection.",
+              "image": "https://i0.wp.com/saportareport.com/wp-content/uploads/2026/12/IMG_2294-scaled.jpg?fit=1024%2C683&ssl=1",
+              "video": null
+            },
+            {
+              "title": "Letter to Editor: ATL needs a robust rail system—here's how to get there",
+              "url": "https://atlanta.urbanize.city/post/letter-editor-atl-needs-robust-rail-system-heres-how-get-there",
+              "source": "Urbanize Atlanta",
+              "topic": "Atlanta",
+              "note": "A letter to the editor argues for a robust rail system in Atlanta as part of coverage of the proposed $3.5-billion Beltline transit project.",
+              "image": "https://atlanta.urbanize.city/sites/default/files/styles/950w/public/2026-09/costs%20Beltline%20Transit%20Study%20September%202026.png?itok=PhDekomC",
+              "video": null
+            }
+          ]
+        },
+        {
+          "topic": "Architecture",
+          "items": [
+            {
+              "title": "AI in 2026: The Old BIM is Dead",
+              "url": "https://www.bimpure.com/blog/the-old-bim-is-dead",
+              "source": "BIM Pure blog",
+              "topic": "Architecture",
+              "note": "BIM Pure's guide surveys what happened with AI, BIM, and AEC tech in 2026, useful for tracking how AI is changing BIM practice.",
+              "image": "https://kajabi-storefronts-production.kajabi-cdn.com/kajabi-storefronts-production/file-uploads/sites/2147617530/images/b8f78a-8e35-d623-2d4b-07e7cbaadf2_revit-railings-properties.jpg",
+              "video": null
+            },
+            {
+              "title": "Chaos acquires Finch to expand into AI-driven architectural design",
+              "url": "https://aecmag.com/cad/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Chaos acquires Finch to bring AI-driven generative building design into Enscape, with integration planned for 2027.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "More Time on the Building, Less on the Drawings",
+              "url": "https://www.archdaily.com/1189574/more-time-on-the-building-less-on-the-drawings",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "An essay on spending more time on the building and less on drawings, relevant to architectural practice and production workflows.",
+              "image": "https://images.adsttc.com/media/images/6b0f/09eb/e442/ec01/8a49/a531/newsletter/more-time-on-the-building-less-on-the-drawings_1.jpg?1796147704",
+              "video": null
+            },
+            {
+              "title": "Alice Agent moves from analysing schedules to editing them",
+              "url": "https://aecmag.com/project-management/alice-agent-moves-from-analysing-schedules-to-editing-them/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Alice Agent can now draft bulk schedule edits from plain-language prompts, but changes are applied only after a planner approves them.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "HP expands AI workstation range and builds out MCP CAD skills",
+              "url": "https://aecmag.com/workstations/hp-expands-ai-workstation-range-and-builds-out-mcp-cad-skills/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "HP expands its AI workstation range with machines that can run CAD, LLMs, and an MCP server on one device, plus MCP CAD skills.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Graphisoft and the next chapter of BIM",
+              "url": "https://aecmag.com/bim/graphisoft-and-the-next-chapter-of-bim/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Nemetschek is bringing Graphisoft and its other brands together through shared AI, cloud, and data technologies, a shift for BIM tools.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "AEC’s AI advantage is hiding in its project archives",
+              "url": "https://aecmag.com/data-management/aecs-ai-advantage-is-hiding-in-its-project-archives/",
+              "source": "AEC Magazine",
+              "topic": "Architecture",
+              "note": "Argues AEC firms can turn dormant project archives into business intelligence for AI, a practical idea for architecture practices.",
+              "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f449.png",
+              "video": null
+            },
+            {
+              "title": "Oman Botanic Garden Designed by Grimshaw, Arup, and Haley Sharpe Opens to the Public",
+              "url": "https://www.archdaily.com/1190010/oman-botanic-garden-designed-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public",
+              "source": "ArchDaily",
+              "topic": "Architecture",
+              "note": "Oman Botanic Garden, a 496-hectare site designed by Grimshaw, Arup, and Haley Sharpe, opens to the public on December 10.",
+              "image": "https://images.adsttc.com/media/images/6b19/2750/205a/8d71/0ca2/1436/newsletter/oman-botanic-garden-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public-recreating-eight-native-habitats_5.jpg?1796810618",
+              "video": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "sections": [
+        {
+          "topic": "Science & Nature",
+          "items": [
+            {
+              "title": "See the first images from NASA’s Roman space telescope",
+              "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "The Nancy Grace Roman Space Telescope has released its first images, showing wide fields for studying dark energy and exoplanets.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120726_NO_NancyRoman_main-cropped.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+              "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "NASA invites media to the Artemis III short stack tanking test at Kennedy Space Center, the second SLS rocket headed to the pad this year.",
+              "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048",
+              "video": null
+            },
+            {
+              "title": "AI found a weakness in internet security. Here’s what that could mean",
+              "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "AI companies have found a weakness in encryption, with suspicion aimed at elliptic curve cryptography, a development with broad security implications.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_EC_ellipticcurve_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "Evidence for climate change’s impact on health continues to mount",
+              "url": "https://www.sciencenews.org/article/climate-change-health-endangerment",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "Science News reports growing evidence that climate change affects health, as researchers respond to the rescinded greenhouse gas health rule.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_CG_climate_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "A second person has died from alpha-gal syndrome",
+              "url": "https://www.sciencenews.org/article/alpha-gal-syndrome-death-tick-red-meat-allergy",
+              "source": "Science News",
+              "topic": "Science & Nature",
+              "note": "A second person has died from alpha-gal syndrome, a red meat allergy caused by ticks whose range has expanded.",
+              "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_MR_alpha-gal_main.jpg?w=800",
+              "video": null
+            },
+            {
+              "title": "In Chile’s volcanic highlands, a tiny scorpion emerges as a new species",
+              "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "Researchers describe a new scorpion species from a high-altitude volcanic region of the Chilean Andes, known only from a small area.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+              "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+              "source": "Mongabay",
+              "topic": "Science & Nature",
+              "note": "A Costa Rican wildlife corridor and human-modified farmland give threatened tapirs and other mammals safe passage.",
+              "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07131408/8.-NickHawkins_01_Gaia-768x512.jpg",
+              "video": null
+            },
+            {
+              "title": "A Wet Turnaround for the Four Corners",
+              "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+              "source": "NASA",
+              "topic": "Science & Nature",
+              "note": "Satellite groundwater maps show how fall rains quickly reversed drought across much of the Southwest.",
+              "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
+              "video": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recalls": [
+    {
+      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Sha…",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+      "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+      "title": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+      "published": "2026-12-07T05:00:00+00:00"
+    },
+    {
+      "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
+      "url": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+      "published": "2026-12-07T05:00:00+00:00"
+    }
+  ],
+  "quote": {
+    "text": "What is sweeter than to have someone with whom you may dare discuss anything as if you were communing with yourself?",
+    "who": "Cicero",
+    "about": "Roman statesman and orator",
+    "title": "Words to Live By"
+  },
+  "scores": [
+    {
+      "team": "Houston Rockets",
+      "last": "W 121–110 vs PHX",
+      "last_date": "Dec 6",
+      "next": "Thu Dec 10 at LAC",
+      "url": "https://www.espn.com/nba/game/_/gameId/401937096/suns-rockets",
+      "recent": [
+        "W 121–110 vs PHX · Dec 6",
+        "W 119–114 vs TOR · Dec 1",
+        "W 110–105 vs LAL · Nov 30"
+      ],
+      "upcoming": [
+        "Thu Dec 10 at LAC",
+        "Sun Dec 13 at CHI",
+        "Mon Dec 14 vs NY"
+      ]
+    },
+    {
+      "team": "Atlanta Braves",
+      "last": null,
+      "last_date": null,
+      "next": "Thu Mar 25 at LAD",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401893768/braves-dodgers",
+      "recent": [],
+      "upcoming": [
+        "Thu Mar 25 at LAD",
+        "Fri Mar 26 at LAD",
+        "Sat Mar 27 at LAD"
+      ]
+    },
+    {
+      "team": "San Francisco 49ers",
+      "last": "W 33–23 at NYG",
+      "last_date": "Dec 6",
+      "next": "Sun Dec 13 vs LAR",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
+      "recent": [
+        "W 33–23 at NYG · Dec 6",
+        "W 20–17 vs SEA · Nov 29",
+        "W 35–10 vs MIN · Nov 22"
+      ],
+      "upcoming": [
+        "Sun Dec 13 vs LAR",
+        "Thu Dec 17 at LAC",
+        "Sun Dec 27 at KC"
+      ]
+    }
+  ],
+  "source_errors": [],
+  "usage": {
+    "input_tokens": 73647,
+    "output_tokens": 10042
+  },
+  "videos": [
+    {
+      "group": "News & Politics",
+      "items": [
+        {
+          "title": "I Worked For Larry Ellison: What I Saw At Oracle Will Shock You",
+          "url": "https://www.youtube.com/watch?v=8dyCQvourQ4",
+          "source": "More Perfect Union",
+          "topic": "News & Politics",
+          "note": "Investigation into Oracle's $27 billion VA contract, based on interviews with insiders, and its reported effects on veterans.",
+          "image": "https://i1.ytimg.com/vi/8dyCQvourQ4/hqdefault.jpg",
+          "video": "8dyCQvourQ4"
+        },
+        {
+          "title": "Mathematician's DIRE WARNING Over AI Monopoly Control",
+          "url": "https://www.youtube.com/watch?v=RE_M0b1BWNw",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Breaking Points interview with mathematician Nestor Guillen on AI's progress in mathematics and the risk of monopoly control.",
+          "image": "https://i3.ytimg.com/vi/RE_M0b1BWNw/hqdefault.jpg",
+          "video": "RE_M0b1BWNw"
+        },
+        {
+          "title": "Navy FORCED To Reveal Catastrophic Death Spiral On US Carriers",
+          "url": "https://www.youtube.com/watch?v=uhr1446Mewc",
+          "source": "Breaking Points",
+          "topic": "News & Politics",
+          "note": "Breaking Points discusses a Navy admission of problems on US carriers during the Iran war.",
+          "image": "https://i2.ytimg.com/vi/uhr1446Mewc/hqdefault.jpg",
+          "video": "uhr1446Mewc"
+        }
+      ]
+    },
+    {
+      "group": "Sports",
+      "items": [
+        {
+          "title": "San Francisco 49ers Players talk staying focused, Rams run-heavy offense, and the Faithful | 49ers",
+          "url": "https://www.youtube.com/watch?v=Hi9BVeP_bm0",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "49ers players Fred Warner, DeForest Buckner, Christian McCaffrey and Dre Greenlaw preview the Rams game and the team's focus.",
+          "image": "https://i1.ytimg.com/vi/Hi9BVeP_bm0/hqdefault.jpg",
+          "video": "Hi9BVeP_bm0"
+        },
+        {
+          "title": "Shanahan Previews Chance to Clinch NFC West vs. Rams | 49ers",
+          "url": "https://www.youtube.com/watch?v=CHbk6oOJlv4",
+          "source": "San Francisco 49ers",
+          "topic": "Sports",
+          "note": "Kyle Shanahan previews a chance to clinch the NFC West at home against the Rams and gives injury updates.",
+          "image": "https://i4.ytimg.com/vi/CHbk6oOJlv4/hqdefault.jpg",
+          "video": "CHbk6oOJlv4"
+        },
+        {
+          "title": "\"Heavyweight is my division!\" | UFC 335 Media Day",
+          "url": "https://www.youtube.com/watch?v=V21Lgl9iONY",
+          "source": "UFC",
+          "topic": "Sports",
+          "note": "Alex Pereira and Sergei Pavlovich answer press questions ahead of their UFC 335 heavyweight matchup.",
+          "image": "https://i3.ytimg.com/vi/V21Lgl9iONY/hqdefault.jpg",
+          "video": "V21Lgl9iONY"
+        }
+      ]
+    },
+    {
+      "group": "Architecture & Building",
+      "items": [
+        {
+          "title": "Guardian: Data Integrity in Revit | BP Live 119",
+          "url": "https://www.youtube.com/watch?v=ZFed4k6CYJM",
+          "source": "BIM Pure",
+          "topic": "Architecture & Building",
+          "note": "BIM Pure interview with Guardian's team on protecting Revit standards and data integrity in the age of AI.",
+          "image": "https://i3.ytimg.com/vi/ZFed4k6CYJM/hqdefault.jpg",
+          "video": "ZFed4k6CYJM"
+        },
+        {
+          "title": "I tested 100+ AI tools, these 7 are the best for Construction",
+          "url": "https://www.youtube.com/watch?v=TlC3aK-ZarU",
+          "source": "Tim Fairley (ConstructIQ)",
+          "topic": "Architecture & Building",
+          "note": "Walkthrough of seven free or low-cost AI tools the presenter uses for construction tasks.",
+          "image": "https://i1.ytimg.com/vi/TlC3aK-ZarU/hqdefault.jpg",
+          "video": "TlC3aK-ZarU"
+        }
+      ]
+    },
+    {
+      "group": "Tech & Science",
+      "items": [
+        {
+          "title": "Claude Code Review, explained",
+          "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+          "source": "Claude",
+          "topic": "Tech & Science",
+          "note": "Anthropic's Code Review team explains how they built an agent that produces trustworthy code review findings.",
+          "image": "https://i4.ytimg.com/vi/ghg9q7ptPtg/hqdefault.jpg",
+          "video": "ghg9q7ptPtg"
+        },
+        {
+          "title": "Introducing Explore",
+          "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+          "source": "Claude",
+          "topic": "Tech & Science",
+          "note": "Introduces Explore, a beta page in Claude for browsing and adapting artifacts others have built.",
+          "image": "https://i3.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg",
+          "video": "fUFePz0A2bs"
+        },
+        {
+          "title": "Why America’s Weirdest State Is Its Most Important",
+          "url": "https://www.youtube.com/watch?v=JU5wHFJ0TDk",
+          "source": "Geography By Geoff",
+          "topic": "Tech & Science",
+          "note": "Geography video arguing why America's least-expected state is among its most important.",
+          "image": "https://i3.ytimg.com/vi/JU5wHFJ0TDk/hqdefault.jpg",
+          "video": "JU5wHFJ0TDk"
+        }
+      ]
+    },
+    {
+      "group": "Make & Cook",
+      "items": [
+        {
+          "title": "I'm Never Making Chicken Pot Pie the Old Way Again",
+          "url": "https://www.youtube.com/watch?v=r5iBzRU8pmk",
+          "source": "Sam the Cooking Guy",
+          "topic": "Make & Cook",
+          "note": "Recipe transforming a store-bought rotisserie chicken into a coconut curry chicken pot pie with a phyllo topping.",
+          "image": "https://i3.ytimg.com/vi/r5iBzRU8pmk/hqdefault.jpg",
+          "video": "r5iBzRU8pmk"
+        }
+      ]
+    }
+  ]
+}
